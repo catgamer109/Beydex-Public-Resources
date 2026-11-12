@@ -22,8 +22,6 @@ Need better BBLD Launcher pics for each one
 
 # Boxes
 
-- ClockMirage Metal Coat Black Fate Rewinder Ver.
-
 - KidHunt K4-70TK Metal Coat White, Detective Conan Collab
 
 - DMM Bison, regular and metal coat white
@@ -52,11 +50,7 @@ Need better BBLD Launcher pics for each one
 
 - Ragna (G3 Gold RagnaRage)
 
-- Enlil (Hurricane Enlil starter pack) NEED PART IMAGE IN GENERAL
-
 - All NFL Collab lock chips, (AFC Black, AFC Red, NFC White, NFC Blue)
-
-- Tiga Silver (Ultraman Collab)
 
 - Croco (CX-19-2, Blue)
 
@@ -71,26 +65,12 @@ Need better BBLD Launcher pics for each one
 
 - Flow (G3 Gold RagnaRage)
 
-- I (Hurricane Enlil starter pack) NEED PART IMAGE IN GENERAL
-
-- Red Flow (Ultraman Collab)
-
-- Tough (CX-19-2, Red)
-
-- Tough (CX-19-3, Black)
-
 
 # Metal Blades:
 
 - Blitz (Corocoro Lottery, Metal Coat: Yellow)
 
 - Rage (G3 Gold RagnaRage)
-
-- Hurricane (Hurricane Enlil starter pack) NEED PART IMAGE IN GENERAL
-
-- Tread (CX-19-2, Blue accents)
-
-- Tread (CX-19-3, Yellow Accents)
 
 
 # Main Blades:
@@ -114,15 +94,7 @@ Need better BBLD Launcher pics for each one
 
 - Erase (G3 Gold RagnaRage)
 
-- Slash (Hurricane Enlil starter pack) NEED PART IMAGE IN GENERAL
-
-- Turn (Grey middle, blue ring) (Ultraman Collab)
-
 - Both NFL Collab Assist blades (AFC Slash, NFC Round)
-
-- Quell (CX-19-2, Blue)
-
-- Quell (CX-19-3, Red)
 
 
 
@@ -151,14 +123,6 @@ Need better BBLD Launcher pics for each one
 **Free Flat:**
 
 - Gold/Silver/Bronze DranStrike
-
-
-**Gear Needle**
-
-- CX-19-2 (Light Blue, Blue and Red CrocoTread)
-
-- CX-19-3 (Red, Red and Black CrocoTread)
-
 
 
 **Ignition**
@@ -254,12 +218,6 @@ Need better BBLD Launcher pics for each one
 
 - BX-24-6, Arrow Wizard 4-80GB (Purple WizardArrow from the WyvernGale Random Booster, Also is a Hasbro Booster Pack)
 
-
-**5-50**
-
-- CX-19-2 (Red and Clear, Blue and Red CrocoTread)
-
-- CX-19-3 (Black and Yellow, Red and Black CrocoTread)
 
 
 **5-60:**

@@ -7401,8 +7401,7 @@ export const allParts: Part[] = [
     "category": "Product",
     "series": ["UX"],
     "company": "Takara Tomy",
-    "inProgress": true,
-    "image": getPartImage("Product_Corocoro_ClockMirage_FateRewinder_Image", "products/takara_tomy/clockmirage_faterewinder/product.webp", "product box", false), //need image
+    "image": getPartImage("Product_Corocoro_ClockMirage_FateRewinder_Image", "products/takara_tomy/clockmirage_faterewinder/product.webp", "product box"),
     "contents": [
       { "partId": "Beyblade_ClockMirage_FateRewinder", "variantName": "ClockMirage 4-55S" }
     ]
@@ -7923,18 +7922,19 @@ export const allParts: Part[] = [
   // Coming Soon November 5th
 
 
-  // {
-  //   "id": "Product_CX-00_ValkyrieVolt_Gunmetal",
-  //   "name": "CX-00 ValkyrieVolt S4-70V (Gunmetal Ver.)",
-  //   "category": "Product",
-  //   "series": ["Rare Bey Get", "CX"],
-  //   "company": "Takara Tomy",
-  //   "comingSoon": true,
-  //   "image": getPartImage("Product_CX-00_ValkyrieVolt_Gold_Image", "products/takara_tomy/cx-00_valkyrievolt_gold/product_valkyrievolt_gold.webp", "product box"),
-  //   "contents": [
-  //     { "partId": "Beyblade_CX-00_ValkyrieVolt_MetalCoat_Gold", "variantName": "ValkyrieVolt S4-70V" }
-  //   ]
-  // },
+  {
+    "id": "Product_CX-00_ValkyrieVolt_Gunmetal",
+    "name": "CX-00 ValkyrieVolt S4-70V (Gunmetal Ver.)",
+    "category": "Product",
+    "series": ["Rare Bey Get", "CX"],
+    "company": "Takara Tomy",
+    "comingSoon": true,
+    "inProgress": true,
+    "image": getPartImage("Product_CX-00_ValkyrieVolt_MetalCoat_Gunmetal", "products/takara_tomy/cx-00_valkyrievolt_gunmetal/beyblade.webp", "product box"), //need image
+    "contents": [
+      { "partId": "Beyblade_CX-00_ValkyrieVolt_MetalCoat_Gunmetal", "variantName": "ValkyrieVolt S4-70V" }
+    ]
+  },
   {
     "id": "Beyblade_CX-00_ValkyrieVolt_MetalCoat_Gunmetal",
     "name": "ValkyrieVolt S4-70V",
@@ -7943,7 +7943,6 @@ export const allParts: Part[] = [
     "series": ["Rare Bey Get", "CX"],
     "company": "Takara Tomy",
     "comingSoon": true,
-    "inProgress": true,
     "image": getPartImage("Beyblade_CX-00_ValkyrieVolt_MetalCoat_Gunmetal_Image", "products/takara_tomy/cx-00_valkyrievolt_gunmetal/beyblade.webp", "beyblade"),
     "contents": [
       { "partId": "FullBlade_CX-00_ValkyrieVolt_MetalCoat_Gunmetal", "variantName": "ValkyrieVolt S" },
@@ -7958,7 +7957,6 @@ export const allParts: Part[] = [
     "series": ["Rare Bey Get", "CX"],
     "company": "Takara Tomy",
     "comingSoon": true,
-    "inProgress": true,
     "image": getPartImage("FullBlade_CX-00_ValkyrieVolt_MetalCoat_Gunmetal_Image", "products/takara_tomy/cx-00_valkyrievolt_gunmetal/fullblade.webp", "blade"),
     "contents": [
       { "partId": "Valkyrie-TT", "variantName": "CX-00 (ValkyrieVolt Gunmetal Ver. (Rare Bey Get)) (TT)" },
@@ -11555,7 +11553,6 @@ export const allParts: Part[] = [
     "category": "Full Blade",
     "series": ["CX", "CXE"],
     "company": "Hasbro",
-    "inProgress": true,
     "image": getPartImage("FullBlade_HurricaneEnlil_Image", "products/hasbro/hurricane_enlil_starter/fullblade.webp", "blade"),
     "contents": [
       { "partId": "Enlil", "variantName": "Hurricane Enlil IS (Starter) (HB) (Default)" },
@@ -11604,7 +11601,7 @@ export const allParts: Part[] = [
     "id": "Product_CurseMummy_7-55W_Booster",
     "name": "Curse Mummy 7-55W Booster Pack",
     "category": "Product",
-    "series": ["BX"],
+    "series": ["UX"],
     "company": "Hasbro",
     "image": getPartImage("Product_CurseMummy_7-55W_Image", "products/hasbro/cursemummy7-55w/product.webp", "product box"),
     "contents": [
@@ -11616,7 +11613,7 @@ export const allParts: Part[] = [
     "name": "Curse Mummy 7-55W",
     "category": "Beyblades",
     "type": "Defense",
-    "series": ["BX"],
+    "series": ["UX"],
     "company": "Hasbro",
     "image": getPartImage("Beyblade_CurseMummy_7-55W_Image", "products/hasbro/cursemummy7-55w/beyblade.webp", "beyblade"),
     "contents": [
@@ -11849,7 +11846,7 @@ export const allParts: Part[] = [
     "id": "Product_Rival_Rumble_Pack",
     "name": "Rival Rumble Pack",
     "category": "Product",
-    "series": ["BX", "UX", "CX"],
+    "series": ["CX", "BX", "UX"],
     "company": "Hasbro",
     "image": getPartImage("Product_Rival_Rumble_Pack_Image", "products/hasbro/rival_rumble_pack/product.webp", "product box"),
     "contents": [
@@ -11865,7 +11862,7 @@ export const allParts: Part[] = [
     "id": "Product_Deluxe_String_Launcher_2Pack",
     "name": "Deluxe String Launcher 2-Pack",
     "category": "Product",
-    "series": ["BX", "UX", "CX"],
+    "series": ["BX"],
     "company": "Hasbro",
     "image": getPartImage("Product_Deluxe_String_Launcher_2-Pack_Image", "products/hasbro/deluxe_string_2pack/product.webp", "product box"),
     "contents": [
@@ -15407,7 +15404,7 @@ export const allParts: Part[] = [
     "series": ["BX", "BXE"],
     "company": "Takara Tomy",
     "spinDirection": "Left",
-    "weight": 42.88,
+    "weight": 42.87,
     //"identicalId": ["Luster Dragoon"],
     "image": getPartImage("LusterDragoon-BX-52_Image", "blades/lusterdragoon/bx-52.webp", "blade"),
     "variants": [
@@ -15423,6 +15420,7 @@ export const allParts: Part[] = [
     "company": "Takara Tomy",
     "spinDirection": "Right",
     "weight": 36.37,
+    //"weight" This is only two weights, go back for an average later
     "identicalId": ["KnightShield", "HelmKnight"],
     "image": getPartImage("KnightShield_2.0-BX-53_Image", "blades/knightshield_2.0/bx-53.webp", "blade"),
     "variants": [
@@ -15438,6 +15436,7 @@ export const allParts: Part[] = [
     "company": "Takara Tomy",
     "spinDirection": "Right",
     "weight": 36.36,
+    //"weight" This is only two weights, go back for an average later
     "identicalId": ["WizardArrow", "ArrowWizard"],
     "image": getPartImage("WizardArrow_2.0-BX-53_Image", "blades/wizardarrow_2.0/bx-53.webp", "blade"),
     "variants": [
@@ -15698,7 +15697,7 @@ export const allParts: Part[] = [
     "unique": true,
     "variants": [
       { "name": "CX-00 Rare Bey Get (TT) (Default)", "image": getPartImage("Valkyrie-TT-CX-00-Rare-Bey-Get", "lock_chips/normal/valkyrie/rbg.webp", "lock chip"), "stackedImage": getPartImage("Valkyrie-TT-CX-00-Rare-Bey-Get", "lock_chips/stacked/valkyrie/rbg.webp", "lock chip"), "displayedName": "CX-00 (ValkyrieVolt Metal Coat: Gold (Rare Bey Get)) (TT)" },
-      { "name": "CX-00 (ValkyrieVolt Gunmetal Ver. (Rare Bey Get)) (TT)", "image": getPartImage("Valkyrie-TT-CX-00-Rare-Bey-Get-Gunmetal-Ver", "lock_chips/normal/valkyrie/gunmetal.webp", "lock chip", false), "stackedImage": getPartImage("Valkyrie-TT-CX-00-Rare-Bey-Get-Gunmetal-Ver", "lock_chips/stacked/valkyrie/gunmetal.webp", "lock chip", false), "comingSoon": true, "inProgress": true } // NEED IMAGE    
+      { "name": "CX-00 (ValkyrieVolt Gunmetal Ver. (Rare Bey Get)) (TT)", "image": getPartImage("Valkyrie-TT-CX-00-Rare-Bey-Get-Gunmetal-Ver", "lock_chips/normal/valkyrie/gunmetal.webp", "lock chip"), "stackedImage": getPartImage("Valkyrie-TT-CX-00-Rare-Bey-Get-Gunmetal-Ver", "lock_chips/stacked/valkyrie/gunmetal.webp", "lock chip"), "comingSoon": true }
     ]
   },
   {
@@ -15900,11 +15899,10 @@ export const allParts: Part[] = [
     "series": ["CX"],
     "company": "Hasbro",
     "spinDirection": "Right",
-    "inProgress": true,
     "weight": 1.77,
-    "image": getPartImage("Enlil", "lock_chips/normal/enlil/default.webp", "lock chip", false),
+    "image": getPartImage("Enlil", "lock_chips/normal/enlil/default.webp", "lock chip"),
     "variants": [
-      { "name": "Hurricane Enlil IS (Starter) (HB) (Default)", "image": getPartImage("Enlil", "lock_chips/normal/enlil/default.webp", "lock chip", false), "stackedImage": getPartImage("Enlil", "lock_chips/stacked/enlil/default.webp", "lock chip", false), "inProgress": true, "displayedName": "Hurricane Enlil IS (Starter) (HB)" }, //need image
+      { "name": "Hurricane Enlil IS (Starter) (HB) (Default)", "image": getPartImage("Enlil", "lock_chips/normal/enlil/default.webp", "lock chip"), "stackedImage": getPartImage("Enlil", "lock_chips/stacked/enlil/default.webp", "lock chip"), "displayedName": "Hurricane Enlil IS (Starter) (HB)" },
     ]
   },
   {
@@ -16080,12 +16078,11 @@ export const allParts: Part[] = [
     "type": "Balance", //Pending
     "series": ["CXE", "CX"],
     "company": "Hasbro",
-    "inProgress": true,
     "spinDirection": "Right",
     "weight": 3.52,
-    "image": getPartImage("I-Default", "over_blades/normal/i/default.webp", "Over Blade", false),
+    "image": getPartImage("I-Default", "over_blades/normal/i/default.webp", "Over Blade"),
     "variants": [
-      { "name": "Hurricane Enlil IS (Starter) (HB) (Default)", "image": getPartImage("I-Default", "over_blades/normal/i/default.webp", "Over Blade", false), "stackedImage": getPartImage("I-Default", "over_blades/stacked/i/default.webp", "Over Blade", false), "inProgress": true, "displayedName": "Hurricane Enlil IS (Starter) (HB)" },//need image
+      { "name": "Hurricane Enlil IS (Starter) (HB) (Default)", "image": getPartImage("I-Default", "over_blades/normal/i/default.webp", "Over Blade"), "stackedImage": getPartImage("I-Default", "over_blades/stacked/i/default.webp", "Over Blade"), "displayedName": "Hurricane Enlil IS (Starter) (HB)" },
     ]
   },
   {
@@ -16220,11 +16217,10 @@ export const allParts: Part[] = [
     "series": ["CXE", "CX"],
     "company": "Hasbro",
     "spinDirection": "Right",
-    "inProgress": true,
     "weight": 24.51,
-    "image": getPartImage("Hurricane-Default", "metal_blades/normal/hurricane/default.webp", "Metal Blade", false),
+    "image": getPartImage("Hurricane-Default", "metal_blades/normal/hurricane/default.webp", "Metal Blade"),
     "variants": [
-      { "name": "Hurricane Enlil IS (Starter) (HB) (Default)", "image": getPartImage("Hurricane-Default", "metal_blades/normal/hurricane/default.webp", "Metal Blade", false), "stackedImage": getPartImage("Hurricane-Default", "metal_blades/stacked/hurricane/default.webp", "Metal Blade", false), "inProgress": true, "displayedName": "Hurricane Enlil IS (Starter) (HB)" }, //need image
+      { "name": "Hurricane Enlil IS (Starter) (HB) (Default)", "image": getPartImage("Hurricane-Default", "metal_blades/normal/hurricane/default.webp", "Metal Blade"), "stackedImage": getPartImage("Hurricane-Default", "metal_blades/stacked/hurricane/default.webp", "Metal Blade"), "displayedName": "Hurricane Enlil IS (Starter) (HB)" },
     ]
   },
   {
@@ -16339,7 +16335,7 @@ export const allParts: Part[] = [
     "image": getPartImage("Volt-TT-CX-00-Rare-Bey-Get", "main_blades/normal/volt/cx-00.webp", "blade"),
     "variants": [
       { "name": "CX-00 Rare Bey Get (TT) (Default)", "image": getPartImage("Volt-TT-CX-00-Rare-Bey-Get", "main_blades/normal/volt/cx-00.webp", "blade"), "stackedImage": getPartImage("Volt-TT-CX-00-Rare-Bey-Get", "main_blades/stacked/volt/cx-00.webp", "blade"), "displayedName": "CX-00 (ValkyrieVolt Metal Coat: Gold (Rare Bey Get)) (TT)" },
-      { "name": "CX-00 (ValkyrieVolt Gunmetal Ver. (Rare Bey Get)) (TT)", "image": getPartImage("Volt-TT-CX-00-Rare-Bey-Get-Gunmetal-Ver", "main_blades/normal/volt/cx-00_gunmetal.webp", "blade", false), "stackedImage": getPartImage("Volt-TT-CX-00-Rare-Bey-Get-Gunmetal-Ver", "main_blades/stacked/volt/cx-00_gunmetal.webp", "blade", false), "comingSoon": true, "inProgress": true }//NEED IMAGE    
+      { "name": "CX-00 (ValkyrieVolt Gunmetal Ver. (Rare Bey Get)) (TT)", "image": getPartImage("Volt-TT-CX-00-Rare-Bey-Get-Gunmetal-Ver", "main_blades/normal/volt/cx-00_gunmetal.webp", "blade"), "stackedImage": getPartImage("Volt-TT-CX-00-Rare-Bey-Get-Gunmetal-Ver", "main_blades/stacked/volt/cx-00_gunmetal.webp", "blade"), "comingSoon": true }
     ]
   },
   {
@@ -16582,9 +16578,9 @@ export const allParts: Part[] = [
       { "name": "G1 3rd Prize (DranBrave Metal Coat: Bronze) (TT)", "image": getPartImage("Slash-TT-G1-3rd", "assist_blades/normal/s/bronze.webp", "assist blade"), "stackedImage": getPartImage("Slash-TT-G1-3rd", "assist_blades/stacked/s/bronze.webp", "assist blade") },
       { "name": "TT Mall Exclusive (DranBrave Metal Coat: Black) (TT)", "image": getPartImage("Slash-TT-ttmall_black", "assist_blades/normal/s/ttmall_black.webp", "assist blade"), "stackedImage": getPartImage("Slash-TT-ttmall_black", "assist_blades/stacked/s/ttmall_black.webp", "assist blade") },
       { "name": "CX-00 Rare Bey Get (KrakenWriggle) (TT)", "image": getPartImage("S-Slash-TT-CX-00-Rare-Bey-Get-KrakenWriggle", "assist_blades/normal/s/krakenwriggle.webp", "assist blade"), "stackedImage": getPartImage("S-Slash-TT-CX-00-Rare-Bey-Get-KrakenWriggle", "assist_blades/stacked/s/krakenwriggle.webp", "assist blade") },
-      { "name": "Hurricane Enlil IS (Starter) (HB)", "image": getPartImage("Slash-HurricaneEnlil", "assist_blades/normal/s/hurricaneenlil7-55t.webp", "assist blade", false), "stackedImage": getPartImage("Slash-HurricaneEnlil", "assist_blades/stacked/s/hurricaneenlil7-55t.webp", "assist blade", false), "inProgress": true }, //need image
+      { "name": "Hurricane Enlil IS (Starter) (HB)", "image": getPartImage("Slash-HurricaneEnlil", "assist_blades/normal/s/hurricaneenlil7-55t.webp", "assist blade"), "stackedImage": getPartImage("Slash-HurricaneEnlil", "assist_blades/stacked/s/hurricaneenlil7-55t.webp", "assist blade") },
       { "name": "AFC (NFL AFC and NFC Multipack) (HB)", "image": getPartImage("S-Slash-afc", "assist_blades/normal/s/afc.webp", "assist blade", false), "stackedImage": getPartImage("S-Slash-afc", "assist_blades/stacked/s/afc.webp", "assist blade", false), "inProgress": true }, //NEED IMAGE   
-      { "name": "CX-00 (ValkyrieVolt Gunmetal Ver. (Rare Bey Get)) (TT)", "image": getPartImage("S-Slash-ValkyrieVolt-Gunmetal", "assist_blades/normal/s/valkyrievolt_gunmetal.webp", "assist blade", false), "stackedImage": getPartImage("S-Slash-ValkryieVolt-Gunmetal", "assist_blades/stacked/s/valkyrievolt_gunmetal.webp", "assist blade", false), "inProgress": true, "comingSoon": true }, //NEED IMAGE    
+      { "name": "CX-00 (ValkyrieVolt Gunmetal Ver. (Rare Bey Get)) (TT)", "image": getPartImage("S-Slash-ValkyrieVolt-Gunmetal", "assist_blades/normal/s/valkyrievolt_gunmetal.webp", "assist blade"), "stackedImage": getPartImage("S-Slash-ValkryieVolt-Gunmetal", "assist_blades/stacked/s/valkyrievolt_gunmetal.webp", "assist blade"), "comingSoon": true },
     ]
   },
   {
@@ -19407,7 +19403,7 @@ export const allParts: Part[] = [
       "alsoShowUnder": ["Hasbro"],
       "image": getPartImage("5-50-CX-19-1", "ratchets/5-50/cx-19-1.webp", "ratchet"),
       "variants": [
-        { "name": "CX-19-1 (TT) (Default)", "image": getPartImage("5-50-CX-19-1", "ratchets/5-50/cx-19-1.webp", "ratchet") },
+        { "name": "CX-19-1 (TT) (Default)", "image": getPartImage("5-50-CX-19-1", "ratchets/5-50/cx-19-1.webp", "ratchet"), "displayedName": "CX-19-1 (TT)" },
         { "name": "CX-19-2 (TT)", "image": getPartImage("5-50-CX-19-2", "ratchets/5-50/cx-19-2.webp", "ratchet") },
         { "name": "CX-19-3 (TT)", "image": getPartImage("5-50-CX-19-3", "ratchets/5-50/cx-19-3.webp", "ratchet") },
         { "name": "Tread Croc TQ 5-50GN (Starter) (HB)", "image": getPartImage("5-50-tread-croc", "ratchets/5-50/cx-19-1.webp", "ratchet") },

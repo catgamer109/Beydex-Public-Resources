@@ -29,7 +29,7 @@ If you have any of the images that are currently needed that are listed in "need
 - Luv_v: Black BBLD DranDagger ratchet and bit
 - BeyGorr (TikTok and Instagram): BBLD boxes
 - stealthiccus: CX-18-2 Gold BrachioWhip parts
-- Xenon24: ratchets and bits for Chewbacca and Stormtrooper, PhoenixFeather Corocoro original
+- Xenon24: ratchets and bits for Chewbacca and Stormtrooper, PhoenixFeather Corocoro original, Hurricane Enlil blade parts
 - Aria Rhapsody: Dransword Metal Coat: Red (Winning Xtra Guide 2026)
 
 
