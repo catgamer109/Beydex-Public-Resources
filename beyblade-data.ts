@@ -7928,7 +7928,6 @@ export const allParts: Part[] = [
     "category": "Product",
     "series": ["Rare Bey Get", "CX"],
     "company": "Takara Tomy",
-    "comingSoon": true,
     "inProgress": true,
     "image": getPartImage("Product_CX-00_ValkyrieVolt_MetalCoat_Gunmetal", "products/takara_tomy/cx-00_valkyrievolt_gunmetal/beyblade.webp", "product box"), //need image
     "contents": [
@@ -7942,7 +7941,6 @@ export const allParts: Part[] = [
     "type": "Attack",
     "series": ["Rare Bey Get", "CX"],
     "company": "Takara Tomy",
-    "comingSoon": true,
     "image": getPartImage("Beyblade_CX-00_ValkyrieVolt_MetalCoat_Gunmetal_Image", "products/takara_tomy/cx-00_valkyrievolt_gunmetal/beyblade.webp", "beyblade"),
     "contents": [
       { "partId": "FullBlade_CX-00_ValkyrieVolt_MetalCoat_Gunmetal", "variantName": "ValkyrieVolt S" },
@@ -7956,7 +7954,6 @@ export const allParts: Part[] = [
     "category": "Full Blade",
     "series": ["Rare Bey Get", "CX"],
     "company": "Takara Tomy",
-    "comingSoon": true,
     "image": getPartImage("FullBlade_CX-00_ValkyrieVolt_MetalCoat_Gunmetal_Image", "products/takara_tomy/cx-00_valkyrievolt_gunmetal/fullblade.webp", "blade"),
     "contents": [
       { "partId": "Valkyrie-TT", "variantName": "CX-00 (ValkyrieVolt Gunmetal Ver. (Rare Bey Get)) (TT)" },
@@ -7975,7 +7972,6 @@ export const allParts: Part[] = [
     "category": "Product",
     "series": ["BX", "BXE"],
     "company": "Takara Tomy",
-    "comingSoon": true,
     "image": getPartImage("Product_BX-54_Image", "products/takara_tomy/bx-54/product.webp", "product box"),
     "contents": [
       { "partId": "Beyblade_BX-54", "variantName": "SiegSuperion 0-70LP" }
@@ -7988,7 +7984,6 @@ export const allParts: Part[] = [
     "type": "Balance",
     "series": ["BX", "BXE"],
     "company": "Takara Tomy",
-    "comingSoon": true,
     "image": getPartImage("Beyblade_BX-54_Image", "products/takara_tomy/bx-54/beyblade.webp", "beyblade"),
     "contents": [
       { "partId": "SiegSuperion", "variantName": "BX-54 (TT) (Default)" },
@@ -8003,7 +7998,6 @@ export const allParts: Part[] = [
     "category": "Product",
     "series": ["CX", "CXE"],
     "company": "Takara Tomy",
-    "comingSoon": true,
     "image": getPartImage("Product_CX-20_Image", "products/takara_tomy/cx-20/product.webp", "product box"),
     "contents": [
       { "partId": "Beyblade_CX-20", "variantName": "PhoenixForce WHM-65MT" },
@@ -8028,7 +8022,6 @@ export const allParts: Part[] = [
     "type": "Balance",
     "series": ["CX", "CXE"],
     "company": "Takara Tomy",
-    "comingSoon": true,
     "image": getPartImage("Beyblade_CX-20_Image", "products/takara_tomy/cx-20/beyblade.webp", "beyblade"),
     "contents": [
       { "partId": "Fullblade_CX-20", "variantName": "PhoenixForce WH" },
@@ -8039,12 +8032,10 @@ export const allParts: Part[] = [
   {
     "id": "Fullblade_CX-20",
     "name": "PhoenixForce WH",
-    "category": "Beyblades",
-    "type": "Balance",
+    "category": "Full Blade",
     "series": ["CX", "CXE"],
     "company": "Takara Tomy",
-    "comingSoon": true,
-    "image": getPartImage("Fullblade_CX-20_Image", "products/takara_tomy/cx-20/fullblade.webp", "beyblade"),
+    "image": getPartImage("Fullblade_CX-20_Image", "products/takara_tomy/cx-20/fullblade.webp", "full blade"),
     "contents": [
       { "partId": "Phoenix-TT", "variantName": "CX-20 (TT)" },
       { "partId": "W-Weight", "variantName": "CX-20 (TT) (Default)" },
@@ -8052,6 +8043,290 @@ export const allParts: Part[] = [
       { "partId": "H-Heavy-Assist", "variantName": "CX-20 (TT)" }
     ]
   },
+
+
+  // Coming Soon December 12
+  {
+    "id": "Product_CX-00_BahamutBlitz_Metal_Coat_Black",
+    "name": "CX-00 Starter BahamutBlitz BX1-50I Metal Coat: Black",
+    "category": "Product",
+    "series": ["CX", "CXE"],
+    "company": "Takara Tomy",
+    "comingSoon": true,
+    "image": getPartImage("Product_CX-00_BahamutBlitz_Metal_Coat_Black_Image", "products/takara_tomy/cx-00_bahamutblitz_black/product.webp", "product box"),
+    "contents": [
+      { "partId": "Beyblade_CX-00_BahamutBlitz_Metal_Coat_Black", "variantName": "BahamutBlitz BK1-50I" },
+      { "partId": "TT_WinderLauncher", "variantName": "CX-00 BahamutBlitz BK1-50I Metal Coat: Black (B4 Exclusive)" }
+    ]
+  },
+  {
+    "id": "Beyblade_CX-00_BahamutBlitz_Metal_Coat_Black",
+    "name": "BahamutBlitz BK1-50I",
+    "category": "Beyblades",
+    "type": "Attack",
+    "series": ["CX", "CXE"],
+    "company": "Takara Tomy",
+    "comingSoon": true,
+    "image": getPartImage("Beyblade_CX-00_BahamutBlitz_Metal_Coat_Black_Image", "products/takara_tomy/cx-00_bahamutblitz_black/beyblade.webp", "beyblade"),
+    "contents": [
+      { "partId": "FullBlade_CX-00_BahamutBlitz_Metal_Coat_Black", "variantName": "BahamutBlitz BK" },
+      { "partId": "1-50", "variantName": "CX-00 BahamutBlitz BK1-50I Metal Coat: Black (B4 Exclusive) (TT)" },
+      { "partId": "I", "variantName": "CX-00 BahamutBlitz BK1-50I Metal Coat: Black (B4 Exclusive) (TT)" }
+    ]
+  },
+  {
+    "id": "FullBlade_CX-00_BahamutBlitz_Metal_Coat_Black",
+    "name": "BahamutBlitz BK",
+    "category": "Full Blade",
+    "series": ["CX", "CXE"],
+    "company": "Takara Tomy",
+    "comingSoon": true,
+    "image": getPartImage("FullBlade_CX-00_BahamutBlitz_Metal_Coat_Black_Image", "products/takara_tomy/cx-00_bahamutblitz_black/fullblade.webp", "blade"),
+    "contents": [
+      { "partId": "Bahamut", "variantName": "CX-00 BahamutBlitz BK1-50I Metal Coat: Black (B4 Exclusive) (TT)" },
+      { "partId": "Blitz", "variantName": "CX-00 BahamutBlitz BK1-50I Metal Coat: Black (B4 Exclusive) (TT)" },
+      { "partId": "B-Break", "variantName": "CX-00 BahamutBlitz BK1-50I Metal Coat: Black (B4 Exclusive) (TT)" },
+      { "partId": "K-Knuckle-Assist", "variantName": "CX-00 BahamutBlitz BK1-50I Metal Coat: Black (B4 Exclusive) (TT)" }
+    ]
+  },
+
+
+
+  // Coming Soon December 26th
+
+  {
+    "id": "Product_UX-22",
+    "name": "UX-22 Starter VanishLucifer WW",
+    "category": "Product",
+    "series": ["UX", "UXE"],
+    "company": "Takara Tomy",
+    "comingSoon": true,
+    "image": getPartImage("Product_UX-22_Image", "products/takara_tomy/ux-22/product.webp", "product box"),
+    "contents": [
+      { "partId": "Beyblade_UX-22", "variantName": "VanishLucifer WW" },
+      { "partId": "TT_LongWinderLauncher", "variantName": "UX-22" }
+    ]
+  },
+  {
+    "id": "Beyblade_UX-22",
+    "name": "VanishLucifer WW",
+    "category": "Beyblades",
+    "type": "Defense",
+    "series": ["UX", "UXE"],
+    "company": "Takara Tomy",
+    "comingSoon": true,
+    "image": getPartImage("Beyblade_UX-22_Image", "products/takara_tomy/ux-22/beyblade.webp", "beyblade"),
+    "contents": [
+      { "partId": "VanishLucifer", "variantName": "UX-22 (TT) (Default)" },
+      { "partId": "WW", "variantName": "UX-22 (TT)" }
+    ]
+  },
+
+
+  // Random Booster Vol. 12
+  {
+    "id": "Product_BX-55-1",
+    "name": "BX-55-1 Random Booster Vol. 12",
+    "category": "Product",
+    "series": ["BX", "BXE"],
+    "company": "Takara Tomy",
+    "comingSoon": true,
+    "image": getPartImage("Product_BX-55-1_Image", "products/takara_tomy/bx-55-1/product.webp", "product box"),
+    "contents": [
+      { "partId": "Beyblade_BX-55-1", "variantName": "HorusShatter 3-85MO" },
+    ]
+  },
+  {
+    "id": "Beyblade_BX-55-1",
+    "name": "HorusShatter 3-85MO",
+    "category": "Beyblades",
+    "type": "Stamina",
+    "series": ["BX", "BXE"],
+    "company": "Takara Tomy",
+    "comingSoon": true,
+    "image": getPartImage("Beyblade_BX-55-1_Image", "products/takara_tomy/bx-55-1/beyblade.webp", "beyblade"),
+    "contents": [
+      { "partId": "HorusShatter", "variantName": "BX-55-1 (TT) (Default)" },
+      { "partId": "3-85", "variantName": "BX-55-1 (TT)" }, //NEED IMAGE
+      { "partId": "MO", "variantName": "BX-55-1 (TT)" }
+    ]
+  },
+
+  {
+    "id": "Product_BX-55-2",
+    "name": "BX-55-2 Random Booster Vol. 12",
+    "category": "Product",
+    "series": ["BX", "BXE"],
+    "company": "Takara Tomy",
+    "comingSoon": true,
+    "image": getPartImage("Product_BX-55-2_Image", "products/takara_tomy/bx-55-2/product.webp", "product box"),
+    "contents": [
+      { "partId": "Beyblade_BX-55-2", "variantName": "HorusShatter 1-60BS" },
+    ]
+  },
+  {
+    "id": "Beyblade_BX-55-2",
+    "name": "HorusShatter 1-60BS",
+    "category": "Beyblades",
+    "type": "Defense",
+    "series": ["BX", "BXE"],
+    "company": "Takara Tomy",
+    "comingSoon": true,
+    "image": getPartImage("Beyblade_BX-55-2_Image", "products/takara_tomy/bx-55-2/beyblade.webp", "beyblade"),
+    "contents": [
+      { "partId": "HorusShatter", "variantName": "BX-55-2 (TT)" },
+      { "partId": "1-60", "variantName": "BX-55-2 (TT)" }, //NEED IMAGE
+      { "partId": "BS", "variantName": "BX-55-2 (TT)" }  //NEED IMAGE
+    ]
+  },
+
+  {
+    "id": "Product_BX-55-3",
+    "name": "BX-55-3 Random Booster Vol. 12",
+    "category": "Product",
+    "series": ["BX", "BXE"],
+    "company": "Takara Tomy",
+    "comingSoon": true,
+    "image": getPartImage("Product_BX-55-3_Image", "products/takara_tomy/bx-55-3/product.webp", "product box"),
+    "contents": [
+      { "partId": "Beyblade_BX-55-3", "variantName": "LeonFang T9-65HT" },
+    ]
+  },
+  {
+    "id": "Beyblade_BX-55-3",
+    "name": "LeonFang T9-65HT",
+    "category": "Beyblades",
+    "type": "Balance",
+    "series": ["CX"],
+    "company": "Takara Tomy",
+    "comingSoon": true,
+    "image": getPartImage("Beyblade_BX-55-3_Image", "products/takara_tomy/bx-55-3/beyblade.webp", "beyblade"),
+    "contents": [
+      { "partId": "Fullblade_BX-55-3", "variantName": "LeonFang T" },
+      { "partId": "9-65", "variantName": "BX-55-3 (TT)" }, //NEED IMAGE
+      { "partId": "HT", "variantName": "BX-55-3 (TT)" } //NEED IMAGE
+    ]
+  },
+  {
+    "id": "Fullblade_BX-55-3",
+    "name": "LeonFang T",
+    "category": "Full Blade",
+    "series": ["CX"],
+    "company": "Takara Tomy",
+    "comingSoon": true,
+    "image": getPartImage("Fullblade_BX-55-3_Image", "products/takara_tomy/bx-55-3/fullblade.webp", "full blade"),
+    "contents": [
+      { "partId": "Leon-TT", "variantName": "BX-55-3 (TT)" },
+      { "partId": "Fang-TT", "variantName": "BX-55-3 (TT)" },
+      { "partId": "T-Turn", "variantName": "BX-55-3 (TT)" }
+    ]
+  },
+
+  {
+    "id": "Product_BX-55-4",
+    "name": "BX-55-4 Random Booster Vol. 12",
+    "category": "Product",
+    "series": ["BX", "BXE"],
+    "company": "Takara Tomy",
+    "comingSoon": true,
+    "image": getPartImage("Product_BX-55-4_Image", "products/takara_tomy/bx-55-4/product.webp", "product box"),
+    "contents": [
+      { "partId": "Beyblade_BX-55-4", "variantName": "FoxBlast R6-70A" },
+    ]
+  },
+  {
+    "id": "Beyblade_BX-55-4",
+    "name": "FoxBlast R6-70A",
+    "category": "Beyblades",
+    "type": "Attack",
+    "series": ["CX"],
+    "company": "Takara Tomy",
+    "comingSoon": true,
+    "image": getPartImage("Beyblade_BX-55-4_Image", "products/takara_tomy/bx-55-4/beyblade.webp", "beyblade"),
+    "contents": [
+      { "partId": "Fullblade_BX-55-4", "variantName": "FoxBlast R" },
+      { "partId": "6-70", "variantName": "BX-55-4 (TT)" }, //NEED IMAGE
+      { "partId": "A", "variantName": "BX-55-4 (TT)" }  //NEED IMAGE
+    ]
+  },
+  {
+    "id": "Fullblade_BX-55-4",
+    "name": "FoxBlast R",
+    "category": "Full Blade",
+    "series": ["CX"],
+    "company": "Takara Tomy",
+    "comingSoon": true,
+    "image": getPartImage("Fullblade_BX-55-4_Image", "products/takara_tomy/bx-55-4/fullblade.webp", "full blade"),
+    "contents": [
+      { "partId": "Fox-LockChip", "variantName": "BX-55-4 (TT)" }, //NEED IMAGE
+      { "partId": "Blast-TT", "variantName": "BX-55-4 (TT)" }, //NEED IMAGE
+      { "partId": "R-Round", "variantName": "BX-55-4 (TT)" } //NEED IMAGE
+    ]
+  },
+  {
+    "id": "Product_BX-55-5",
+    "name": "BX-55-5 Random Booster Vol. 12",
+    "category": "Product",
+    "series": ["BX", "BXE"],
+    "company": "Takara Tomy",
+    "comingSoon": true,
+    "image": getPartImage("Product_BX-55-5_Image", "products/takara_tomy/bx-55-5/product.webp", "product box"),
+    "contents": [
+      { "partId": "Beyblade_BX-55-5", "variantName": "TriceraPress 4-60DS" },
+    ]
+  },
+  {
+    "id": "Beyblade_BX-55-5",
+    "name": "TriceraPress 4-60DS",
+    "category": "Beyblades",
+    "type": "Defense",
+    "series": ["BX"],
+    "company": "Takara Tomy",
+    "comingSoon": true,
+    "image": getPartImage("Beyblade_BX-55-5_Image", "products/takara_tomy/bx-55-5/beyblade.webp", "beyblade"),
+    "contents": [
+      { "partId": "TriceraPress", "variantName": "BX-55-5 (TT)" },
+      { "partId": "4-60", "variantName": "BX-55-5 (TT)" }, //NEED IMAGE
+      { "partId": "DS", "variantName": "BX-55-5 (TT)" } //NEED IMAGE
+    ]
+  },
+
+  {
+    "id": "Product_BX-55-6",
+    "name": "BX-55-6 Random Booster Vol. 12",
+    "category": "Product",
+    "series": ["BX", "BXE"],
+    "company": "Takara Tomy",
+    "comingSoon": true,
+    "image": getPartImage("Product_BX-55-5_Image", "products/takara_tomy/bx-55-6/product.webp", "product box"),
+    "contents": [
+      { "partId": "Beyblade_BX-55-6", "variantName": "ClockMirage 4-55MO" },
+    ]
+  },
+  {
+    "id": "Beyblade_BX-55-6",
+    "name": "ClockMirage 4-55MO",
+    "category": "Beyblades",
+    "type": "Stamina",
+    "series": ["UX"],
+    "company": "Takara Tomy",
+    "comingSoon": true,
+    "image": getPartImage("Beyblade_BX-55-6_Image", "products/takara_tomy/bx-55-6/beyblade.webp", "beyblade"),
+    "contents": [
+      { "partId": "ClockMirage", "variantName": "BX-55-6 (TT)" },
+      { "partId": "4-55", "variantName": "BX-55-6 (TT)" }, //NEED IMAGE
+      { "partId": "MO", "variantName": "BX-55-6 (TT)" } //NEED IMAGE
+    ]
+  },
+
+
+
+
+
+
+
+
+
 
 
 
@@ -12168,7 +12443,6 @@ export const allParts: Part[] = [
     "type": "Balance",
     "series": ["CX"],
     "company": "Hasbro",
-    "inProgress": true,
     "image": getPartImage("Beyblade_AFC_Image", "products/hasbro/nfl_nfc_afc/beyblade_afc.webp", "beyblade"),
     "contents": [
       { "partId": "Fullblade_AFC", "variantName": "Courage Dran S" },
@@ -12182,7 +12456,6 @@ export const allParts: Part[] = [
     "category": "Full Blade",
     "series": ["CX"],
     "company": "Hasbro",
-    "inProgress": true,
     "image": getPartImage("FullBlade_Courage_Dran_Image", "products/hasbro/nfl_nfc_afc/fullblade_afc.webp", "blade"),
     "contents": [
       { "partId": "AFC", "variantName": "AFC Black (NFL AFC and NFC Multipack) (HB)" },
@@ -12198,7 +12471,6 @@ export const allParts: Part[] = [
     "type": "Stamina",
     "series": ["CX"],
     "company": "Hasbro",
-    "inProgress": true,
     "image": getPartImage("Beyblade_Dagger-Dran-7-55K_Image", "products/hasbro/nfl_nfc_afc/beyblade_nfc.webp", "beyblade"),
     "contents": [
       { "partId": "Fullblade_NFC", "variantName": "Arc Wizard R" },
@@ -12212,7 +12484,6 @@ export const allParts: Part[] = [
     "category": "Full Blade",
     "series": ["CX"],
     "company": "Hasbro",
-    "inProgress": true,
     "image": getPartImage("FullBlade_Arc_Wizard_Image", "products/hasbro/nfl_nfc_afc/fullblade_nfc.webp", "blade"),
     "contents": [
       { "partId": "NFC", "variantName": "NFC White (NFL AFC and NFC Multipack) (HB)" },
@@ -12471,6 +12742,51 @@ export const allParts: Part[] = [
       { "partId": "DoctorDoom", "variantName": "Doctor Doom 0-80LO (Mister Fantastic and Doctor Doom Multipack) (Default) (HB)" },
       { "partId": "0-80", "variantName": "Doctor Doom 0-80LO (Mister Fantastic and Doctor Doom Multipack) (HB)" },
       { "partId": "LO", "variantName": "Doctor Doom 0-80LO (Mister Fantastic and Doctor Doom Multipack) (HB)" }
+    ]
+  },
+
+  // Coming Soon January 1st
+  {
+    "id": "Product_LightningHunters_Multipack",
+    "name": "Lightning Hunters Multipack",
+    "category": "Product",
+    "series": ["CX", "BX"],
+    "company": "Hasbro",
+    "comingSoon": true,
+    "image": getPartImage("Product_LightningHunters_Multipack_Image", "products/hasbro/lightning_hunters_multipack/product.webp", "product box"),
+    "contents": [
+      { "partId": "Beyblade_HuntWolf_LightningHunters", "variantName": "Hunt Wolf F 0-60DB" },
+      { "partId": "Beyblade_Shelter_Drake_Stock_Starter", "variantName": "Shelter Drake 7-80GP" },
+      { "partId": "Beyblade_Pearl_Tiger_Stock_Dual_Pack", "variantName": "Pearl Tiger 3-60U" }
+    ]
+  },
+  {
+    "id": "Beyblade_HuntWolf_LightningHunters",
+    "name": "Hunt Wolf F 0-60DB",
+    "category": "Beyblades",
+    "type": "Stamina",
+    "series": ["CX"],
+    "company": "Hasbro",
+    "comingSoon": true,
+    "image": getPartImage("Beyblade_HuntWolf_LightningHunters_Image", "products/hasbro/lightning_hunters_multipack/beyblade.webp", "beyblade"),
+    "contents": [
+      { "partId": "FullBlade_HuntWolf_LightningHunters", "variantName": "Hunt Wolf F" },
+      { "partId": "0-60", "variantName": "Lightning Hunters Multipack (HB)" },
+      { "partId": "DB", "variantName": "Lightning Hunters Multipack (HB)" }
+    ]
+  },
+  {
+    "id": "FullBlade_HuntWolf_LightningHunters",
+    "name": "Hunt Wolf F",
+    "category": "Full Blade",
+    "series": ["CX"],
+    "company": "Hasbro",
+    "comingSoon": true,
+    "image": getPartImage("FullBlade_HuntWolf_LightningHunters_Image", "products/hasbro/lightning_hunters_multipack/fullblade.webp", "blade"),
+    "contents": [
+      { "partId": "Wolf-LockChip-TT", "variantName": "Lightning Hunters Multipack (HB)" },
+      { "partId": "Hunt-TT", "variantName": "Lightning Hunters Multipack (HB)" },
+      { "partId": "F-Free-Assist", "variantName": "Lightning Hunters Multipack (HB)" }
     ]
   },
 
@@ -12903,7 +13219,8 @@ export const allParts: Part[] = [
     "identicalId": ["BraceTriceratops"],
     "image": getPartImage("TriceraPress-BX-44", "blades/tricerapress/bx-44.webp", "blade"),
     "variants": [
-      { "name": "BX-44 (TT) (Default)", "image": getPartImage("TriceraPress-BX-44", "blades/tricerapress/bx-44.webp", "blade"), "displayedName": "BX-44 (TT)" }
+      { "name": "BX-44 (TT) (Default)", "image": getPartImage("TriceraPress-BX-44", "blades/tricerapress/bx-44.webp", "blade"), "displayedName": "BX-44 (TT)" },
+      { "name": "BX-55-5 (TT)", "image": getPartImage("TriceraPress-BX-55-5", "blades/tricerapress/bx-55-5.webp", "blade"), "comingSoon": true }
     ]
   },
   {
@@ -13280,7 +13597,8 @@ export const allParts: Part[] = [
       { "name": "UX-16-1 (TT) (Default)", "image": getPartImage("ClockMirage-UX-16-1", "blades/clockmirage/ux-16-1.webp", "blade"), "displayedName": "UX-16-1 (TT)" },
       { "name": "UX-16-2 (TT)", "image": getPartImage("ClockMirage-UX-16-2", "blades/clockmirage/ux-16-2.webp", "blade") },
       { "name": "UX-16-3 (TT)", "image": getPartImage("ClockMirage-UX-16-3", "blades/clockmirage/ux-16-3.webp", "blade") },
-      { "name": "UX-00 Metal Coat: Black (Corocoro Mail Order Fate Rewinder Ver.) (TT)", "image": getPartImage("ClockMirage-Fate-Rewinder", "blades/clockmirage/faterewinder.webp", "blade") }
+      { "name": "UX-00 Metal Coat: Black (Corocoro Mail Order Fate Rewinder Ver.) (TT)", "image": getPartImage("ClockMirage-Fate-Rewinder", "blades/clockmirage/faterewinder.webp", "blade") },
+      { "name": "BX-55-6 (TT)", "image": getPartImage("ClockMirage-BX-55-6", "blades/clockmirage/bx-55-6.webp", "blade"), "comingSoon": true },
     ]
   },
   {
@@ -13459,7 +13777,7 @@ export const allParts: Part[] = [
     "image": getPartImage("ShelterDrake-Hasbro-Shelter Drake 7-80GP (Starter)", "blades/shelterdrake-hasbro/default.webp", "blade"),
     "identicalId": ["ShelterDrake"],
     "variants": [
-      { "name": "Shelter Drake 7-80GP (Starter) (HB) (Default)", "image": getPartImage("ShelterDrake-Hasbro-Shelter Drake 7-80GP (Starter)", "blades/shelterdrake-hasbro/default.webp", "blade"), "displayedName": "Shelter Drake 7-80GP (Starter) (HB)" },
+      { "name": "Shelter Drake 7-80GP (Starter) (HB) (Default)", "image": getPartImage("ShelterDrake-Hasbro-Shelter Drake 7-80GP (Starter)", "blades/shelterdrake-hasbro/default.webp", "blade"), "displayedName": "Shelter Drake 7-80GP (Starter, Lightning Hunters Multipack) (HB)" },
       { "name": "Shelter Drake 5-70O (Booster) (HB)", "image": getPartImage("ShelterDrake-BX-39-2", "blades/shelterdrake-hasbro/5-70o.webp", "blade") },
     ]
   },
@@ -13674,7 +13992,7 @@ export const allParts: Part[] = [
     "image": getPartImage("PearlTiger-Pearl Tiger 3-60U (Dual Pack)", "blades/pearltiger/default.webp", "blade"),
     "identicalId": ["WeissTiger"],
     "variants": [
-      { "name": "Pearl Tiger 3-60U (Dual Pack) (HB) (Default)", "image": getPartImage("PearlTiger-Pearl Tiger 3-60U (Dual Pack)", "blades/pearltiger/default.webp", "blade"), "displayedName": "Pearl Tiger 3-60U (Dual Pack, Rival Rumble Pack) (HB)" },
+      { "name": "Pearl Tiger 3-60U (Dual Pack) (HB) (Default)", "image": getPartImage("PearlTiger-Pearl Tiger 3-60U (Dual Pack)", "blades/pearltiger/default.webp", "blade"), "displayedName": "Pearl Tiger 3-60U (Dual Pack, Rival Rumble Pack, Lightning Hunters Multipack) (HB)" },
       { "name": "Pearl Tiger 3-85WB (Dual Pack) (HB)", "image": getPartImage("Pearl-Tiger-3-85WB", "blades/pearltiger/pearltigercoilorochi.webp", "blade") }
     ]
   },
@@ -14493,7 +14811,7 @@ export const allParts: Part[] = [
     "image": getPartImage("SharkScale-UX-15", "blades/sharkscale/ux-15.webp", "blade"),
     "variants": [
       { "name": "UX-15 (TT) (Default)", "image": getPartImage("SharkScale-UX-15", "blades/sharkscale/ux-15.webp", "blade"), "displayedName": "UX-15 (TT)" },
-      { "name": "CX-20 (TT)", "image": getPartImage("SharkScale-CX-20", "blades/sharkscale/cx-20.webp", "blade"), "comingSoon": true }
+      { "name": "CX-20 (TT)", "image": getPartImage("SharkScale-CX-20", "blades/sharkscale/cx-20.webp", "blade")}
     ]
   },
   {
@@ -14775,7 +15093,7 @@ export const allParts: Part[] = [
       { "name": "UX-04 (TT)", "image": getPartImage("WizardRod-UX-04", "blades/wizardrod/ux-04.webp", "blade") },
       { "name": "BX-35-4 (TT)", "image": getPartImage("WizardRod-BX-35-4", "blades/wizardrod/bx-35-4.webp", "blade") },
       { "name": "G3 3rd Prize (WizardRod Metal Coat Gold) (TT)", "image": getPartImage("WizardRod-G3-1st-Prize", "blades/wizardrod/g3.webp", "blade"), "displayedName": "UX-00 Metal Coat: Gold (G3 1st Prize) (TT)" },
-      { "name": "CX-20 (TT)", "image": getPartImage("WizardRod-CX-20", "blades/wizardrod/cx-20.webp", "blade"), "comingSoon": true }
+      { "name": "CX-20 (TT)", "image": getPartImage("WizardRod-CX-20", "blades/wizardrod/cx-20.webp", "blade")}
     ]
   },
   {
@@ -15389,10 +15707,9 @@ export const allParts: Part[] = [
     "spinDirection": "Right",
     "weight": 39.99,
     "identicalId": ["SuppressSuperion"],
-    "comingSoon": true,
     "image": getPartImage("BX-54_Image", "blades/siegsuperion/bx-54.webp", "blade"),
     "variants": [
-      { "name": "BX-54 (TT) (Default)", "image": getPartImage("BX-54_Image", "blades/siegsuperion/bx-54.webp", "blade"), "displayedName": "BX-54 (TT)", "comingSoon": true }
+      { "name": "BX-54 (TT) (Default)", "image": getPartImage("BX-54_Image", "blades/siegsuperion/bx-54.webp", "blade"), "displayedName": "BX-54 (TT)"}
     ]
   },
 
@@ -15468,14 +15785,49 @@ export const allParts: Part[] = [
     "series": ["BX"],
     "company": "Takara Tomy",
     "spinDirection": "Right",
-    "comingSoon": true,
     //"weight": 39.99,
     "identicalId": ["HellsScythe", "ScytheIncendio"],
     "image": getPartImage("HellsScythe_2.0-CX-20_Image", "blades/hellsscythe_2.0/cx-20.webp", "blade"),
     "variants": [
-      { "name": "CX-20 (TT) (Default)", "image": getPartImage("HellsScythe_2.0-CX-20_Image", "blades/hellsscythe_2.0/cx-20.webp", "blade"), "displayedName": "CX-20 (TT)", "comingSoon": true }
+      { "name": "CX-20 (TT) (Default)", "image": getPartImage("HellsScythe_2.0-CX-20_Image", "blades/hellsscythe_2.0/cx-20.webp", "blade"), "displayedName": "CX-20 (TT)"}
     ]
   },
+  {
+    "id": "VanishLucifer",
+    "name": "VanishLucifer",
+    "category": "Blade",
+    "type": "Defense",
+    "series": ["UX", "UXE"],
+    "company": "Takara Tomy",
+    "spinDirection": "Right",
+    "comingSoon": true,
+    //"weight": 39.99,
+    //"identicalId": ["""],
+    "image": getPartImage("VanishLucifer_Image", "blades/vanishlucifer/ux-22.webp", "blade"), //ADD IMAGE
+    "variants": [
+      { "name": "UX-22 (TT) (Default)", "image": getPartImage("VanishLucifer_Image", "blades/vanishlucifer/ux-22.webp", "blade"), "displayedName": "UX-22 (TT)", "comingSoon": true }
+    ]
+  },
+  {
+    "id": "HorusShatter",
+    "name": "HorusShatter",
+    "category": "Blade",
+    "type": "Stamina",
+    "series": ["BX", "BXE"],
+    "company": "Takara Tomy",
+    "spinDirection": "Right",
+    "identicalId": ["ShatterHorus"],
+    "comingSoon": true,
+    "weight": 32.99,
+    "image": getPartImage("BX-55-1_HorusShatter", "blades/horusshatter/bx-55-1.webp", "blade"), //ADD IMAGES
+    "variants": [
+      { "name": "BX-55-1 (TT) (Default)", "image": getPartImage("BX-55-1_HorusShatter", "blades/horusshatter/bx-55-1.webp", "blade"), "displayedName": "BX-55-1 (TT)", "comingSoon": true },
+      { "name": "BX-55-2 (TT)", "image": getPartImage("BX-55-2_HorusShatter", "blades/horusshatter/bx-55-2.webp", "blade"), "comingSoon": true },
+    ]
+  },
+
+
+
 
 
 
@@ -15586,7 +15938,8 @@ export const allParts: Part[] = [
       { "name": "CX-06-1 (TT) (Default)", "image": getPartImage("Fox-TT-CX-06-1", "lock_chips/normal/fox/cx-06-1.webp", "lock chip"), "stackedImage": getPartImage("Fox-TT-CX-06-1", "lock_chips/stacked/fox/cx-06-1.webp", "lock chip"), "displayedName": "CX-06-1 (TT)" },
       { "name": "Brush Fox J 9-70GR (Starter) (HB)", "image": getPartImage("Fox-TT-CX-06-1", "lock_chips/normal/fox/brushfox.webp", "lock chip"), "stackedImage": getPartImage("Fox-TT-CX-06-1", "lock_chips/stacked/fox/brushfox.webp", "lock chip") },
       { "name": "CX-06-2 (TT)", "image": getPartImage("Fox-TT-CX-06-2", "lock_chips/normal/fox/cx-06-2.webp", "lock chip"), "stackedImage": getPartImage("Fox-TT-CX-06-2", "lock_chips/stacked/fox/cx-06-2.webp", "lock chip") },
-      { "name": "CX-06-3 (TT)", "image": getPartImage("Fox-TT-CX-06-3", "lock_chips/normal/fox/cx-06-3.webp", "lock chip"), "stackedImage": getPartImage("Fox-TT-CX-06-3", "lock_chips/stacked/fox/cx-06-3.webp", "lock chip") }
+      { "name": "CX-06-3 (TT)", "image": getPartImage("Fox-TT-CX-06-3", "lock_chips/normal/fox/cx-06-3.webp", "lock chip"), "stackedImage": getPartImage("Fox-TT-CX-06-3", "lock_chips/stacked/fox/cx-06-3.webp", "lock chip") },
+      { "name": "BX-55-4 (TT)", "image": getPartImage("Fox-TT-BX-55-4", "lock_chips/normal/fox/bx-55-4.webp", "lock chip", false), "stackedImage": getPartImage("Fox-TT-Bx-55-4", "lock_chips/stacked/fox/bx-55-5.webp", "lock chip", false), "comingSoon": true, "inProgress": true }
     ]
   },
   {
@@ -15662,7 +16015,9 @@ export const allParts: Part[] = [
     "partStack60": true,
     "variants": [
       { "name": "CX-10 (TT) (Default)", "image": getPartImage("Wolf-TT-CX-10", "lock_chips/normal/wolf/cx-10.webp", "lock chip"), "stackedImage": getPartImage("Wolf-TT-CX-10", "lock_chips/stacked/wolf/cx-10.webp", "lock chip"), "displayedName": "CX-10 (TT)" },
-      { "name": "BX-50-5 (TT)", "image": getPartImage("Wolf-TT-BX-50-5", "lock_chips/normal/wolf/bx-50-5.webp", "lock chip"), "stackedImage": getPartImage("Wolf-TT-BX-50-5", "lock_chips/stacked/wolf/bx-50-5.webp", "lock chip") }
+      { "name": "BX-50-5 (TT)", "image": getPartImage("Wolf-TT-BX-50-5", "lock_chips/normal/wolf/bx-50-5.webp", "lock chip"), "stackedImage": getPartImage("Wolf-TT-BX-50-5", "lock_chips/stacked/wolf/bx-50-5.webp", "lock chip") },
+      { "name": "Lightning Hunters Multipack (HB)", "image": getPartImage("Wolf-HB-LightningHunters", "lock_chips/normal/wolf/cx-10.webp", "lock chip"), "stackedImage": getPartImage("Wolf-HB-LightningHunters", "lock_chips/stacked/wolf/cx-10.webp", "lock chip"), "comingSoon": true },
+
     ]
   },
   {
@@ -15697,7 +16052,7 @@ export const allParts: Part[] = [
     "unique": true,
     "variants": [
       { "name": "CX-00 Rare Bey Get (TT) (Default)", "image": getPartImage("Valkyrie-TT-CX-00-Rare-Bey-Get", "lock_chips/normal/valkyrie/rbg.webp", "lock chip"), "stackedImage": getPartImage("Valkyrie-TT-CX-00-Rare-Bey-Get", "lock_chips/stacked/valkyrie/rbg.webp", "lock chip"), "displayedName": "CX-00 (ValkyrieVolt Metal Coat: Gold (Rare Bey Get)) (TT)" },
-      { "name": "CX-00 (ValkyrieVolt Gunmetal Ver. (Rare Bey Get)) (TT)", "image": getPartImage("Valkyrie-TT-CX-00-Rare-Bey-Get-Gunmetal-Ver", "lock_chips/normal/valkyrie/gunmetal.webp", "lock chip"), "stackedImage": getPartImage("Valkyrie-TT-CX-00-Rare-Bey-Get-Gunmetal-Ver", "lock_chips/stacked/valkyrie/gunmetal.webp", "lock chip"), "comingSoon": true }
+      { "name": "CX-00 (ValkyrieVolt Gunmetal Ver. (Rare Bey Get)) (TT)", "image": getPartImage("Valkyrie-TT-CX-00-Rare-Bey-Get-Gunmetal-Ver", "lock_chips/normal/valkyrie/gunmetal.webp", "lock chip"), "stackedImage": getPartImage("Valkyrie-TT-CX-00-Rare-Bey-Get-Gunmetal-Ver", "lock_chips/stacked/valkyrie/gunmetal.webp", "lock chip") }
     ]
   },
   {
@@ -15761,7 +16116,8 @@ export const allParts: Part[] = [
     "image": getPartImage("Leon-TT", "lock_chips/normal/leon/evobattle.webp", "lock chip"),
     "variants": [
       { "name": "Beyblade X Evobattle (LeonFang) (TT) (Default)", "image": getPartImage("Leon-TT-Evobattle", "lock_chips/normal/leon/evobattle.webp", "lock chip"), "stackedImage": getPartImage("Leon-TT-Evobattle", "lock_chips/stacked/leon/evobattle.webp", "lock chip"), "displayedName": "Beyblade X Evobattle (LeonFang Red Ver.) (TT)" },
-      { "name": "Fang Leon T 4-60U (Starter) (HB)", "image": getPartImage("Leon-TT-leonfang", "lock_chips/normal/leon/fangleon.webp", "lock chip"), "stackedImage": getPartImage("Leon-TT-leonfang", "lock_chips/stacked/leon/fangleon.webp", "lock chip") }
+      { "name": "Fang Leon T 4-60U (Starter) (HB)", "image": getPartImage("Leon-TT-leonfang", "lock_chips/normal/leon/fangleon.webp", "lock chip"), "stackedImage": getPartImage("Leon-TT-leonfang", "lock_chips/stacked/leon/fangleon.webp", "lock chip") },
+      { "name": "BX-55-3 (TT)", "image": getPartImage("Leon-TT-BX-55-3", "lock_chips/normal/leon/bx-55-3.webp", "lock chip"), "stackedImage": getPartImage("Leon-TT-BX-55-3", "lock_chips/stacked/leon/bx-55-3.webp", "lock chip"), "comingSoon": true }
     ]
   },
   {
@@ -15775,7 +16131,7 @@ export const allParts: Part[] = [
     "image": getPartImage("Phoenix-TT", "lock_chips/normal/phoenix/cx-12.webp", "lock chip"),
     "variants": [
       { "name": "CX-12 (TT) (Default)", "image": getPartImage("Phoenix-TT", "lock_chips/normal/phoenix/cx-12.webp", "lock chip"), "stackedImage": getPartImage("Phoenix-TT", "lock_chips/stacked/phoenix/cx-12.webp", "lock chip"), "partStack60": true, "displayedName": "CX-12 (TT)" },
-      { "name": "CX-20 (TT)", "image": getPartImage("Phoenix-TT", "lock_chips/normal/phoenix/cx-20.webp", "lock chip"), "stackedImage": getPartImage("Phoenix-TT", "lock_chips/stacked/phoenix/cx-20.webp", "lock chip"), "comingSoon": true }
+      { "name": "CX-20 (TT)", "image": getPartImage("Phoenix-TT", "lock_chips/normal/phoenix/cx-20.webp", "lock chip"), "stackedImage": getPartImage("Phoenix-TT", "lock_chips/stacked/phoenix/cx-20.webp", "lock chip")}
     ]
   },
   {
@@ -15794,6 +16150,7 @@ export const allParts: Part[] = [
       { "name": "CX-16 (TT)", "image": getPartImage("Bahamut-StartDash", "lock_chips/normal/bahamut/cx-16.webp", "lock chip"), "stackedImage": getPartImage("Bahamut-StartDash", "lock_chips/stacked/bahamut/cx-16.webp", "lock chip") },
       { "name": "Blitz Bahamut BK 1-50I (Starter) (HB)", "image": getPartImage("Bahamut-cx-13", "lock_chips/normal/bahamut/cx-13.webp", "lock chip"), "stackedImage": getPartImage("Bahamut-cx-13", "lock_chips/stacked/bahamut/cx-13.webp", "lock chip") },
       { "name": "Corocoro (BahamutBlitz Metal Coat: Yellow) (TT)", "image": getPartImage("Bahamut-Corocoro-Yellow", "lock_chips/normal/bahamut/corocoro_yellow.webp", "lock chip",), "stackedImage": getPartImage("Bahamut-corocoro-yellow", "lock_chips/stacked/bahamut/corocoro_yellow.webp", "lock chip",), "displayedName": "Corocoro Lottery/Full Color Manga Vol. 4 (BahamutBlitz Metal Coat: Yellow) (TT)" },
+      { "name": "CX-00 BahamutBlitz BK1-50I Metal Coat: Black (B4 Exclusive) (TT)", "image": getPartImage("Bahamut-Black", "lock_chips/normal/bahamut/bahamutblitz_black.webp", "lock chip"), "stackedImage": getPartImage("Bahamut-Black", "lock_chips/stacked/bahamut/bahamutblitz_black.webp", "lock chip"), "comingSoon": true },
     ]
   },
   {
@@ -15945,12 +16302,11 @@ export const allParts: Part[] = [
     "series": ["CX"],
     "company": "Hasbro",
     "spinDirection": "Right",
-    "inProgress": true,
     "weight": 1.77,
-    "image": getPartImage("AFC", "lock_chips/normal/afc/default.webp", "lock chip", false),
+    "image": getPartImage("AFC", "lock_chips/normal/afc/default.webp", "lock chip"),
     "variants": [
-      { "name": "AFC Black (NFL AFC and NFC Multipack) (HB)", "image": getPartImage("AFC", "lock_chips/normal/afc/default.webp", "lock chip", false), "stackedImage": getPartImage("AFC", "lock_chips/stacked/afc/default.webp", "lock chip", false), "inProgress": true },//NEED IMAGE
-      { "name": "AFC Red (NFL AFC and NFC Multipack) (HB)", "image": getPartImage("AFC-2", "lock_chips/normal/afc/2.webp", "lock chip", false), "stackedImage": getPartImage("AFC-2", "lock_chips/stacked/afc/2.webp", "lock chip", false), "inProgress": true },//NEED IMAGE
+      { "name": "AFC Black (NFL AFC and NFC Multipack) (HB)", "image": getPartImage("AFC", "lock_chips/normal/afc/default.webp", "lock chip"), "stackedImage": getPartImage("AFC", "lock_chips/stacked/afc/default.webp", "lock chip") },
+      { "name": "AFC Red (NFL AFC and NFC Multipack) (HB)", "image": getPartImage("AFC-2", "lock_chips/normal/afc/2.webp", "lock chip"), "stackedImage": getPartImage("AFC-2", "lock_chips/stacked/afc/2.webp", "lock chip") },
     ]
   },
   {
@@ -15960,12 +16316,11 @@ export const allParts: Part[] = [
     "series": ["CX"],
     "company": "Hasbro",
     "spinDirection": "Right",
-    "inProgress": true,
     "weight": 1.77,
-    "image": getPartImage("AFC", "lock_chips/normal/afc/default.webp", "lock chip", false),
+    "image": getPartImage("NFC", "lock_chips/normal/nfc/default.webp", "lock chip"),
     "variants": [
-      { "name": "NFC White (NFL AFC and NFC Multipack) (HB)", "image": getPartImage("NFC", "lock_chips/normal/nfc/default.webp", "lock chip", false), "stackedImage": getPartImage("NFC", "lock_chips/stacked/nfc/default.webp", "lock chip", false), "inProgress": true },//NEED IMAGE
-      { "name": "NFC Blue (NFL AFC and NFC Multipack) (HB)", "image": getPartImage("NFC-2", "lock_chips/normal/nfc/2.webp", "lock chip", false), "stackedImage": getPartImage("NFC-2", "lock_chips/stacked/nfc/2.webp", "lock chip", false), "inProgress": true },//NEED IMAGE
+      { "name": "NFC White (NFL AFC and NFC Multipack) (HB)", "image": getPartImage("NFC", "lock_chips/normal/nfc/default.webp", "lock chip"), "stackedImage": getPartImage("NFC", "lock_chips/stacked/nfc/default.webp", "lock chip") },
+      { "name": "NFC Blue (NFL AFC and NFC Multipack) (HB)", "image": getPartImage("NFC-2", "lock_chips/normal/nfc/2.webp", "lock chip"), "stackedImage": getPartImage("NFC-2", "lock_chips/stacked/nfc/2.webp", "lock chip") },
     ]
   },
   {
@@ -16000,6 +16355,7 @@ export const allParts: Part[] = [
       { "name": "CX-16 (TT)", "image": getPartImage("B-Break-cx-16", "over_blades/normal/b/cx-16.webp", "Over Blade"), "stackedImage": getPartImage("B-Break-cx-16", "over_blades/stacked/b/cx-16.webp", "Over Blade") },
       { "name": "Blitz Bahamut BK 1-50I (Starter) (HB)", "image": getPartImage("B-Break-cx-13", "over_blades/normal/b/cx-13.webp", "Over Blade"), "stackedImage": getPartImage("B-Break-cx-13", "over_blades/stacked/b/cx-13.webp", "Over Blade") },
       { "name": "Corocoro (BahamutBlitz Metal Coat: Yellow) (TT)", "image": getPartImage("B-Break-corocoro-yellow", "over_blades/normal/b/corocoro_yellow.webp", "Over Blade",), "stackedImage": getPartImage("B-Break-corocoro-yellow", "over_blades/stacked/b/corocoro_yellow.webp", "Over Blade",), "displayedName": "Corocoro Lottery/Full Color Manga Vol. 4 (BahamutBlitz Metal Coat: Yellow) (TT)" },
+      { "name": "CX-00 BahamutBlitz BK1-50I Metal Coat: Black (B4 Exclusive) (TT)", "image": getPartImage("B-Break-BahamutBlitz-Black", "over_blades/normal/b/bahamutblitz_black.webp", "Over Blade"), "stackedImage": getPartImage("B-Break-BahamutBlitz-Black", "over_blades/stacked/b/bahamutblitz_black.webp", "Over Blade"), "comingSoon": true },
     ]
   },
   {
@@ -16113,10 +16469,9 @@ export const allParts: Part[] = [
     //"alsoShowUnder": ["Hasbro"],
     "spinDirection": "Right",
     //"weight": 4.35,
-    "comingSoon": true,
     "image": getPartImage("W-Weight-CX-20", "over_blades/normal/w/cx-20.webp", "Over Blade"),
     "variants": [
-      { "name": "CX-20 (TT) (Default)", "image": getPartImage("W-Weight", "over_blades/normal/w/cx-20.webp", "Over Blade"), "stackedImage": getPartImage("W-Weight", "over_blades/stacked/w/cx-20.webp", "Over Blade"), "displayedName": "CX-20 (TT)", "comingSoon": true }
+      { "name": "CX-20 (TT) (Default)", "image": getPartImage("W-Weight", "over_blades/normal/w/cx-20.webp", "Over Blade"), "stackedImage": getPartImage("W-Weight", "over_blades/stacked/w/cx-20.webp", "Over Blade"), "displayedName": "CX-20 (TT)"}
     ]
   },
 
@@ -16138,6 +16493,7 @@ export const allParts: Part[] = [
       { "name": "CX-16 (TT)", "image": getPartImage("Blitz-cx-16", "metal_blades/normal/blitz/cx-16.webp", "Metal Blade"), "stackedImage": getPartImage("Blitz-cx-16", "metal_blades/stacked/blitz/cx-16.webp", "Metal Blade") },
       { "name": "Blitz Bahamut BK 1-50I (Starter) (HB)", "image": getPartImage("Blitz-cx-13", "metal_blades/normal/blitz/cx-13.webp", "Metal Blade"), "stackedImage": getPartImage("Blitz-cx-13", "metal_blades/stacked/blitz/cx-13.webp", "Metal Blade") },
       { "name": "Corocoro (BahamutBlitz Metal Coat: Yellow) (TT)", "image": getPartImage("Blitz-corocoro-yellow", "metal_blades/normal/blitz/corocoro_yellow.webp", "Metal Blade",), "stackedImage": getPartImage("Blitz-corocoro-yellow", "metal_blades/stacked/blitz/corocoro_yellow.webp", "Metal Blade",), "displayedName": "Corocoro Lottery/Full Color Manga Vol. 4 (BahamutBlitz Metal Coat: Yellow) (TT)" },
+      { "name": "CX-00 BahamutBlitz BK1-50I Metal Coat: Black (B4 Exclusive) (TT)", "image": getPartImage("Blitz-BahamutBlitz-Black", "metal_blades/normal/blitz/bahamutblitz_black.webp", "Metal Blade"), "stackedImage": getPartImage("Blitz-BahamutBlitz-Black", "metal_blades/stacked/blitz/bahamutblitz_black.webp", "Metal Blade"), "comingSoon": true },
     ]
   },
   {
@@ -16250,11 +16606,10 @@ export const allParts: Part[] = [
     "company": "Takara Tomy",
     //"alsoShowUnder": ["Hasbro"],
     "spinDirection": "Right",
-    "comingSoon": true,
     //"weight": 28.22,
     "image": getPartImage("Force-CX-20", "metal_blades/normal/force/cx-20.webp", "Metal Blade"),
     "variants": [
-      { "name": "CX-20 (TT) (Default)", "image": getPartImage("Force-CX-20", "metal_blades/normal/force/cx-20.webp", "Metal Blade"), "stackedImage": getPartImage("Force-CX-20", "metal_blades/stacked/force/cx-20.webp", "Metal Blade"), "displayedName": "CX-20 (TT)", "comingSoon": true }
+      { "name": "CX-20 (TT) (Default)", "image": getPartImage("Force-CX-20", "metal_blades/normal/force/cx-20.webp", "Metal Blade"), "stackedImage": getPartImage("Force-CX-20", "metal_blades/stacked/force/cx-20.webp", "Metal Blade"), "displayedName": "CX-20 (TT)"}
     ]
   },
 
@@ -16284,7 +16639,7 @@ export const allParts: Part[] = [
       { "name": "TT Mall Exclusive (DranBrave Metal Coat: Black) (TT)", "image": getPartImage("Brave-TT-ttmall_black", "main_blades/normal/brave/ttmall_black.webp", "blade"), "stackedImage": getPartImage("Brave-TT-ttmall_black", "main_blades/stacked/brave/ttmall_black.webp", "blade") },
       { "name": "Evangelion Deck Set (TT)", "image": getPartImage("Brave-TT-evangelion", "main_blades/normal/brave/evangelion.webp", "blade"), "stackedImage": getPartImage("Brave-TT-evangelion", "main_blades/stacked/brave/evangelion.webp", "blade") },
       { "name": "CX-00 Rare Bey Get (DrakeBrave) (TT)", "image": getPartImage("Brave-TT-DrakeBrave", "main_blades/normal/brave/drakebrave.webp", "blade"), "stackedImage": getPartImage("Brave-TT-DrakeBrave", "main_blades/stacked/brave/drakebrave.webp", "blade") },
-      { "name": "AFC (NFL AFC and NFC Multipack) (HB)", "image": getPartImage("Brave-afc", "main_blades/normal/brave/afc.webp", "blade", false), "stackedImage": getPartImage("Brave-afc", "main_blades/stacked/brave/afc.webp", "blade", false), "inProgress": true },//NEED IMAGE
+      { "name": "AFC (NFL AFC and NFC Multipack) (HB)", "image": getPartImage("Brave-afc", "main_blades/normal/brave/afc.webp", "blade"), "stackedImage": getPartImage("Brave-afc", "main_blades/stacked/brave/afc.webp", "blade") },
     ]
   },
   {
@@ -16321,6 +16676,7 @@ export const allParts: Part[] = [
       { "name": "CX-07 (TT) (Default)", "image": getPartImage("Blast-TT-CX-07", "main_blades/normal/blast/cx-07.webp", "blade"), "stackedImage": getPartImage("Blast-TT-CX-07", "main_blades/stacked/blast/cx-07.webp", "blade"), "displayedName": "CX-07 (TT)" },
       { "name": "Tokyo Toy Show (TT)", "image": getPartImage("Blast-TT-Tokyo-Toy-Show", "main_blades/normal/blast/tokyotoy.webp", "blade"), "stackedImage": getPartImage("Blast-TT-Tokyo-Toy-Show", "main_blades/stacked/blast/tokyotoy.webp", "blade"), "displayedName": "Tokyo Toy Show (PegasusBlast Metal Coat: Red) (TT)" },
       { "name": "Blast Pegasus A Tr (Clip & Rip Launcher Set) (HB)", "image": getPartImage("Blast-TT-clip&rip", "main_blades/normal/blast/cx-07.webp", "blade"), "stackedImage": getPartImage("Blast-TT-clip&rip", "main_blades/stacked/blast/cx-07.webp", "blade") },
+      { "name": "BX-55-4 (TT)", "image": getPartImage("Blast-TT-BX-55-4", "main_blades/normal/blast/bx-55-4.webp", "blade", false), "stackedImage": getPartImage("Blast-TT-BX-55-4", "main_blades/stacked/blast/bx-55-4.webp", "blade", false), "comingSoon": true, "inProgress": true },
     ]
   },
   {
@@ -16335,7 +16691,7 @@ export const allParts: Part[] = [
     "image": getPartImage("Volt-TT-CX-00-Rare-Bey-Get", "main_blades/normal/volt/cx-00.webp", "blade"),
     "variants": [
       { "name": "CX-00 Rare Bey Get (TT) (Default)", "image": getPartImage("Volt-TT-CX-00-Rare-Bey-Get", "main_blades/normal/volt/cx-00.webp", "blade"), "stackedImage": getPartImage("Volt-TT-CX-00-Rare-Bey-Get", "main_blades/stacked/volt/cx-00.webp", "blade"), "displayedName": "CX-00 (ValkyrieVolt Metal Coat: Gold (Rare Bey Get)) (TT)" },
-      { "name": "CX-00 (ValkyrieVolt Gunmetal Ver. (Rare Bey Get)) (TT)", "image": getPartImage("Volt-TT-CX-00-Rare-Bey-Get-Gunmetal-Ver", "main_blades/normal/volt/cx-00_gunmetal.webp", "blade"), "stackedImage": getPartImage("Volt-TT-CX-00-Rare-Bey-Get-Gunmetal-Ver", "main_blades/stacked/volt/cx-00_gunmetal.webp", "blade"), "comingSoon": true }
+      { "name": "CX-00 (ValkyrieVolt Gunmetal Ver. (Rare Bey Get)) (TT)", "image": getPartImage("Volt-TT-CX-00-Rare-Bey-Get-Gunmetal-Ver", "main_blades/normal/volt/cx-00_gunmetal.webp", "blade"), "stackedImage": getPartImage("Volt-TT-CX-00-Rare-Bey-Get-Gunmetal-Ver", "main_blades/stacked/volt/cx-00_gunmetal.webp", "blade") }
     ]
   },
   {
@@ -16375,7 +16731,7 @@ export const allParts: Part[] = [
       { "name": "CX-00 (WizardArc Metal Coat: Black) (TT)", "image": getPartImage("Arc-Blade-CX-00-Metal-Coat-Black", "main_blades/normal/arc/rbg.webp", "blade"), "stackedImage": getPartImage("Arc-Blade-CX-00-Metal-Coat-Black", "main_blades/stacked/arc/rbg.webp", "blade"), "displayedName": "CX-00 Rare Bey Get (WizardArc Metal Coat: Black) (TT)" },
       { "name": "Corocoro (DranArc) (TT)", "image": getPartImage("Arc-Blade-DranArc", "main_blades/normal/arc/dranarc.webp", "blade"), "stackedImage": getPartImage("Arc-Blade-DranArc", "main_blades/stacked/arc/dranarc.webp", "blade"), "displayedName": "Corocoro Lottery/Full Color Manga Vol. 3 (DranArc S2-70K Metal Coat: Blue) (TT)" },
       { "name": "Evangelion Deck Set (TT)", "image": getPartImage("Arc-Blade-evangelion", "main_blades/normal/arc/evangelion.webp", "blade"), "stackedImage": getPartImage("Arc-Blade-evangelion", "main_blades/stacked/arc/evangelion.webp", "blade") },
-      { "name": "NFC (NFL AFC and NFC Multipack) (HB)", "image": getPartImage("Arc-nfc", "main_blades/normal/arc/nfc.webp", "blade", false), "stackedImage": getPartImage("Arc-nfc", "main_blades/stacked/arc/nfc.webp", "blade", false), "inProgress": true },//NEED IMAGE
+      { "name": "NFC (NFL AFC and NFC Multipack) (HB)", "image": getPartImage("Arc-nfc", "main_blades/normal/arc/nfc.webp", "blade"), "stackedImage": getPartImage("Arc-nfc", "main_blades/stacked/arc/nfc.webp", "blade") },
     ]
   },
   {
@@ -16408,7 +16764,8 @@ export const allParts: Part[] = [
     "image": getPartImage("Hunt-TT-CX-10", "main_blades/normal/hunt/cx-10.webp", "blade"),
     "variants": [
       { "name": "CX-10 (TT) (Default)", "image": getPartImage("Hunt-TT-CX-10", "main_blades/normal/hunt/cx-10.webp", "blade"), "stackedImage": getPartImage("Hunt-TT-CX-10", "main_blades/stacked/hunt/cx-10.webp", "blade"), "displayedName": "CX-10 (TT)" },
-      { "name": "CX-00 Corocoro Mail Order (KidHunt K4-70TK Metal Coat: White Detective Conan Collab) (TT)", "image": getPartImage("Hunt-TT-KidHunt", "main_blades/normal/hunt/kidhunt.webp", "blade"), "stackedImage": getPartImage("Hunt-TT-Kidhunt", "main_blades/stacked/hunt/kidhunt.webp", "blade") }
+      { "name": "CX-00 Corocoro Mail Order (KidHunt K4-70TK Metal Coat: White Detective Conan Collab) (TT)", "image": getPartImage("Hunt-TT-KidHunt", "main_blades/normal/hunt/kidhunt.webp", "blade"), "stackedImage": getPartImage("Hunt-TT-Kidhunt", "main_blades/stacked/hunt/kidhunt.webp", "blade") },
+      { "name": "Lightning Hunters Multipack (HB)", "image": getPartImage("Hunt-HB-LightningHunters", "main_blades/normal/hunt/cx-10.webp", "blade"), "stackedImage": getPartImage("Hunt-HB-LightningHunters", "main_blades/stacked/hunt/cx-10.webp", "blade"), "comingSoon": true },
     ]
   },
   {
@@ -16534,7 +16891,8 @@ export const allParts: Part[] = [
     "image": getPartImage("Fang-TT", "main_blades/normal/fang/evobattle.webp", "blade"),
     "variants": [
       { "name": "Beyblade X Evobattle (LeonFang) (TT) (Default)", "image": getPartImage("Fang-TT", "main_blades/normal/fang/evobattle.webp", "blade"), "stackedImage": getPartImage("Fang-TT", "main_blades/stacked/fang/evobattle.webp", "blade"), "displayedName": "Beyblade X Evobattle (LeonFang Red Ver.) (TT)" },
-      { "name": "Fang Leon T 4-60U (Starter) (HB)", "image": getPartImage("Fang-TT-leonfang", "main_blades/stacked/fang/fangleont4-60u.webp", "blade"), "stackedImage": getPartImage("Fang-TT-leonfang", "main_blades/stacked/fang/fangleont4-60u.webp", "blade") }
+      { "name": "Fang Leon T 4-60U (Starter) (HB)", "image": getPartImage("Fang-TT-leonfang", "main_blades/stacked/fang/fangleont4-60u.webp", "blade"), "stackedImage": getPartImage("Fang-TT-leonfang", "main_blades/stacked/fang/fangleont4-60u.webp", "blade") },
+      { "name": "BX-55-3 (TT)", "image": getPartImage("Fang-TT-BX-55-3", "main_blades/stacked/fang/bx-55-3.webp", "blade"), "stackedImage": getPartImage("Fang-TT-BX-55-3", "main_blades/stacked/fang/bx-55-3.webp", "blade"), "comingSoon": true }
     ]
   },
   {
@@ -16579,8 +16937,8 @@ export const allParts: Part[] = [
       { "name": "TT Mall Exclusive (DranBrave Metal Coat: Black) (TT)", "image": getPartImage("Slash-TT-ttmall_black", "assist_blades/normal/s/ttmall_black.webp", "assist blade"), "stackedImage": getPartImage("Slash-TT-ttmall_black", "assist_blades/stacked/s/ttmall_black.webp", "assist blade") },
       { "name": "CX-00 Rare Bey Get (KrakenWriggle) (TT)", "image": getPartImage("S-Slash-TT-CX-00-Rare-Bey-Get-KrakenWriggle", "assist_blades/normal/s/krakenwriggle.webp", "assist blade"), "stackedImage": getPartImage("S-Slash-TT-CX-00-Rare-Bey-Get-KrakenWriggle", "assist_blades/stacked/s/krakenwriggle.webp", "assist blade") },
       { "name": "Hurricane Enlil IS (Starter) (HB)", "image": getPartImage("Slash-HurricaneEnlil", "assist_blades/normal/s/hurricaneenlil7-55t.webp", "assist blade"), "stackedImage": getPartImage("Slash-HurricaneEnlil", "assist_blades/stacked/s/hurricaneenlil7-55t.webp", "assist blade") },
-      { "name": "AFC (NFL AFC and NFC Multipack) (HB)", "image": getPartImage("S-Slash-afc", "assist_blades/normal/s/afc.webp", "assist blade", false), "stackedImage": getPartImage("S-Slash-afc", "assist_blades/stacked/s/afc.webp", "assist blade", false), "inProgress": true }, //NEED IMAGE   
-      { "name": "CX-00 (ValkyrieVolt Gunmetal Ver. (Rare Bey Get)) (TT)", "image": getPartImage("S-Slash-ValkyrieVolt-Gunmetal", "assist_blades/normal/s/valkyrievolt_gunmetal.webp", "assist blade"), "stackedImage": getPartImage("S-Slash-ValkryieVolt-Gunmetal", "assist_blades/stacked/s/valkyrievolt_gunmetal.webp", "assist blade"), "comingSoon": true },
+      { "name": "AFC (NFL AFC and NFC Multipack) (HB)", "image": getPartImage("S-Slash-afc", "assist_blades/normal/s/afc.webp", "assist blade"), "stackedImage": getPartImage("S-Slash-afc", "assist_blades/stacked/s/afc.webp", "assist blade") },
+      { "name": "CX-00 (ValkyrieVolt Gunmetal Ver. (Rare Bey Get)) (TT)", "image": getPartImage("S-Slash-ValkyrieVolt-Gunmetal", "assist_blades/normal/s/valkyrievolt_gunmetal.webp", "assist blade"), "stackedImage": getPartImage("S-Slash-ValkryieVolt-Gunmetal", "assist_blades/stacked/s/valkyrievolt_gunmetal.webp", "assist blade") },
     ]
   },
   {
@@ -16601,7 +16959,8 @@ export const allParts: Part[] = [
       { "name": "Fort Hornet R 7-60T (Starter) (HB)", "image": getPartImage("R-Round-HB-Fort-Hornet-R-7-60T", "assist_blades/normal/r/forthornet.webp", "assist blade"), "stackedImage": getPartImage("R-Round-HB-Fort-Hornet-R-7-60T", "assist_blades/stacked/r/forthornet.webp", "assist blade"), "displayedName": "Fort Hornet R 7-60T (Starter, Rival Rumble Pack) (HB)" },
       { "name": "CX-00 (WizardArc Metal Coat: Black) (TT)", "image": getPartImage("R-Round-Assist-Blade-CX-00-Metal-Coat-Black", "assist_blades/normal/r/blackarc.webp", "assist blade"), "stackedImage": getPartImage("R-Round-Assist-Blade-CX-00-Metal-Coat-Black", "assist_blades/stacked/r/blackarc.webp", "assist blade"), "displayedName": "CX-00 Rare Bey Get (WizardArc Metal Coat: Black) (TT)" },
       { "name": "CX-00 Rare Bey Get (HornetFort) (TT)", "image": getPartImage("R-Round-Assist-Blade-CX-00-HornetFort", "assist_blades/normal/r/hornetfort.webp", "assist blade"), "stackedImage": getPartImage("R-Round-Assist-Blade-CX-00-HornetFort", "assist_blades/stacked/r/hornetfort.webp", "assist blade") },
-      { "name": "NFC (NFL AFC and NFC Multipack) (HB)", "image": getPartImage("R-Round-nfc", "assist_blades/normal/r/nfc.webp", "assist blade", false), "stackedImage": getPartImage("R-Round-nfc", "assist_blades/stacked/r/nfc.webp", "assist blade", false), "inProgress": true },//NEED IMAGE    
+      { "name": "NFC (NFL AFC and NFC Multipack) (HB)", "image": getPartImage("R-Round-nfc", "assist_blades/normal/r/nfc.webp", "assist blade"), "stackedImage": getPartImage("R-Round-nfc", "assist_blades/stacked/r/nfc.webp", "assist blade") },
+      { "name": "BX-55-4 (TT)", "image": getPartImage("R-Round-Assist-Blade-BX-55-4", "assist_blades/normal/r/bx-55-4.webp", "assist blade", false), "stackedImage": getPartImage("R-Round-Assist-Blade-BX-55-4", "assist_blades/stacked/r/bx-55-4.webp", "assist blade", false), "comingSoon": true, "inProgress": true },
     ]
   },
   {
@@ -16676,10 +17035,10 @@ export const allParts: Part[] = [
       },
       {
         "name": "Fang Leon T 4-60U (Starter) (HB)",
-        "image": getPartImage("T-Turn-TT-evobattle-CA-Mode", "assist_blades/normal/t/fangleon/ca.webp", "assist blade"),
+        "image": getPartImage("T-Turn-TT-fangleon-CA-Mode", "assist_blades/normal/t/fangleon/ca.webp", "assist blade"),
         "modes": [
-          { "name": "Fang Leon T 4-60U (Continuous Attack Mode) (HB)", "image": getPartImage("T-Turn-TT-leonfang-barrage-Mode", "assist_blades/normal/t/fangleon/ca.webp", "assist blade"), "stackedImage": getPartImage("T-Turn-TT-leonfang-barrage-Mode", "assist_blades/stacked/t/fangleon/ca.webp", "assist blade") },
-          { "name": "Fang Leon T 4-60U (Parry Mode) (HB)", "image": getPartImage("T-Turn-TT-leonfang-parry-Mode", "assist_blades/normal/t/fangleon/parry.webp", "assist blade"), "stackedImage": getPartImage("T-Turn-TT-leonfang-parry-Mode", "assist_blades/stacked/t/fangleon/parry.webp", "assist blade") }
+          { "name": "Fang Leon T 4-60U (Continuous Attack Mode) (HB)", "image": getPartImage("T-Turn-TT-fangleon-barrage-Mode", "assist_blades/normal/t/fangleon/ca.webp", "assist blade"), "stackedImage": getPartImage("T-Turn-TT-fangleon-barrage-Mode", "assist_blades/stacked/t/fangleon/ca.webp", "assist blade") },
+          { "name": "Fang Leon T 4-60U (Parry Mode) (HB)", "image": getPartImage("T-Turn-TT-fangleon-parry-Mode", "assist_blades/normal/t/fangleon/parry.webp", "assist blade"), "stackedImage": getPartImage("T-Turn-TT-fangleon-parry-Mode", "assist_blades/stacked/t/fangleon/parry.webp", "assist blade") }
         ]
       },
       {
@@ -16706,6 +17065,16 @@ export const allParts: Part[] = [
           { "name": "CX-00 TigaRage Blue (Parry Mode) (TT)", "image": getPartImage("T-Turn-TT-TigaRage-Blue-Parry", "assist_blades/normal/t/tigarage_blue/parry.webp", "assist blade"), "stackedImage": getPartImage("T-Turn-TT-TigaRage-Blue-Parry", "assist_blades/stacked/t/tigarage_blue/parry.webp", "assist blade") }
         ]
       },
+      {
+        "name": "BX-55-3 (TT)",
+        "comingSoon": true,
+        "image": getPartImage("T-Turn-TT-BX-55-3-CA-Mode", "assist_blades/normal/t/fangleon/ca.webp", "assist blade"),
+        "modes": [
+          { "name": "BX-55-3 (Continuous Attack Mode) (TT)", "image": getPartImage("T-Turn-TT-BX-55-3-barrage-Mode", "assist_blades/normal/t/bx-55-3/ca.webp", "assist blade"), "stackedImage": getPartImage("T-Turn-TT-BX-55-3-barrage-Mode", "assist_blades/stacked/t/bx-55-3/ca.webp", "assist blade"), "comingSoon": true },
+          { "name": "BX-55-3 (Parry Mode) (TT)", "image": getPartImage("T-Turn-TT-BX-55-3-parry-Mode", "assist_blades/normal/t/bx-55-3/parry.webp", "assist blade"), "stackedImage": getPartImage("T-Turn-TT-BX-55-3-parry-Mode", "assist_blades/stacked/t/bx-55-3/parry.webp", "assist blade"), "comingSoon": true }
+        ]
+      },
+
     ]
   },
   {
@@ -16846,7 +17215,8 @@ export const allParts: Part[] = [
     "type": "Stamina",
     "image": getPartImage("F-Free-Assist-TT-CX-10", "assist_blades/normal/f/cx-10.webp", "assist blade"),
     "variants": [
-      { "name": "CX-10 (TT) (Default)", "image": getPartImage("F-Free-Assist-TT-CX-10", "assist_blades/normal/f/cx-10.webp", "assist blade"), "stackedImage": getPartImage("F-Free-Assist-TT-CX-10", "assist_blades/stacked/f/cx-10.webp", "assist blade"), "displayedName": "CX-10 (TT)" }
+      { "name": "CX-10 (TT) (Default)", "image": getPartImage("F-Free-Assist-TT-CX-10", "assist_blades/normal/f/cx-10.webp", "assist blade"), "stackedImage": getPartImage("F-Free-Assist-TT-CX-10", "assist_blades/stacked/f/cx-10.webp", "assist blade"), "displayedName": "CX-10 (TT)" },
+      { "name": "Lightning Hunters Multipack (HB)", "image": getPartImage("F-Free-Assist-HB-LightningHunters", "assist_blades/normal/f/cx-10.webp", "assist blade"), "stackedImage": getPartImage("F-Free-Assist-HB-LightningHunters", "assist_blades/stacked/f/cx-10.webp", "assist blade"), "comingSoon": true }
     ]
   },
   {
@@ -16864,7 +17234,7 @@ export const allParts: Part[] = [
     "variants": [
       { "name": "CX-11 (TT) (Default)", "image": getPartImage("H-Heavy-Assist-TT-CX-11", "assist_blades/normal/h/cx-11.webp", "assist blade"), "stackedImage": getPartImage("H-Heavy-Assist-TT-CX-11", "assist_blades/stacked/h/cx-11.webp", "assist blade"), "displayedName": "CX-11 (TT)" },
       { "name": "X-Treme Battlers Pack (HB)", "image": getPartImage("H-Heavy-Assist-HB-XBP", "assist_blades/normal/h/cx-11.webp", "assist blade"), "stackedImage": getPartImage("H-Heavy-Assist-HB-XBP", "assist_blades/stacked/h/cx-11.webp", "assist blade") },
-      { "name": "CX-20 (TT)", "image": getPartImage("H-Heavy-Assist-TT-CX-20", "assist_blades/normal/h/cx-20.webp", "assist blade"), "stackedImage": getPartImage("H-Heavy-Assist-TT-CX-20", "assist_blades/stacked/h/cx-20.webp", "assist blade", false), "comingSoon": true, "inProgress": true } //NEED IMAGE    
+      { "name": "CX-20 (TT)", "image": getPartImage("H-Heavy-Assist-TT-CX-20", "assist_blades/normal/h/cx-20.webp", "assist blade"), "stackedImage": getPartImage("H-Heavy-Assist-TT-CX-20", "assist_blades/stacked/h/cx-20.webp", "assist blade", false), "inProgress": true } //NEED IMAGE    
     ]
   },
   {
@@ -16900,6 +17270,7 @@ export const allParts: Part[] = [
       { "name": "Blitz Bahamut BK 1-50I (Starter) (HB)", "image": getPartImage("K-Knuckle-Assist-cx-13", "assist_blades/normal/k/cx-13.webp", "assist blade"), "stackedImage": getPartImage("K-Knuckle-Assist-cx-13", "assist_blades/stacked/k/cx-13.webp", "assist blade") },
       { "name": "Corocoro (BahamutBlitz Metal Coat: Yellow) (TT)", "image": getPartImage("K-Knuckle-Assist-corocoro-yellow", "assist_blades/normal/k/corocoro_yellow.webp", "assist blade",), "stackedImage": getPartImage("K-Knuckle-Assist-corocoro-yellow", "assist_blades/stacked/k/corocoro_yellow.webp", "assist blade",), "displayedName": "Corocoro Lottery/Full Color Manga Vol. 4 (BahamutBlitz Metal Coat: Yellow) (TT)" },
       { "name": "CX-00 Corocoro Mail Order (KidHunt K4-70TK Metal Coat: White Detective Conan Collab) (TT)", "image": getPartImage("K-Knuckle-Assist-KidHunt", "assist_blades/normal/k/kidhunt.webp", "assist blade"), "stackedImage": getPartImage("K-Knuckle-Assist-KidHunt", "assist_blades/stacked/k/kidhunt.webp", "assist blade") },
+      { "name": "CX-00 BahamutBlitz BK1-50I Metal Coat: Black (B4 Exclusive) (TT)", "image": getPartImage("K-Knuckle-Assist-BahamutBlitz-Black", "assist_blades/normal/k/bahamutblitz_black.webp", "assist blade"), "stackedImage": getPartImage("K-Knuckle-Assist-BahamutBlitz-Black", "assist_blades/stacked/k/bahamutblitz_black.webp", "assist blade"), "comingSoon": true },
     ]
   },
   {
@@ -17034,7 +17405,7 @@ export const allParts: Part[] = [
       { "name": "UX-00 (SamuraiSaber Metal Coat: Samurai Blue JFA Ver.)", "image": getPartImage("Winder-Launcher-UX-00-(SamuraiSaber-Metal-Coat:-Samurai-Blue-JFA-Ver.)", "launchers/tt_winder_launcher/samuraisaber_jfa.webp", "winder launcher"), "displayedName": "UX-00 (SamuraiSaber Metal Coat: Samurai Blue (JFA Ver.))" },
       { "name": "CX-00 TigaRage (Ultraman Collab)", "image": getPartImage("Winder-Launcher-Tigarage", "launchers/tt_winder_launcher/tigarage.webp", "winder launcher") },
       { "name": "BX-53", "image": getPartImage("Winder-Launcher-BX-53", "launchers/tt_winder_launcher/bx-53.webp", "winder launcher") },
-
+      { "name": "CX-00 BahamutBlitz BK1-50I Metal Coat: Black (B4 Exclusive)", "image": getPartImage("Winder-Launcher-BahamutBlitz-black", "launchers/tt_winder_launcher/bahamutblitz_black.webp", "winder launcher"), "comingSoon": true },
     ]
   },
   {
@@ -17063,8 +17434,8 @@ export const allParts: Part[] = [
       { "name": "CX-00 PegasusBlast", "image": getPartImage("Winder-Launcher-CX-00-Pegasus-TT", "launchers/tt_longwinder_launcher/tokyotoy.webp", "winder launcher"), "displayedName": "CX-00 (PegasusBlast Metal Coat: Red)" },
       { "name": "UX-19", "image": getPartImage("Winder-Launcher-UX-19", "launchers/tt_longwinder_launcher/ux-19.webp", "winder launcher") },
       { "name": "Evangelion Deck Set (Black)", "image": getPartImage("Winder-Launcher-EvangelionDeckSet-(Black)", "launchers/tt_longwinder_launcher/evangelion_black.webp", "winder launcher") },
-      { "name": "Evangelion Deck Set (White)", "image": getPartImage("Winder-Launcher-EvangelionDeckSet-(White)", "launchers/tt_longwinder_launcher/evangelion_white.webp", "winder launcher") }
-
+      { "name": "Evangelion Deck Set (White)", "image": getPartImage("Winder-Launcher-EvangelionDeckSet-(White)", "launchers/tt_longwinder_launcher/evangelion_white.webp", "winder launcher") },
+      { "name": "UX-22", "image": getPartImage("Winder-Launcher-UX-22", "launchers/tt_longwinder_launcher/ux-22.webp", "winder launcher"), "comingSoon": true } //ADD IMAGE
     ]
   },
   {
@@ -17543,6 +17914,7 @@ export const allParts: Part[] = [
         { "name": "Crest Leon 4-55A (Dual Pack) (HB)", "image": getPartImage("A-crestleon/clampcrab", "bits/a/crestleon4-55a.webp", "bit") },
         { "name": "Mister Fantastic 9-65A (Mister Fantastic and Doctor Doom Multipack) (HB)", "image": getPartImage("A-MisterFantastic_DoctorDoom_Multipack", "bits/a/misterfantastic_doctordoom.webp", "bit") },
         { "name": "BX-53 (TT)", "image": getPartImage("A-BX-53", "bits/a/ux-04.webp", "bit") },
+        { "name": "BX-55-4 (TT)", "image": getPartImage("A-BX-55-4", "bits/a/bx-55-4.webp", "bit", false), "comingSoon": true, "inProgress": true },
       ]
     },
     {
@@ -17608,6 +17980,7 @@ export const allParts: Part[] = [
         { "name": "Rare Bey Get (KnightMail Metal Coat Navy) (TT)", "image": getPartImage("BS-Rare-Bey-Get", "bits/bs/ux-00knightmail.webp", "bit"), "displayedName": "UX-00 Rare Bey Get (KnightMail Metal Coat: Navy) (TT)" },
         { "name": "X-treme Expansion Pack (HB)", "image": getPartImage("BS-UX-10", "bits/bs/xep.webp", "bit") },
         { "name": "Brace Triceratops M-85BS (Dual Pack) (HB)", "image": getPartImage("BS-Brace-Triceratops-M-85BS", "bits/bs/bx-44.webp", "bit") },
+        { "name": "BX-55-2 (TT)", "image": getPartImage("BS-BX-55-2", "bits/bs/bx-55-2.webp", "bit", false), "comingSoon": true, "inProgress": true },
       ]
     },
     {
@@ -17683,6 +18056,8 @@ export const allParts: Part[] = [
         { "name": "Buster Dran 5-70DB (Starter) (HB)", "image": getPartImage("DB-UX-04", "bits/db/busterdran5-70db.webp", "bit"), "identicalVariants": ["UX-04 (TT)"], "displayedName": "Buster Dran 5-70DB (Starter, Booster) (HB)" },
         { "name": "UX-00 DMM Lottery Exclusive Vol. 2 (BisonValor) (TT)", "image": getPartImage("DB-DMM-Vol2", "bits/db/dmm_vol2.webp", "bit") },
         { "name": "UX-00 DMM Lottery Exclusive Vol. 2 (BisonValor Metal Coat: White) (TT)", "image": getPartImage("DB-DMM-Vol2", "bits/db/dmm_vol2_white.webp", "bit") },
+        { "name": "TT Mall Campaign (Transparent Shaft) (TT)", "image": getPartImage("DB-TT-Mall", "bits/db/ttmall.webp", "bit"), "comingSoon": true }, //December 26th
+        { "name": "Lightning Hunters Multipack (HB)", "image": getPartImage("DB-LightningHunters", "bits/db/cx-10.webp", "bit"), "comingSoon": true },
       ]
     },
 
@@ -17701,7 +18076,8 @@ export const allParts: Part[] = [
       "variants": [
         { "name": "Ring Aether 0-80DS (Starter) (HB)", "image": getPartImage("DS-RingAether", "bits/ds/ringaether0-80ds.webp", "bit") },
         { "name": "BX-50-1 (TT)", "image": getPartImage("DS-BX-50-1", "bits/ds/bx-50-1.webp", "bit") },
-        { "name": "BX-50-4 (TT)", "image": getPartImage("DS-BX-50-4", "bits/ds/bx-50-4.webp", "bit") }
+        { "name": "BX-50-4 (TT)", "image": getPartImage("DS-BX-50-4", "bits/ds/bx-50-4.webp", "bit") },
+        { "name": "BX-55-5 (TT)", "image": getPartImage("DS-BX-55-5", "bits/ds/bx-55-5.webp", "bit", false), "comingSoon": true, "inProgress": true }
       ]
     },
 
@@ -17895,6 +18271,7 @@ export const allParts: Part[] = [
         { "name": "Roar Tyranno 9-60GF (Booster) (HB)", "image": getPartImage("GF-Roar-Tyranno", "bits/gf/roartyranno.webp", "bit") },
         { "name": "WhaleWave Tsuri Spirits Wonder Ver. (TT)", "image": getPartImage("GF-WhaleWave-Tsuri-Spirits", "bits/gf/tsurispirits(whalewave).webp", "bit"), "displayedName": "Tsuri Spirits Fan Book Vol. 2 (WhaleWave Metal Coat: Blue (Tsuri Spirits Wonder Ver.)) (TT)" },
         { "name": "Cutter Shinobi GF (Infinity Rail Battle Set) (HB)", "image": getPartImage("GF-Infinity-Rail-Battle-Set", "bits/gf/infinityrail.webp", "bit") },
+        { "name": "TT Mall Campaign (Transparent Shaft) (TT)", "image": getPartImage("GF-TT-Mall", "bits/gf/ttmall.webp", "bit"), "comingSoon": true }, //December 26th
       ]
     },
     {
@@ -17944,7 +18321,7 @@ export const allParts: Part[] = [
         { "name": "UX-05-3 (TT)", "image": getPartImage("GP-UX-05-3", "bits/gp/ux-05-3.webp", "bit") },
         { "name": "BX-00 (B4 Exclusive DranDagger Metal Coat Black) (TT)", "image": getPartImage("GP-B4-DranDagger", "bits/gp/giants_drandagger.webp", "bit") },
         { "name": "Sting Unicorn 5-60GP (Booster) (HB)", "image": getPartImage("GP-BX-26", "bits/gp/stingunicorn.webp", "bit"), "identicalVariants": ["BX-26 (TT)"] },
-        { "name": "Shelter Drake 7-80GP (Starter) (HB)", "image": getPartImage("GP-BX-39-1", "bits/gp/shelterdrake.webp", "bit"), "identicalVariants": ["BX-39-1 (TT)"] },
+        { "name": "Shelter Drake 7-80GP (Starter) (HB)", "image": getPartImage("GP-BX-39-1", "bits/gp/shelterdrake.webp", "bit"), "identicalVariants": ["BX-39-1 (TT)"], "displayedName": "Shelter Drake 7-80GP (Starter, Lightning Hunters Multipack) (HB)" },
         { "name": "Bumblebee 3-60GP (Dual Pack) (HB)", "image": getPartImage("GP-Bumblebee", "bits/gp/bumblebee.webp", "bit"), "displayedName": "Bumblebee 3-60GP (Bumblebee and Shockwave Multipack) (HB)" },
         { "name": "Tsuri Spirits Promo (SharkEdge Metal Coat Black) (TT)", "image": getPartImage("GP-TsuriSpirits", "bits/gp/tsurishark.webp", "bit"), "displayedName": "BX-00 (SharkEdge Metal Coat: Black (Tsuri Spirits Wonder Ver.)) (TT)" },
         { "name": "BBLD (UnicornSting Metal Coat: Pink) (TT)", "image": getPartImage("GP-BBLD-Pink", "bits/gp/bbld_pink.webp", "bit") },
@@ -18039,7 +18416,7 @@ export const allParts: Part[] = [
         { "name": "BBLD (KnightLance Metal Coat: Green) (TT)", "image": getPartImage("HN-BBLD-Green", "bits/hn/bbld_green.webp", "bit") },
         { "name": "BX-00 Double Starter (General Grievous 3-80HN) (TT)", "image": getPartImage("HN-General-Grievous", "bits/hn/generalgrievous.webp", "bit") },
         { "name": "Seize Jaguar HN (Starter) (HB)", "image": getPartImage("HN-Seize-Jaguar", "bits/hn/seize_jaguarhn.webp", "bit") },
-        { "name": "CX-20 (TT)", "image": getPartImage("HN-CX-20", "bits/hn/cx-20.webp", "bit"), "comingSoon": true },
+        { "name": "CX-20 (TT)", "image": getPartImage("HN-CX-20", "bits/hn/cx-20.webp", "bit")},
       ]
     },
     {
@@ -18061,7 +18438,8 @@ export const allParts: Part[] = [
         { "name": "Rare Bey Get (HellsChain Metal Coat Black) (TT)", "image": getPartImage("HT-Rare-Bey-Get", "bits/ht/rbghellschain.webp", "bit"), "displayedName": "BX-00 Rare Bey Get (HellsChain Metal Coat: Black) (TT)" },
         { "name": "Chain Incendio 5-60HT (Dual Pack) (HB)", "image": getPartImage("HT-BX-21", "bits/ht/chainincendio.webp", "bit"), "identicalVariants": ["BX-21 (TT)"] },
         { "name": "Green Goblin 9-80HT (Dual Pack) (HB)", "image": getPartImage("HT-Green-Goblin", "bits/ht/greengoblin.webp", "bit"), "displayedName": "Green Goblin 9-80HT (Miles Morales and Green Goblin Multipack) (HB)" },
-        { "name": "BX-00 Double Starter (Green Goblin 9-80HT) (TT)", "image": getPartImage("HT-Green-Goblin", "bits/ht/greengoblin.webp", "bit") }
+        { "name": "BX-00 Double Starter (Green Goblin 9-80HT) (TT)", "image": getPartImage("HT-Green-Goblin", "bits/ht/greengoblin.webp", "bit") },
+        { "name": "BX-55-3 (TT)", "image": getPartImage("HT-BX-55-3", "bits/ht/bx-55-3.webp", "bit", false), "comingSoon": true, "inProgress": true },
       ]
     },
     {
@@ -18082,6 +18460,7 @@ export const allParts: Part[] = [
         { "name": "Blitz Bahamut BK 1-50I (Starter) (HB)", "image": getPartImage("I-CX-13", "bits/i/cx-13.webp", "bit") },
         { "name": "Corocoro (BahamutBlitz Metal Coat: Yellow) (TT)", "image": getPartImage("I-corocoro-yellow", "bits/i/corocoro_yellow.webp", "bit",), "displayedName": "Corocoro Lottery/Full Color Manga Vol. 4 (BahamutBlitz Metal Coat: Yellow) (TT)" },
         { "name": "CX-00 Rare Bey Get (DrakeBrave) (TT)", "image": getPartImage("I-DrakeBrave", "bits/i/drakebrave.webp", "bit") },
+        { "name": "CX-00 BahamutBlitz BK1-50I Metal Coat: Black (B4 Exclusive) (TT)", "image": getPartImage("I-BahamutBlitz-Black", "bits/i/bahamutblitz_black.webp", "bit"), "comingSoon": true },
       ]
     },
     {
@@ -18122,7 +18501,7 @@ export const allParts: Part[] = [
         { "name": "Corocoro (DranArc) (TT)", "image": getPartImage("K-DranArc", "bits/k/dranarc.webp", "bit"), "displayedName": "Corocoro Lottery/Full Color Manga Vol. 3 (DranArc S2-70K Metal Coat: Blue) (TT)" },
         { "name": "UX-00 (SamuraiSaber Metal Coat: Samurai Blue JFA Ver.) (TT)", "image": getPartImage("K-UX-00-SamuraiSaber-Metal-Coat-Samurai-Blue-JFA-Ver.", "bits/k/samuraisaber_jfa.webp", "bit"), "displayedName": "UX-00 (SamuraiSaber Metal Coat: Samurai Blue (JFA Ver.)) (TT)" },
         { "name": "Dagger Dran 7-55K (Dual Pack) (HB)", "image": getPartImage("K-Dagger-Dran-7-55K", "bits/k/bracetriceratopsdaggerdran.webp", "bit") },
-        { "name": "CX-20 (TT)", "image": getPartImage("K-CX-20", "bits/k/cx-20.webp", "bit"), "comingSoon": true },
+        { "name": "CX-20 (TT)", "image": getPartImage("K-CX-20", "bits/k/cx-20.webp", "bit")},
       ]
     },
     {
@@ -18217,7 +18596,7 @@ export const allParts: Part[] = [
         { "name": "Tail Viper 3-85LO (Dual Pack) (HB)", "image": getPartImage("LO-tailviper3-85lo", "bits/lo/tailviper3-85lo.webp", "bit") },
         { "name": "NFC (NFL AFC and NFC Multipack) (HB)", "image": getPartImage("LO-nfc", "bits/lo/nfc.webp", "bit") },
         { "name": "Doctor Doom 0-80LO (Mister Fantastic and Doctor Doom Multipack) (HB)", "image": getPartImage("LO-MisterFantastic_DoctorDoom_Multipack", "bits/lo/misterfantastic_doctordoom.webp", "bit") },
-        { "name": "CX-20 (TT)", "image": getPartImage("LO-CX-20", "bits/lo/cx-20.webp", "bit"), "comingSoon": true },
+        { "name": "CX-20 (TT)", "image": getPartImage("LO-CX-20", "bits/lo/cx-20.webp", "bit")},
       ]
     },
     {
@@ -18234,7 +18613,7 @@ export const allParts: Part[] = [
       "image": getPartImage("LP-SuppressSuperion", "bits/lp/suppresssuperion0-70lp.webp", "bit"),
       "variants": [
         { "name": "Suppress Superion 0-70LP (Starter) (HB)", "image": getPartImage("LO-SuppressSuperion", "bits/lp/suppresssuperion0-70lp.webp", "bit") },
-        { "name": "BX-54 (TT)", "image": getPartImage("LO-BX-54", "bits/lp/bx-54.webp", "bit"), "comingSoon": true },
+        { "name": "BX-54 (TT)", "image": getPartImage("LO-BX-54", "bits/lp/bx-54.webp", "bit")},
       ]
     },
     {
@@ -18254,7 +18633,7 @@ export const allParts: Part[] = [
         { "name": "Impact Drake 9-60LR (Drop Attack Battle Set) (HB)", "image": getPartImage("LR-UX-11", "bits/lr/impactdrake.webp", "bit"), "identicalVariants": ["UX-11 (TT)"] },
         { "name": "UX-18-6 (TT)", "image": getPartImage("LR-UX-18-6", "bits/lr/ux-18-6.webp", "bit") },
         { "name": "Circle Ghost 4-60LR (Dual Pack) (HB)", "image": getPartImage("LR-circleghost", "bits/lr/circleghost.webp", "bit") },
-        { "name": "CX-20 (TT)", "image": getPartImage("LR-CX-20", "bits/lr/cx-20.webp", "bit"), "comingSoon": true },
+        { "name": "CX-20 (TT)", "image": getPartImage("LR-CX-20", "bits/lr/cx-20.webp", "bit")},
       ]
     },
     {
@@ -18298,6 +18677,25 @@ export const allParts: Part[] = [
       ]
     },
     {
+      "id": "MO",
+      "name": "MO (Metal Orb)",
+      "category": "Bit",
+      "type": "Stamina",
+      "attributes": ["Stamina", "Low", "12-tooth (Normal)"],
+      "resistance": "Low",
+      "xDashGear": "12-tooth (Normal)",
+      //"weight": 2.79,
+      "company": "Takara Tomy",
+      //"alsoShowUnder": ["Hasbro"],
+      "comingSoon": true,
+      "image": getPartImage("MO-BX-55-1", "bits/mo/bx-55-1.webp", "bit"),
+      "variants": [
+        { "name": "BX-55-1 (TT)", "image": getPartImage("MO-BX-55-1", "bits/mo/bx-55-1.webp", "bit"), "comingSoon": true },
+        { "name": "BX-55-6 (TT)", "image": getPartImage("MO-BX-55-6", "bits/mo/bx-55-1.webp", "bit", false), "comingSoon": true, "inProgress": true },
+      ]
+    },
+
+    {
       "id": "MT",
       "name": "MT (Metal Taper)",
       "category": "Bit",
@@ -18307,10 +18705,9 @@ export const allParts: Part[] = [
       "xDashGear": "12-tooth (Normal)",
       //"weight": 2.79,
       "company": "Takara Tomy",
-      "comingSoon": true,
       "image": getPartImage("MT-CX-20", "bits/mt/cx-20.webp", "bit"),
       "variants": [
-        { "name": "CX-20 (TT)", "image": getPartImage("MT-CX-20", "bits/mt/cx-20.webp", "bit"), "comingSoon": true }
+        { "name": "CX-20 (TT)", "image": getPartImage("MT-CX-20", "bits/mt/cx-20.webp", "bit")}
       ]
     },
     {
@@ -18430,6 +18827,7 @@ export const allParts: Part[] = [
         { "name": "Obi-Wan Kenobi 4-60P (Dual Pack) (HB)", "image": getPartImage("P-Obi-Wan-Kenobi", "bits/p/obiwan.webp", "bit"), "displayedName": "Obi-Wan Kenobi 4-60P (Obi-Wan Kenobi and General Grievous Multipack) (HB)" },
         { "name": "X-treme Expansion Pack (HB)", "image": getPartImage("P-XEP-Hasbro", "bits/p/xep.webp", "bit") },
         { "name": "BX-00 Double Starter (Obi-Wan Kenobi 4-60P) (TT)", "image": getPartImage("P-Obi-Wan-Kenobi", "bits/p/obiwan.webp", "bit") },
+        { "name": "TT Mall Campaign (Transparent Shaft) (TT)", "image": getPartImage("P-TT-Mall", "bits/p/ttmall.webp", "bit") },
       ]
     },
     {
@@ -18565,6 +18963,7 @@ export const allParts: Part[] = [
         { "name": "Hurricane Enlil IS 7-55T (Starter) (HB)", "image": getPartImage("T-Hurricane-Enlil", "bits/t/hurricaneenlil7-55t.webp", "bit") },
         { "name": "CX-00 Rare Bey Get (HornetFort) (TT)", "image": getPartImage("T-HornetFort", "bits/t/hornetfort.webp", "bit") },
         { "name": "CX-00 TigaRage (Ultraman Collab) (TT)", "image": getPartImage("T-TigaRage", "bits/t/tigarage.webp", "bit") },
+        { "name": "TT Mall Campaign (Transparent Shaft) (TT)", "image": getPartImage("T-TT-Mall", "bits/t/ttmall.webp", "bit"), "comingSoon": true }, //December 26th
       ]
     },
     {
@@ -18618,7 +19017,7 @@ export const allParts: Part[] = [
         { "name": "BX-33 (TT)", "image": getPartImage("U-BX-33", "bits/u/bx-33.webp", "bit"), "identicalVariants": ["Pearl Tiger 3-60U (Dual Pack) (HB)"] },
         { "name": "BXG-40 (Mosasaurus) (TT)", "image": getPartImage("U-BXG-40-Mosasaurus", "bits/u/mosasaurus.webp", "bit"), "identicalVariants": ["Mosasaurus 9-60U (Dual Pack) (HB)"], "displayedName": "T. Rex and Mosasaurus Double Starter (Mosasaurus 9-60U) (TT)" },
         { "name": "CX-06-3 (TT)", "image": getPartImage("U-CX-06-3", "bits/u/cx-06-3.webp", "bit") },
-        { "name": "Pearl Tiger 3-60U (Dual Pack) (HB)", "image": getPartImage("U-BX-33", "bits/u/pearltiger.webp", "bit"), "identicalVariants": ["BX-33 (TT)"], "displayedName": "Pearl Tiger 3-60U (Dual Pack, Rival Rumble Pack) (HB)" },
+        { "name": "Pearl Tiger 3-60U (Dual Pack) (HB)", "image": getPartImage("U-BX-33", "bits/u/pearltiger.webp", "bit"), "identicalVariants": ["BX-33 (TT)"], "displayedName": "Pearl Tiger 3-60U (Dual Pack, Rival Rumble Pack, Lightning Hunters Multipack) (HB)" },
         { "name": "Mosasaurus 9-60U (Dual Pack) (HB)", "image": getPartImage("U-BXG-40-Mosasaurus", "bits/u/mosasaurus.webp", "bit"), "identicalVariants": ["BXG-40 (Mosasaurus)"], "displayedName": "Mosasaurus 9-60U (T. Rex and Mosasaurus Multipack) (HB)" },
         { "name": "Fang Leon T 4-60U (Starter) (HB)", "image": getPartImage("U-leonfang", "bits/u/fangleon.webp", "bit") },
         { "name": "TT Mall Campaign (Transparent Shaft) (TT)", "image": getPartImage("U-TT-Mall", "bits/u/ttmall.webp", "bit") },
@@ -18639,7 +19038,7 @@ export const allParts: Part[] = [
       "variants": [
         { "name": "UX-15 (TT)", "image": getPartImage("UF-UX-15", "bits/uf/ux-15.webp", "bit") },
         { "name": "Scale Shark 4-50UF (Booster) (HB)", "image": getPartImage("UF-UX-15", "bits/uf/scaleshark.webp", "bit") },
-        { "name": "CX-20 (TT)", "image": getPartImage("UF-CX-20", "bits/uf/cx-20.webp", "bit"), "comingSoon": true },
+        { "name": "CX-20 (TT)", "image": getPartImage("UF-CX-20", "bits/uf/cx-20.webp", "bit")},
       ]
     },
     {
@@ -18685,7 +19084,7 @@ export const allParts: Part[] = [
         { "name": "BX-00 (DranSword Metal Coat: Black J.League Ver.) (TT)", "image": getPartImage("BX-00 (DranSword Metal Coat: Black J.League Ver.) (TT)", "bits/v/jleague.webp", "bit"), "displayedName": "BX-00 (DranSword Metal Coat: Black (J.League Ver.)) (TT)" },
         { "name": "TT Mall Exclusive (DranBrave Metal Coat: Black) (TT)", "image": getPartImage("TT Mall Exclusive (DranBrave Metal Coat: Black) (TT)", "bits/v/ttmall_black.webp", "bit") },
         { "name": "Evangelion Deck Set (TT)", "image": getPartImage("v-TT-evangelion", "bits/v/evangelion.webp", "bit") },
-        { "name": "CX-00 Rare Bey Get (ValkyrieVolt Gunmetal Ver.) (TT)", "image": getPartImage("V-Rare-Bey-Get-ValkyrieVolt-Gunmetal", "bits/v/valkyrievolt_gunmetal.webp", "bit"), "comingSoon": true },
+        { "name": "CX-00 Rare Bey Get (ValkyrieVolt Gunmetal Ver.) (TT)", "image": getPartImage("V-Rare-Bey-Get-ValkyrieVolt-Gunmetal", "bits/v/valkyrievolt_gunmetal.webp", "bit") },
       ]
     },
     {
@@ -18746,6 +19145,8 @@ export const allParts: Part[] = [
       "image": getPartImage("WW-CX-12", "bits/ww/cx-12.webp", "bit"),
       "variants": [
         { "name": "CX-12 (TT)", "image": getPartImage("WW-CX-12", "bits/ww/cx-12.webp", "bit") },
+        { "name": "UX-22 (TT)", "image": getPartImage("WW-UX-22", "bits/ww/ux-22.webp", "bit"), "comingSoon": true },
+
       ]
     },
     {
@@ -18848,7 +19249,8 @@ export const allParts: Part[] = [
       "alsoShowUnder": ["Hasbro"],
       "image": getPartImage("0-60-CX-10", "ratchets/0-60/cx-10.webp", "ratchet"),
       "variants": [
-        { "name": "CX-10 (TT) (Default)", "image": getPartImage("0-60-CX-10", "ratchets/0-60/cx-10.webp", "ratchet"), "displayedName": "CX-10 (TT)" }
+        { "name": "CX-10 (TT) (Default)", "image": getPartImage("0-60-CX-10", "ratchets/0-60/cx-10.webp", "ratchet"), "displayedName": "CX-10 (TT)" },
+        { "name": "Lightning Hunters Multipack (HB)", "image": getPartImage("0-60-LightningHunters", "ratchets/0-60/cx-10.webp", "ratchet"), "comingSoon": true }
       ]
     },
     {
@@ -18867,7 +19269,7 @@ export const allParts: Part[] = [
         { "name": "Evangelion Deck Set (TT)", "image": getPartImage("0-70-evangelion", "ratchets/0-70/evangelion.webp", "ratchet") },
         { "name": "Spear Scorpio 0-70Z (Dual Pack) (HB)", "image": getPartImage("0-70-spearscorpio0-70z", "ratchets/0-70/spearscorpio0-70z.webp", "ratchet") },
         { "name": "Suppress Superion 0-70LP (Starter) (HB)", "image": getPartImage("0-70-SuppressSuperion", "ratchets/0-70/suppresssuperion0-70lp.webp", "ratchet") },
-        { "name": "BX-54 (TT)", "image": getPartImage("0-70-bx-54", "ratchets/0-70/bx-54.webp", "ratchet"), "comingSoon": true },
+        { "name": "BX-54 (TT)", "image": getPartImage("0-70-bx-54", "ratchets/0-70/bx-54.webp", "ratchet")},
       ]
     },
     {
@@ -18907,6 +19309,7 @@ export const allParts: Part[] = [
         { "name": "CX-16 (TT)", "image": getPartImage("1-50-CX-16", "ratchets/1-50/cx-16.webp", "ratchet") },
         { "name": "Blitz Bahamut BK 1-50I (Starter) (HB)", "image": getPartImage("1-50-CX-13", "ratchets/1-50/cx-13.webp", "ratchet") },
         { "name": "Corocoro (BahamutBlitz Metal Coat: Yellow) (TT)", "image": getPartImage("1-50-corocoro-yellow", "ratchets/1-50/corocoro_yellow.webp", "ratchet",), "displayedName": "Corocoro Lottery/Full Color Manga Vol. 4 (BahamutBlitz Metal Coat: Yellow) (TT)" },
+        { "name": "CX-00 BahamutBlitz BK1-50I Metal Coat: Black (B4 Exclusive) (TT)", "image": getPartImage("1-50-BahamutBlitz-Black", "ratchets/1-50/bahamutblitz_black.webp", "ratchet"), "comingSoon": true }
       ]
     },
     {
@@ -18943,7 +19346,8 @@ export const allParts: Part[] = [
         { "name": "Miles Morales 1-60GN (Dual Pack) (HB)", "image": getPartImage("1-60-Miles-Morales", "ratchets/1-60/milesmorales.webp", "ratchet"), "displayedName": "Miles Morales 1-60GN (Miles Morales and Green Goblin Multipack) (HB)" },
         { "name": "BX-00 (DranSword Metal Coat: Black J.League Ver.) (TT)", "image": getPartImage("BX-00 (DranSword Metal Coat: Black J.League Ver.) (TT)", "ratchets/1-60/jleague.webp", "ratchet"), "displayedName": "BX-00 (DranSword Metal Coat: Black (J.League Ver.)) (TT)" },
         { "name": "BX-00 Double Starter (Miles Morales 1-60GN) (TT)", "image": getPartImage("1-60-Miles-Morales", "ratchets/1-60/milesmorales.webp", "ratchet") },
-        { "name": "Bumblebee 1-60W (Optimus Prime and Bumblebee Multipack) (HB)", "image": getPartImage("1-60-Optimus-Prime-Bumblebee-Multipack", "ratchets/1-60/optimusprimebumblebee.webp", "ratchet") }
+        { "name": "Bumblebee 1-60W (Optimus Prime and Bumblebee Multipack) (HB)", "image": getPartImage("1-60-Optimus-Prime-Bumblebee-Multipack", "ratchets/1-60/optimusprimebumblebee.webp", "ratchet") },
+        { "name": "BX-55-2 (TT)", "image": getPartImage("1-60-BX-55-2", "ratchets/1-60/bx-55-2.webp", "ratchet", false), "comingSoon": true, "inProgress": true }, //NEED IMAGE    
       ]
     },
     {
@@ -18959,7 +19363,7 @@ export const allParts: Part[] = [
       "variants": [
         { "name": "UX-15 (TT) (Default)", "image": getPartImage("1-70-UX-15", "ratchets/1-70/ux-15.webp", "ratchet"), "displayedName": "UX-15 (TT)" },
         { "name": "Evangelion Deck Set (TT)", "image": getPartImage("1-70-evangelion", "ratchets/1-70/evangelion.webp", "ratchet") },
-        { "name": "CX-20 (TT)", "image": getPartImage("1-70-CX-20", "ratchets/1-70/cx-20.webp", "ratchet"), "comingSoon": true }
+        { "name": "CX-20 (TT)", "image": getPartImage("1-70-CX-20", "ratchets/1-70/cx-20.webp", "ratchet")}
       ]
     },
     {
@@ -19085,7 +19489,7 @@ export const allParts: Part[] = [
         { "name": "Keel Shark 3-60LF (Booster) (HB)", "image": getPartImage("3-60-BX-14-1", "ratchets/3-60/keelsharkstock.webp", "ratchet"), "identicalVariants": ["BX-14-1 (TT)"] },
         { "name": "Sword Dran 3-60F (Dual Pack) (HB)", "image": getPartImage("3-60-BX-17", "ratchets/3-60/sworddranred.webp", "ratchet"), "identicalVariants": ["BX-17 (TT)"] },
         { "name": "Gale Wyvern 3-60T (Dual Pack) (HB)", "image": getPartImage("3-60-BX-24-2", "ratchets/3-60/galewyvern3-60t.webp", "ratchet"), "identicalVariants": ["BX-24-2 (TT)"] },
-        { "name": "Pearl Tiger 3-60U (Dual Pack) (HB)", "image": getPartImage("3-60-BX-33", "ratchets/3-60/pearltiger3-60u.webp", "ratchet"), "identicalVariants": ["BX-33 (TT)"], "displayedName": "Pearl Tiger 3-60U (Dual Pack, Rival Rumble Pack) (HB)" },
+        { "name": "Pearl Tiger 3-60U (Dual Pack) (HB)", "image": getPartImage("3-60-BX-33", "ratchets/3-60/pearltiger3-60u.webp", "ratchet"), "identicalVariants": ["BX-33 (TT)"], "displayedName": "Pearl Tiger 3-60U (Dual Pack, Rival Rumble Pack, Lightning Hunters Multipack) (HB)" },
         { "name": "Spider-Man 3-60F (Dual Pack) (HB)", "image": getPartImage("3-60-BXG-30-Spider-Man", "ratchets/3-60/spiderman.webp", "ratchet"), "identicalVariants": ["BXG-30 (Spider-Man) (TT)"], "displayedName": "Spider-Man 3-60F (Spider-Man and Venom Multipack) (HB)" },
         { "name": "The Mandalorian 3-60F (Dual Pack) (HB)", "image": getPartImage("3-60-BXG-34-The-Mandalorian", "ratchets/3-60/mandalorian.webp", "ratchet"), "displayedName": "The Mandalorian 3-60F (The Mandolorian and Moff Gideon Multipack) (HB)" },
         { "name": "Optimus Primal 3-60F (Dual Pack) (HB)", "image": getPartImage("3-60-BXG-37-Optimus-Primal", "ratchets/3-60/optimusprimal.webp", "ratchet"), "identicalVariants": ["BXG-37 (Optimus Primal) (TT)"], "displayedName": "Optimus Primal 3-60F (Optimus Primal and Starscream Multipack) (HB)" },
@@ -19111,10 +19515,9 @@ export const allParts: Part[] = [
       //"weight": 6.41,
       "company": "Takara Tomy",
       //"alsoShowUnder": ["Hasbro"],
-      "comingSoon": true,
       "image": getPartImage("M-65-CX-20", "ratchets/m-65/cx-20.webp", "ratchet"),
       "variants": [
-        { "name": "CX-20 (TT)", "image": getPartImage("M-65-CX-20", "ratchets/m-65/cx-20.webp", "ratchet"), "comingSoon": true },
+        { "name": "CX-20 (TT)", "image": getPartImage("M-65-CX-20", "ratchets/m-65/cx-20.webp", "ratchet")},
       ]
     },
     {
@@ -19210,7 +19613,7 @@ export const allParts: Part[] = [
         { "name": "Hover Wyvern 3-85N (Drop Attack Battle Set) (HB)", "image": getPartImage("3-85-Hover-Wyvern", "ratchets/3-85/hoverwyvern.webp", "ratchet") },
         { "name": "Spinosaurus 3-85A (Dual Pack) (HB)", "image": getPartImage("3-85-BXG-41-Spinosaurus", "ratchets/3-85/spinosaurus.webp", "ratchet"), "identicalVariants": ["BXG-41 (Spinosaurus)"], "displayedName": "Spinosaurues 3-85A (Spinosaurus and Quetzalcoatlus Multipack) (HB)" },
         { "name": "Wriggle Kraken S 3-85O (Starter) (HB)", "image": getPartImage("3-85-Wriggle-Kraken", "ratchets/3-85/wrigglekraken.webp", "ratchet"), "displayedName": "Wriggle Kraken S 3-85O (Starter, Rival Rumble Pack) (HB)" },
-        { "name": "UX-18-3 (TT)", "image": getPartImage("3-85-UX-18-3", "ratchets/3-85/ux-18-3.webp", "placeholder") },
+        { "name": "UX-18-3 (TT)", "image": getPartImage("3-85-UX-18-3", "ratchets/3-85/ux-18-3.webp", "ratchet") },
         { "name": "X-treme Expansion Pack (HB)", "image": getPartImage("3-85-UX-10", "ratchets/3-85/xep.webp", "ratchet"), "displayedName": "X-Treme Expansion Pack (HB)" },
         { "name": "Obsidian Shell 3-85S (Dual Pack) (HB)", "image": getPartImage("3-85-Yellow_Shell", "ratchets/3-85/obsidianshell3-85s.webp", "ratchet") },
         { "name": "BX-48-4 (TT)", "image": getPartImage("3-85-BX-48-4", "ratchets/3-85/bx-48-4.webp", "ratchet") },
@@ -19220,6 +19623,7 @@ export const allParts: Part[] = [
         { "name": "Tail Viper 3-85LO (Dual Pack) (HB)", "image": getPartImage("3-85-tailviper3-85lo", "ratchets/3-85/tailviper3-85lo.webp", "ratchet") },
         { "name": "Hulk 3-85N (Dual Pack) (HB)", "image": getPartImage("3-85-spider-man-hulk-pack", "ratchets/3-85/hulk3-85n.webp", "ratchet"), "displayedName": "Hulk 3-85N (Spider-Man and Hulk Multipack) (HB)" },
         { "name": "Pearl Tiger 3-85WB (Dual Pack) (HB)", "image": getPartImage("3-85-Pearl-Tiger-3-85WB", "ratchets/3-85/pearltigercoilorochi.webp", "ratchet") },
+        { "name": "BX-55-1 (TT)", "image": getPartImage("3-85-BX-55-1", "ratchets/3-85/bx-55-1.webp", "ratcher", false), "comingSoon": true, "inProgress": true }, //NEED IMAGE      
       ]
     },
     {
@@ -19267,8 +19671,8 @@ export const allParts: Part[] = [
         { "name": "G3 3rd Prize (RagnaRage Metal Coat: Gold) (TT)", "image": getPartImage("4-55-g3", "ratchets/4-55/ragnarage_g3.webp", "ratchet") },
         { "name": "Rage Ragna FE 4-55Y (Starter) (HB)", "image": getPartImage("4-55-CX-15", "ratchets/4-55/cx-15.webp", "ratchet") },
         { "name": "Crest Leon 4-55A (Dual Pack) (HB)", "image": getPartImage("4-55-crestleon/clampcrab", "ratchets/4-55/crestleon4-55a.webp", "ratchet") },
-        { "name": "UX-00 Corocoro Mail Order (ClockMirage Metal Coat: Black Fate Rewinder Ver.) (TT)", "image": getPartImage("4-55-clockmirage-fate-rewinder", "ratchets/4-55/faterewinder.webp", "ratchet") }
-
+        { "name": "UX-00 Corocoro Mail Order (ClockMirage Metal Coat: Black Fate Rewinder Ver.) (TT)", "image": getPartImage("4-55-clockmirage-fate-rewinder", "ratchets/4-55/faterewinder.webp", "ratchet") },
+        { "name": "BX-55-6 (TT)", "image": getPartImage("4-55-BX-55-6", "ratchets/4-55/bx-55-6.webp", "ratchet", false), "comingSoon": true, "inProgress": true }, //NEED IMAGE
       ]
     },
     {
@@ -19315,6 +19719,7 @@ export const allParts: Part[] = [
         { "name": "BBLD (Drandagger Metal Coat: Blue) (TT)", "image": getPartImage("4-60-BBLD-Blue", "ratchets/4-60/bbld_blue.webp", "ratchet") },
         { "name": "BX-00 Double Starter (Obi-Wan Kenobi 4-60P) (TT)", "image": getPartImage("4-60-Obi-Wan-Kenobi", "ratchets/4-60/obiwan.webp", "ratchet") },
         { "name": "Cobalt Drake 4-60F (Booster) (HB)", "image": getPartImage("4-60-Cobalt-Drake-Hasbro-Booster", "ratchets/4-60/cobaltdrakeclear.webp", "ratchet") },
+        { "name": "BX-55-5 (TT)", "image": getPartImage("4-60-BX-55-5", "ratchets/4-60/bx-55-5.webp", "ratchet", false), "comingSoon": true, "inProgress": true },//NEED IMAGE      
       ]
     },
     {
@@ -19346,7 +19751,7 @@ export const allParts: Part[] = [
         { "name": "BX-00 Double Starter (Captain America 4-70GB) (TT)", "image": getPartImage("4-70-Captain-America", "ratchets/4-70/captainamerica.webp", "ratchet") },
         { "name": "CX-00 Rare Bey Get (DrakeBrave) (TT)", "image": getPartImage("4-70-DrakeBrave", "ratchets/4-70/drakebrave.webp", "ratchet") },
         { "name": "CX-00 Corocoro Mail Order (KidHunt K4-70TK Metal Coat: White Detective Conan Collab) (TT)", "image": getPartImage("4-70-Kidhunt", "ratchets/4-70/kidhunt.webp", "ratchet") },
-        { "name": "CX-00 Rare Bey Get (ValkyrieVolt Gunmetal Ver.) (TT)", "image": getPartImage("4-70-CX-00-Rare-Bey-Get-ValkyrieVolt-Gunmetal", "ratchets/4-70/valkyrievolt_gunmetal.webp", "ratchet"), "comingSoon": true },
+        { "name": "CX-00 Rare Bey Get (ValkyrieVolt Gunmetal Ver.) (TT)", "image": getPartImage("4-70-CX-00-Rare-Bey-Get-ValkyrieVolt-Gunmetal", "ratchets/4-70/valkyrievolt_gunmetal.webp", "ratchet") },
       ]
     },
     {
@@ -19554,7 +19959,8 @@ export const allParts: Part[] = [
       "variants": [
         { "name": "BX-45 (TT)", "image": getPartImage("6-70-BX-45", "ratchets/6-70/bx-45.webp", "ratchet") },
         { "name": "Calibur Samurai 6-70M (Dual Pack) (HB)", "image": getPartImage("6-70-BX-45", "ratchets/6-70/calibursamurai6-70m.webp", "ratchet") },
-        { "name": "AFC (NFL AFC and NFC Multipack) (HB)", "image": getPartImage("6-70-afc", "ratchets/6-70/afc.webp", "ratchet") }
+        { "name": "AFC (NFL AFC and NFC Multipack) (HB)", "image": getPartImage("6-70-afc", "ratchets/6-70/afc.webp", "ratchet") },
+        { "name": "BX-55-4 (TT)", "image": getPartImage("6-70-BX-55-4", "ratchets/6-70/bx-55-4.webp", "ratchet", false), "comingSoon": true, "inProgress": true }, //NEED IMAGE      
       ]
     },
     {
@@ -19647,7 +20053,7 @@ export const allParts: Part[] = [
       "image": getPartImage("7-80-BX-39-1", "ratchets/7-80/bx-39-1.webp", "ratchet"),
       "variants": [
         { "name": "BX-39-1 (TT)", "image": getPartImage("7-80-BX-39-1", "ratchets/7-80/bx-39-1.webp", "ratchet"), "identicalVariants": ["Shelter Drake 7-80GP (Starter)"] },
-        { "name": "Shelter Drake 7-80GP (Starter) (HB)", "image": getPartImage("7-80-BX-39-1", "ratchets/7-80/shelterdrake7-80gp.webp", "ratchet"), "identicalVariants": ["BX-39-1 (TT)"] },
+        { "name": "Shelter Drake 7-80GP (Starter) (HB)", "image": getPartImage("7-80-BX-39-1", "ratchets/7-80/shelterdrake7-80gp.webp", "ratchet"), "identicalVariants": ["BX-39-1 (TT)"], "displayedName": "Shelter Drake 7-80GP (Starter, Lightning Hunters Multipack) (HB)" },
         { "name": "CX-17-6 (TT)", "image": getPartImage("7-80-CX-17-6", "ratchets/7-80/cx-17-6.webp", "ratchet",) }
       ]
     },
@@ -19678,7 +20084,7 @@ export const allParts: Part[] = [
       "image": getPartImage("8-80-UX-21", "ratchets/8-80/ux-21.webp", "ratchet"),
       "variants": [
         { "name": "UX-21 (TT)", "image": getPartImage("8-80-UX-21", "ratchets/8-80/ux-21.webp", "ratchet") },
-        { "name": "CX-20 (TT)", "image": getPartImage("8-80-CX-20", "ratchets/8-80/cx-20.webp", "ratchet"), "comingSoon": true },
+        { "name": "CX-20 (TT)", "image": getPartImage("8-80-CX-20", "ratchets/8-80/cx-20.webp", "ratchet")},
       ]
     },
     {
@@ -19729,6 +20135,7 @@ export const allParts: Part[] = [
         { "name": "BX-50-5 (TT)", "image": getPartImage("9-65-BX-50-5", "ratchets/9-65/bx-50-5.webp", "ratchet") },
         { "name": "Mirage Clock 9-65B (Booster) (HB)", "image": getPartImage("9-65-Mirage-Clock-Booster-Pack", "ratchets/9-65/ux-16-1.webp", "ratchet") },
         { "name": "Mister Fantastic 9-65A (Mister Fantastic and Doctor Doom Multipack) (HB)", "image": getPartImage("9-65-MisterFantastic_DoctorDoom_Multipack", "ratchets/9-65/misterfantastic_doctordoom.webp", "ratchet") },
+        { "name": "BX-55-3 (TT)", "image": getPartImage("9-65-BX-55-3", "ratchets/9-65/bx-55-3.webp", "ratchet", false), "comingSoon": true, "inProgress": true }, //NEED IMAGE      
       ]
     },
     {
