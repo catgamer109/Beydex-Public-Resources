@@ -17824,9 +17824,18 @@ export const allParts: Part[] = [
       { "name": "BX-12", "image": getPartImage("DeckCase-Default-TT", "accessories/tt_deckcase/bx-12.webp", "Deck Case") },
       { "name": "BX-57", "image": getPartImage("DeckCase-Black-TT", "accessories/tt_deckcase/bx-57.webp", "Deck Case") },
       { "name": "Evangelion Deck Set", "image": getPartImage("DeckCase-Evangelion-TT", "accessories/tt_deckcase/evangelion.webp", "Deck Case") },
-      { "name": "DMM Lottery Exclusive Vol. 2 (D-1)", "image": getPartImage("DeckCase-DMM-vol2-d-1", "accessories/tt_deckcase/dmm_vol2_d-1.webp", "Deck Case") },
-      { "name": "DMM Lottery Exclusive Vol. 2 (D-2)", "image": getPartImage("DeckCase-DMM-vol2-d-2", "accessories/tt_deckcase/dmm_vol2_d-2.webp", "Deck Case") },
-      { "name": "DMM Lottery Exclusive Vol. 2 (D-3)", "image": getPartImage("DeckCase-DMM-vol2-d-3", "accessories/tt_deckcase/dmm_vol2_d-3.webp", "Deck Case") },
+    ]
+  },
+  {
+    "id": "DMM_Sliding_Storage_Case",
+    "name": "Sliding Storage Case",
+    "category": "Accessories",
+    "company": "Takara Tomy",
+    "image": getPartImage("Sliding-Storage-Case-Default-TT", "accessories/dmm_slide_storage_case/dmm_vol2_d-1.webp", "Storage Case"),
+    "variants": [
+      { "name": "DMM Lottery Exclusive Vol. 2 (D-1)", "image": getPartImage("DeckCase-DMM-vol2-d-1", "accessories/dmm_slide_storage_case/dmm_vol2_d-1.webp", "Deck Case") },
+      { "name": "DMM Lottery Exclusive Vol. 2 (D-2)", "image": getPartImage("DeckCase-DMM-vol2-d-2", "accessories/dmm_slide_storage_case/dmm_vol2_d-2.webp", "Deck Case") },
+      { "name": "DMM Lottery Exclusive Vol. 2 (D-3)", "image": getPartImage("DeckCase-DMM-vol2-d-3", "accessories/dmm_slide_storage_case/dmm_vol2_d-3.webp", "Deck Case") },
     ]
   },
   {
