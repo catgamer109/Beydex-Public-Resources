@@ -7821,8 +7821,7 @@ export const allParts: Part[] = [
     "category": "Product",
     "series": ["CX"],
     "company": "Takara Tomy",
-    "inProgress": true,
-    "image": getPartImage("Product_CX-00_KidHunt_Image", "products/takara_tomy/cx-00_kidhunt/beyblade.webp", "product box"), //NEED IMAGE
+    "image": getPartImage("Product_CX-00_KidHunt_Image", "products/takara_tomy/cx-00_kidhunt/beyblade.webp", "product box"),
     "contents": [
       { "partId": "Beyblade_CX-00_KidHunt", "variantName": "KidHunt K4-70TK" }
     ]
@@ -7928,8 +7927,7 @@ export const allParts: Part[] = [
     "category": "Product",
     "series": ["Rare Bey Get", "CX"],
     "company": "Takara Tomy",
-    "inProgress": true,
-    "image": getPartImage("Product_CX-00_ValkyrieVolt_MetalCoat_Gunmetal", "products/takara_tomy/cx-00_valkyrievolt_gunmetal/beyblade.webp", "product box"), //need image
+    "image": getPartImage("Product_CX-00_ValkyrieVolt_MetalCoat_Gunmetal", "products/takara_tomy/cx-00_valkyrievolt_gunmetal/beyblade.webp", "product box"),
     "contents": [
       { "partId": "Beyblade_CX-00_ValkyrieVolt_MetalCoat_Gunmetal", "variantName": "ValkyrieVolt S4-70V" }
     ]
@@ -8052,7 +8050,6 @@ export const allParts: Part[] = [
     "category": "Product",
     "series": ["CX", "CXE"],
     "company": "Takara Tomy",
-    "comingSoon": true,
     "image": getPartImage("Product_CX-00_BahamutBlitz_Metal_Coat_Black_Image", "products/takara_tomy/cx-00_bahamutblitz_black/product.webp", "product box"),
     "contents": [
       { "partId": "Beyblade_CX-00_BahamutBlitz_Metal_Coat_Black", "variantName": "BahamutBlitz BK1-50I" },
@@ -8066,7 +8063,6 @@ export const allParts: Part[] = [
     "type": "Attack",
     "series": ["CX", "CXE"],
     "company": "Takara Tomy",
-    "comingSoon": true,
     "image": getPartImage("Beyblade_CX-00_BahamutBlitz_Metal_Coat_Black_Image", "products/takara_tomy/cx-00_bahamutblitz_black/beyblade.webp", "beyblade"),
     "contents": [
       { "partId": "FullBlade_CX-00_BahamutBlitz_Metal_Coat_Black", "variantName": "BahamutBlitz BK" },
@@ -8080,7 +8076,6 @@ export const allParts: Part[] = [
     "category": "Full Blade",
     "series": ["CX", "CXE"],
     "company": "Takara Tomy",
-    "comingSoon": true,
     "image": getPartImage("FullBlade_CX-00_BahamutBlitz_Metal_Coat_Black_Image", "products/takara_tomy/cx-00_bahamutblitz_black/fullblade.webp", "blade"),
     "contents": [
       { "partId": "Bahamut", "variantName": "CX-00 BahamutBlitz BK1-50I Metal Coat: Black (B4 Exclusive) (TT)" },
@@ -12785,6 +12780,18 @@ export const allParts: Part[] = [
       { "partId": "F-Free-Assist", "variantName": "Lightning Hunters Multipack (HB)" }
     ]
   },
+  {
+    "id": "Product_ChaosClash",
+    "name": "Chaos Clash Beystadium Arena",
+    "category": "Product",
+    "series": [],
+    "company": "Hasbro",
+    "image": getPartImage("Product_ChaosClash_Image", "products/hasbro/chaosclash/product.webp", "product box"),
+    "contents": [
+      { "partId": "HB_ChaosClashBeystadium", "variantName": "Chaos Clash Beystadium Arena" },
+    ]
+  },
+
 
 
 
@@ -16149,7 +16156,7 @@ export const allParts: Part[] = [
       { "name": "CX-16 (TT)", "image": getPartImage("Bahamut-StartDash", "lock_chips/normal/bahamut/cx-16.webp", "lock chip"), "stackedImage": getPartImage("Bahamut-StartDash", "lock_chips/stacked/bahamut/cx-16.webp", "lock chip") },
       { "name": "Blitz Bahamut BK 1-50I (Starter) (HB)", "image": getPartImage("Bahamut-cx-13", "lock_chips/normal/bahamut/cx-13.webp", "lock chip"), "stackedImage": getPartImage("Bahamut-cx-13", "lock_chips/stacked/bahamut/cx-13.webp", "lock chip") },
       { "name": "Corocoro (BahamutBlitz Metal Coat: Yellow) (TT)", "image": getPartImage("Bahamut-Corocoro-Yellow", "lock_chips/normal/bahamut/corocoro_yellow.webp", "lock chip",), "stackedImage": getPartImage("Bahamut-corocoro-yellow", "lock_chips/stacked/bahamut/corocoro_yellow.webp", "lock chip",), "displayedName": "Corocoro Lottery/Full Color Manga Vol. 4 (BahamutBlitz Metal Coat: Yellow) (TT)" },
-      { "name": "CX-00 BahamutBlitz BK1-50I Metal Coat: Black (B4 Exclusive) (TT)", "image": getPartImage("Bahamut-Black", "lock_chips/normal/bahamut/bahamutblitz_black.webp", "lock chip"), "stackedImage": getPartImage("Bahamut-Black", "lock_chips/stacked/bahamut/bahamutblitz_black.webp", "lock chip"), "comingSoon": true },
+      { "name": "CX-00 BahamutBlitz BK1-50I Metal Coat: Black (B4 Exclusive) (TT)", "image": getPartImage("Bahamut-Black", "lock_chips/normal/bahamut/bahamutblitz_black.webp", "lock chip"), "stackedImage": getPartImage("Bahamut-Black", "lock_chips/stacked/bahamut/bahamutblitz_black.webp", "lock chip") },
     ]
   },
   {
@@ -16354,7 +16361,7 @@ export const allParts: Part[] = [
       { "name": "CX-16 (TT)", "image": getPartImage("B-Break-cx-16", "over_blades/normal/b/cx-16.webp", "Over Blade"), "stackedImage": getPartImage("B-Break-cx-16", "over_blades/stacked/b/cx-16.webp", "Over Blade") },
       { "name": "Blitz Bahamut BK 1-50I (Starter) (HB)", "image": getPartImage("B-Break-cx-13", "over_blades/normal/b/cx-13.webp", "Over Blade"), "stackedImage": getPartImage("B-Break-cx-13", "over_blades/stacked/b/cx-13.webp", "Over Blade") },
       { "name": "Corocoro (BahamutBlitz Metal Coat: Yellow) (TT)", "image": getPartImage("B-Break-corocoro-yellow", "over_blades/normal/b/corocoro_yellow.webp", "Over Blade",), "stackedImage": getPartImage("B-Break-corocoro-yellow", "over_blades/stacked/b/corocoro_yellow.webp", "Over Blade",), "displayedName": "Corocoro Lottery/Full Color Manga Vol. 4 (BahamutBlitz Metal Coat: Yellow) (TT)" },
-      { "name": "CX-00 BahamutBlitz BK1-50I Metal Coat: Black (B4 Exclusive) (TT)", "image": getPartImage("B-Break-BahamutBlitz-Black", "over_blades/normal/b/bahamutblitz_black.webp", "Over Blade"), "stackedImage": getPartImage("B-Break-BahamutBlitz-Black", "over_blades/stacked/b/bahamutblitz_black.webp", "Over Blade"), "comingSoon": true },
+      { "name": "CX-00 BahamutBlitz BK1-50I Metal Coat: Black (B4 Exclusive) (TT)", "image": getPartImage("B-Break-BahamutBlitz-Black", "over_blades/normal/b/bahamutblitz_black.webp", "Over Blade"), "stackedImage": getPartImage("B-Break-BahamutBlitz-Black", "over_blades/stacked/b/bahamutblitz_black.webp", "Over Blade") },
     ]
   },
   {
@@ -16492,7 +16499,7 @@ export const allParts: Part[] = [
       { "name": "CX-16 (TT)", "image": getPartImage("Blitz-cx-16", "metal_blades/normal/blitz/cx-16.webp", "Metal Blade"), "stackedImage": getPartImage("Blitz-cx-16", "metal_blades/stacked/blitz/cx-16.webp", "Metal Blade") },
       { "name": "Blitz Bahamut BK 1-50I (Starter) (HB)", "image": getPartImage("Blitz-cx-13", "metal_blades/normal/blitz/cx-13.webp", "Metal Blade"), "stackedImage": getPartImage("Blitz-cx-13", "metal_blades/stacked/blitz/cx-13.webp", "Metal Blade") },
       { "name": "Corocoro (BahamutBlitz Metal Coat: Yellow) (TT)", "image": getPartImage("Blitz-corocoro-yellow", "metal_blades/normal/blitz/corocoro_yellow.webp", "Metal Blade",), "stackedImage": getPartImage("Blitz-corocoro-yellow", "metal_blades/stacked/blitz/corocoro_yellow.webp", "Metal Blade",), "displayedName": "Corocoro Lottery/Full Color Manga Vol. 4 (BahamutBlitz Metal Coat: Yellow) (TT)" },
-      { "name": "CX-00 BahamutBlitz BK1-50I Metal Coat: Black (B4 Exclusive) (TT)", "image": getPartImage("Blitz-BahamutBlitz-Black", "metal_blades/normal/blitz/bahamutblitz_black.webp", "Metal Blade"), "stackedImage": getPartImage("Blitz-BahamutBlitz-Black", "metal_blades/stacked/blitz/bahamutblitz_black.webp", "Metal Blade"), "comingSoon": true },
+      { "name": "CX-00 BahamutBlitz BK1-50I Metal Coat: Black (B4 Exclusive) (TT)", "image": getPartImage("Blitz-BahamutBlitz-Black", "metal_blades/normal/blitz/bahamutblitz_black.webp", "Metal Blade"), "stackedImage": getPartImage("Blitz-BahamutBlitz-Black", "metal_blades/stacked/blitz/bahamutblitz_black.webp", "Metal Blade") },
     ]
   },
   {
@@ -17269,7 +17276,7 @@ export const allParts: Part[] = [
       { "name": "Blitz Bahamut BK 1-50I (Starter) (HB)", "image": getPartImage("K-Knuckle-Assist-cx-13", "assist_blades/normal/k/cx-13.webp", "assist blade"), "stackedImage": getPartImage("K-Knuckle-Assist-cx-13", "assist_blades/stacked/k/cx-13.webp", "assist blade") },
       { "name": "Corocoro (BahamutBlitz Metal Coat: Yellow) (TT)", "image": getPartImage("K-Knuckle-Assist-corocoro-yellow", "assist_blades/normal/k/corocoro_yellow.webp", "assist blade",), "stackedImage": getPartImage("K-Knuckle-Assist-corocoro-yellow", "assist_blades/stacked/k/corocoro_yellow.webp", "assist blade",), "displayedName": "Corocoro Lottery/Full Color Manga Vol. 4 (BahamutBlitz Metal Coat: Yellow) (TT)" },
       { "name": "CX-00 Corocoro Mail Order (KidHunt K4-70TK Metal Coat: White Detective Conan Collab) (TT)", "image": getPartImage("K-Knuckle-Assist-KidHunt", "assist_blades/normal/k/kidhunt.webp", "assist blade"), "stackedImage": getPartImage("K-Knuckle-Assist-KidHunt", "assist_blades/stacked/k/kidhunt.webp", "assist blade") },
-      { "name": "CX-00 BahamutBlitz BK1-50I Metal Coat: Black (B4 Exclusive) (TT)", "image": getPartImage("K-Knuckle-Assist-BahamutBlitz-Black", "assist_blades/normal/k/bahamutblitz_black.webp", "assist blade"), "stackedImage": getPartImage("K-Knuckle-Assist-BahamutBlitz-Black", "assist_blades/stacked/k/bahamutblitz_black.webp", "assist blade"), "comingSoon": true },
+      { "name": "CX-00 BahamutBlitz BK1-50I Metal Coat: Black (B4 Exclusive) (TT)", "image": getPartImage("K-Knuckle-Assist-BahamutBlitz-Black", "assist_blades/normal/k/bahamutblitz_black.webp", "assist blade"), "stackedImage": getPartImage("K-Knuckle-Assist-BahamutBlitz-Black", "assist_blades/stacked/k/bahamutblitz_black.webp", "assist blade") },
     ]
   },
   {
@@ -17404,7 +17411,7 @@ export const allParts: Part[] = [
       { "name": "UX-00 (SamuraiSaber Metal Coat: Samurai Blue JFA Ver.)", "image": getPartImage("Winder-Launcher-UX-00-(SamuraiSaber-Metal-Coat:-Samurai-Blue-JFA-Ver.)", "launchers/tt_winder_launcher/samuraisaber_jfa.webp", "winder launcher"), "displayedName": "UX-00 (SamuraiSaber Metal Coat: Samurai Blue (JFA Ver.))" },
       { "name": "CX-00 TigaRage (Ultraman Collab)", "image": getPartImage("Winder-Launcher-Tigarage", "launchers/tt_winder_launcher/tigarage.webp", "winder launcher") },
       { "name": "BX-53", "image": getPartImage("Winder-Launcher-BX-53", "launchers/tt_winder_launcher/bx-53.webp", "winder launcher") },
-      { "name": "CX-00 BahamutBlitz BK1-50I Metal Coat: Black (B4 Exclusive)", "image": getPartImage("Winder-Launcher-BahamutBlitz-black", "launchers/tt_winder_launcher/bahamutblitz_black.webp", "winder launcher"), "comingSoon": true },
+      { "name": "CX-00 BahamutBlitz BK1-50I Metal Coat: Black (B4 Exclusive)", "image": getPartImage("Winder-Launcher-BahamutBlitz-black", "launchers/tt_winder_launcher/bahamutblitz_black.webp", "winder launcher") },
     ]
   },
   {
@@ -17737,6 +17744,18 @@ export const allParts: Part[] = [
     ]
 
   },
+  {
+    "id": "HB_ChaosClashBeystadium",
+    "name": "Chaos Clash Beystadium",
+    "category": "Stadiums",
+    "company": "Hasbro",
+    "image": getPartImage("ChaosClash-Stadium-HB", "stadiums/hb_chaosclash/default.webp", "Stadium"),
+    "variants": [
+      { "name": "Chaos Clash Beystadium Arena", "image": getPartImage("ChaosClash-Stadium-HB", "stadiums/hb_chaosclash/default.webp", "Stadium") }
+    ]
+
+  },
+
   {
     "id": "HB_Beystadium",
     "name": "Beystadium",
@@ -18468,7 +18487,7 @@ export const allParts: Part[] = [
         { "name": "Blitz Bahamut BK 1-50I (Starter) (HB)", "image": getPartImage("I-CX-13", "bits/i/cx-13.webp", "bit") },
         { "name": "Corocoro (BahamutBlitz Metal Coat: Yellow) (TT)", "image": getPartImage("I-corocoro-yellow", "bits/i/corocoro_yellow.webp", "bit",), "displayedName": "Corocoro Lottery/Full Color Manga Vol. 4 (BahamutBlitz Metal Coat: Yellow) (TT)" },
         { "name": "CX-00 Rare Bey Get (DrakeBrave) (TT)", "image": getPartImage("I-DrakeBrave", "bits/i/drakebrave.webp", "bit") },
-        { "name": "CX-00 BahamutBlitz BK1-50I Metal Coat: Black (B4 Exclusive) (TT)", "image": getPartImage("I-BahamutBlitz-Black", "bits/i/bahamutblitz_black.webp", "bit"), "comingSoon": true },
+        { "name": "CX-00 BahamutBlitz BK1-50I Metal Coat: Black (B4 Exclusive) (TT)", "image": getPartImage("I-BahamutBlitz-Black", "bits/i/bahamutblitz_black.webp", "bit") },
       ]
     },
     {
@@ -19317,7 +19336,7 @@ export const allParts: Part[] = [
         { "name": "CX-16 (TT)", "image": getPartImage("1-50-CX-16", "ratchets/1-50/cx-16.webp", "ratchet") },
         { "name": "Blitz Bahamut BK 1-50I (Starter) (HB)", "image": getPartImage("1-50-CX-13", "ratchets/1-50/cx-13.webp", "ratchet") },
         { "name": "Corocoro (BahamutBlitz Metal Coat: Yellow) (TT)", "image": getPartImage("1-50-corocoro-yellow", "ratchets/1-50/corocoro_yellow.webp", "ratchet",), "displayedName": "Corocoro Lottery/Full Color Manga Vol. 4 (BahamutBlitz Metal Coat: Yellow) (TT)" },
-        { "name": "CX-00 BahamutBlitz BK1-50I Metal Coat: Black (B4 Exclusive) (TT)", "image": getPartImage("1-50-BahamutBlitz-Black", "ratchets/1-50/bahamutblitz_black.webp", "ratchet"), "comingSoon": true }
+        { "name": "CX-00 BahamutBlitz BK1-50I Metal Coat: Black (B4 Exclusive) (TT)", "image": getPartImage("1-50-BahamutBlitz-Black", "ratchets/1-50/bahamutblitz_black.webp", "ratchet") }
       ]
     },
     {

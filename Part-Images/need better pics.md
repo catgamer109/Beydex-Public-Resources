@@ -22,8 +22,6 @@ Need better BBLD Launcher pics for each one
 
 # Boxes
 
-- KidHunt K4-70TK Metal Coat White, Detective Conan Collab
-
 - DMM Bison, regular and metal coat white
 
 
@@ -50,12 +48,6 @@ Need better BBLD Launcher pics for each one
 
 - Ragna (G3 Gold RagnaRage)
 
-- All NFL Collab lock chips, (AFC Black, AFC Red, NFC White, NFC Blue)
-
-- Croco (CX-19-2, Blue)
-
-- Croco (CX-19-3, Red)
-
 - Kid (Corocoro KidHunt K4-70TK Detective Conan Collab)
 
 
@@ -77,14 +69,11 @@ Need better BBLD Launcher pics for each one
 
 - Brave (Gold/Silver/Bronze)
 
-- Both NFL Collab Blades (AFC Brave, NFC Arc)
-
 - Hunt (Corocoro KidHunt K4-70TK Detective Conan Collab)
 
 
 
 # Assist Blades:
-
 
 - Slash (G1 Gold/Silver/Bronze)
 
@@ -94,7 +83,6 @@ Need better BBLD Launcher pics for each one
 
 - Erase (G3 Gold RagnaRage)
 
-- Both NFL Collab Assist blades (AFC Slash, NFC Round)
 
 
 
@@ -130,13 +118,9 @@ Need better BBLD Launcher pics for each one
 - BahamutBlitz Metal Coat: Yellow, Corocoro Lottery
 
 
-
-
 **Needle:**
 
 - G3 (Gold KnightShield)
-
-
 
 
 **Spike**
@@ -234,8 +218,6 @@ Need better BBLD Launcher pics for each one
 **5-80**
 
 - BBLD Orange WyvernGale
-
-
 
 
 **6-60:**
