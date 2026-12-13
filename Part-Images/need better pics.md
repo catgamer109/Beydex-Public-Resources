@@ -20,9 +20,20 @@ need better pics:
 Need better BBLD Launcher pics for each one
 
 
-# Boxes
+# Boxes:
 
 - DMM Bison, regular and metal coat white
+
+- BBLD TyrannoBeat, RhinoHorn, and WeissTiger
+
+
+# Launchers:
+
+- BBLD Beige
+
+- BBLD Grey
+
+- BBLD Dark Blue
 
 
 # Blades:
@@ -35,6 +46,12 @@ Need better BBLD Launcher pics for each one
 - Corocoro Metal Coat Blue Dransword
 
 - ClockMirage Metal Coat Black Fate Rewinder Ver.
+
+- BBLD TyrannoBeat
+
+- BBLD RhinoHorn
+
+- BBLD WeissTiger
 
 
 
@@ -123,14 +140,26 @@ Need better BBLD Launcher pics for each one
 - G3 (Gold KnightShield)
 
 
-**Spike**
+**Quake:**
+
+- BBLD TyrannoBeat
+
+
+**Spike:**
 
 - ClockMirage Metal Coat Black Fate Rewinder Ver.
+
+- BBLD RhinoHorn
 
 
 **Trans Kick**
 
 - Corocoro KidHunt K4-70TK Detective Conan Collab
+
+
+**Unite:**
+
+- BBLD WeissTiger
 
 
 **Vortex:**
@@ -169,6 +198,8 @@ Need better BBLD Launcher pics for each one
 
 - DranSword Gold/Silver/Bronze 
 
+- BBLD WeissTiger
+
 
 
 **3-80:**
@@ -178,6 +209,8 @@ Need better BBLD Launcher pics for each one
 - G3 Gold (Gold KnightShield)
 
 - Persona HellsScythe
+
+- BBLD RhinoHorn
 
 
 **4-50:**
@@ -197,6 +230,9 @@ Need better BBLD Launcher pics for each one
 - DrakeBrave (Rare Bey Get)
 
 - Corocoro KidHunt K4-70TK Detective Conan Collab
+
+- BBLD TyrannoBeat
+
 
 **4-80:**
 

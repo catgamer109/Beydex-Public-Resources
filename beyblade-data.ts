@@ -8314,6 +8314,94 @@ export const allParts: Part[] = [
     ]
   },
 
+  // NEW BBLD (OUT NOW, NEED IMAGES)
+
+  {
+    "id": "Product_BBLD_TyrannoBeat_Beige",
+    "name": "BX-00 BBLD Booster TNBT4-70Q (BEIGE-BBLD)",
+    "category": "Product",
+    "series": ["BX"],
+    "company": "Takara Tomy",
+    "inProgress": true,
+    "image": getPartImage("Product_bbld_beige_Image", "products/takara_tomy/bbld/product_tyrannobeat_beige.webp", "product box", false), //NEED IMAGE
+    "contents": [
+      { "partId": "Beyblade_TyrannoBeat_Beige-BBLD", "variantName": "TyrannoBeat 4-70Q (BEIGE-BBLD)" },
+      { "partId": "TT_WinderLauncher", "variantName": "BBLD (Beige)" }
+    ]
+  },
+  {
+    "id": "Beyblade_TyrannoBeat_Beige-BBLD",
+    "name": "TyrannoBeat 4-70Q (BEIGE-BBLD)",
+    "category": "Beyblades",
+    "type": "Attack",
+    "series": ["BX"],
+    "company": "Takara Tomy",
+    "inProgress": true,
+    "image": getPartImage("Beyblade_TyrannoBeat_Beige-BBLD_Image", "products/takara_tomy/bbld/beyblade_tyrannobeat_beige.webp", "beyblade", false), //NEED IMAGE
+    "contents": [
+      { "partId": "TyrannoBeat", "variantName": "BBLD (Metal Coat: Beige) (TT)" },
+      { "partId": "4-70", "variantName": "BBLD (TyrannoBeat Metal Coat: Beige) (TT)" },
+      { "partId": "Q", "variantName": "BBLD (TyrannoBeat Metal Coat: Beige) (TT)" }
+    ]
+  },
+  {
+    "id": "Product_BBLD_RhinoHorn_Grey",
+    "name": "BX-00 BBLD Booster RNHN3-80S (GREY-BBLD)",
+    "category": "Product",
+    "series": ["BX"],
+    "company": "Takara Tomy",
+    "inProgress": true,
+    "image": getPartImage("Product_bbld_grey_Image", "products/takara_tomy/bbld/product_rhinohorn_grey.webp", "product box", false), //Need Image
+    "contents": [
+      { "partId": "Beyblade_RhinoHorn_Grey-BBLD", "variantName": "RhinoHorn 3-80S (GREY-BBLD)" },
+      { "partId": "TT_WinderLauncher", "variantName": "BBLD (Grey)" }
+    ]
+  },
+  {
+    "id": "Beyblade_RhinoHorn_Grey-BBLD",
+    "name": "RhinoHorn 3-80S (GREY-BBLD)",
+    "category": "Beyblades",
+    "type": "Defense",
+    "series": ["BX"],
+    "company": "Takara Tomy",
+    "inProgress": true,
+    "image": getPartImage("Beyblade_RhinoHorn_Grey-BBLD_Image", "products/takara_tomy/bbld/beyblade_rhinohorn_grey.webp", "beyblade", false), //NEED IMAGE
+    "contents": [
+      { "partId": "RhinoHorn", "variantName": "BBLD (Metal Coat: Grey) (TT)" },
+      { "partId": "3-80", "variantName": "BBLD (RhinoHorn Metal Coat: Grey) (TT)" },
+      { "partId": "S", "variantName": "BBLD (RhinoHorn Metal Coat: Grey) (TT)" }
+    ]
+  },
+  {
+    "id": "Product_BBLD_WeissTiger_Blue",
+    "name": "BX-00 BBLD Booster WSTG3-60U (BLUE-BBLD)",
+    "category": "Product",
+    "series": ["BX"],
+    "company": "Takara Tomy",
+    "inProgress": true,
+    "image": getPartImage("Product_bbld_dark_blue_Image", "products/takara_tomy/bbld/product_weisstiger_blue.webp", "product box", false), //Need Image
+    "contents": [
+      { "partId": "Beyblade_WeissTiger_Blue-BBLD", "variantName": "WeissTiger 3-60U (BLUE-BBLD)" },
+      { "partId": "TT_WinderLauncher", "variantName": "BBLD (Dark Blue)" }
+    ]
+  },
+  {
+    "id": "Beyblade_WeissTiger_Blue-BBLD",
+    "name": "WeissTiger 3-60U (BLUE-BBLD)",
+    "category": "Beyblades",
+    "type": "Balance",
+    "series": ["BX"],
+    "company": "Takara Tomy",
+    "inProgress": true,
+    "image": getPartImage("Beyblade_WeissTiger_Blue-BBLD_Image", "products/takara_tomy/bbld/beyblade_weisstiger_blue.webp", "beyblade", false), //NEED IMAGE
+    "contents": [
+      { "partId": "WeissTiger", "variantName": "BBLD (Metal Coat: Blue) (TT)" },
+      { "partId": "3-60", "variantName": "BBLD (WeissTiger Metal Coat: Blue) (TT)" },
+      { "partId": "U", "variantName": "BBLD (WeissTiger Metal Coat: Blue) (TT)" }
+    ]
+  },
+
+
 
 
 
@@ -12854,7 +12942,8 @@ export const allParts: Part[] = [
       { "name": "BX-31-2 (TT)", "image": getPartImage("TyrannoBeat-BX-31-2", "blades/tyrannobeat/bx-31-2.webp", "blade") },
       { "name": "UX-10 (TT)", "image": getPartImage("TyrannoBeat-UX-10", "blades/tyrannobeat/ux-10.webp", "blade") },
       { "name": "BXG-41 (Jurassic World Ver.) (TT)", "image": getPartImage("T.Rex-BXG-41", "blades/tyrannobeat/jurassic.webp", "blade"), "displayedName": "T. Rex and Mosasaurus Double Starter (TT)" },
-      { "name": "CX-17-5 (TT)", "image": getPartImage("TyrannoBeat-CX-17-5", "blades/tyrannobeat/cx-17-5.webp", "blade") }
+      { "name": "CX-17-5 (TT)", "image": getPartImage("TyrannoBeat-CX-17-5", "blades/tyrannobeat/cx-17-5.webp", "blade") },
+      { "name": "BBLD (Metal Coat: Beige) (TT)", "image": getPartImage("TyrannoBeat-BBLD", "blades/tyrannobeat/bbld.webp", "blade", false), "inProgress": true } //NEED IMAGE
     ]
   },
   {
@@ -13353,7 +13442,8 @@ export const allParts: Part[] = [
     "identicalId": ["HornRhino"],
     "variants": [
       { "name": "BX-19 (TT) (Default)", "image": getPartImage("RhinoHorn-BX-19", "blades/rhinohorn/bx-19.webp", "blade"), "displayedName": "BX-19 (TT)" },
-      { "name": "BX-31-6 (TT)", "image": getPartImage("RhinoHorn-BX-31-6", "blades/rhinohorn/bx-31-6.webp", "blade") }
+      { "name": "BX-31-6 (TT)", "image": getPartImage("RhinoHorn-BX-31-6", "blades/rhinohorn/bx-31-6.webp", "blade") },
+      { "name": "BBLD (Metal Coat: Grey) (TT)", "image": getPartImage("RhinoHorn-BBLD", "blades/rhinohorn/bbld.webp", "blade", false), "inProgress": true }// NEED IMAGE    
     ]
   },
   {
@@ -13980,7 +14070,8 @@ export const allParts: Part[] = [
     "identicalId": ["PearlTiger"],
     "variants": [
       { "name": "BX-33 (TT) (Default)", "image": getPartImage("WeissTiger-BX-33", "blades/weisstiger/bx-33.webp", "blade"), "displayedName": "BX-33 (TT)" },
-      { "name": "UX-18-6 (TT)", "image": getPartImage("WeissTiger-UX-18-6", "blades/weisstiger/ux-18-6.webp", "blade") }
+      { "name": "UX-18-6 (TT)", "image": getPartImage("WeissTiger-UX-18-6", "blades/weisstiger/ux-18-6.webp", "blade") },
+      { "name": "BBLD (Metal Coat: Blue) (TT)", "image": getPartImage("WeissTiger-BBLD", "blades/weisstiger/bbld.webp", "blade", false), "inProgress": true }
     ]
   },
   {
@@ -17403,7 +17494,7 @@ export const allParts: Part[] = [
       { "name": "CX-14", "image": getPartImage("Winder-Launcher-CX-14", "launchers/tt_winder_launcher/cx-14.webp", "winder launcher") },
       { "name": "CX-16", "image": getPartImage("Winder-Launcher-CX-16", "launchers/tt_winder_launcher/cx-16.webp", "winder launcher") },
       { "name": "BBLD (Black)", "image": getPartImage("Winder-Launcher-BBLD-Black", "launchers/tt_winder_launcher/bbld_black.webp", "winder launcher") },
-      { "name": "BBLD (Blue)", "image": getPartImage("Winder-Launcher-BBLD-Blue", "launchers/tt_winder_launcher/bbld_blue.webp", "winder launcher") },
+      { "name": "BBLD (Blue)", "image": getPartImage("Winder-Launcher-BBLD-Blue", "launchers/tt_winder_launcher/bbld_blue.webp", "winder launcher"), "displayedName": "BBLD (Sky Blue)" },
       { "name": "BBLD (Pink)", "image": getPartImage("Winder-Launcher-BBLD-Pink", "launchers/tt_winder_launcher/bbld_pink.webp", "winder launcher") },
       { "name": "BBLD (Green)", "image": getPartImage("Winder-Launcher-BBLD-Green", "launchers/tt_winder_launcher/bbld_green.webp", "winder launcher") },
       { "name": "BBLD (Orange)", "image": getPartImage("Winder-Launcher-BBLD-Orange", "launchers/tt_winder_launcher/bbld_orange.webp", "winder launcher") },
@@ -17412,6 +17503,9 @@ export const allParts: Part[] = [
       { "name": "CX-00 TigaRage (Ultraman Collab)", "image": getPartImage("Winder-Launcher-Tigarage", "launchers/tt_winder_launcher/tigarage.webp", "winder launcher") },
       { "name": "BX-53", "image": getPartImage("Winder-Launcher-BX-53", "launchers/tt_winder_launcher/bx-53.webp", "winder launcher") },
       { "name": "CX-00 BahamutBlitz BK1-50I Metal Coat: Black (B4 Exclusive)", "image": getPartImage("Winder-Launcher-BahamutBlitz-black", "launchers/tt_winder_launcher/bahamutblitz_black.webp", "winder launcher") },
+      { "name": "BBLD (Beige)", "image": getPartImage("Winder-Launcher-BBLD-Beige", "launchers/tt_winder_launcher/bbld_beige.webp", "winder launcher", false), "inProgress": true }, //NEED IMAGE
+      { "name": "BBLD (Grey)", "image": getPartImage("Winder-Launcher-BBLD-GREY", "launchers/tt_winder_launcher/bbld_grey.webp", "winder launcher", false), "inProgress": true }, //NEED IMAGE
+      { "name": "BBLD (Dark Blue)", "image": getPartImage("Winder-Launcher-BBLD-BLUE-2", "launchers/tt_winder_launcher/bbld_blue2.webp", "winder launcher", false), "displayedName": "BBLD (Blue)", "inProgress": true }, //NEED IMAGE
     ]
   },
   {
@@ -18879,6 +18973,8 @@ export const allParts: Part[] = [
         { "name": "Dagger Dran 4-70Q (Booster) (HB)", "image": getPartImage("Q-Dagger-Dran", "bits/q/daggerdran4-70q.webp", "bit") },
         { "name": "BX-48-5 (TT)", "image": getPartImage("Q-BX-48-5", "bits/q/bx-48-5.webp", "bit") },
         { "name": "Bite Croc 2-60Q (Deluxe String Launcher & Custom Grip Set) (HB)", "image": getPartImage("Q-Corocoro", "bits/q/bitecroc2-60q.webp", "bit") },
+        { "name": "BBLD (TyrannoBeat Metal Coat: Beige) (TT)", "image": getPartImage("Q-BBLD-Beige", "bits/q/bbld_tyrannobeat.webp", "bit", false), "inProgress": true }, //NEED IMAGE
+
       ]
     },
     {
@@ -18950,8 +19046,8 @@ export const allParts: Part[] = [
         { "name": "Obsidian Shell 3-85S (Dual Pack) (HB)", "image": getPartImage("S-Yellow_Shell", "bits/s/obsidianshell3-85bs.webp", "bit") },
         { "name": "BX-48-3 (TT)", "image": getPartImage("S-BX-48-3", "bits/s/bx-48-3.webp", "bit") },
         { "name": "Clamp Crab 9-65S (Dual Pack) (HB)", "image": getPartImage("S-ClampCrab", "bits/s/clampcrab9-65s.webp", "bit") },
-        { "name": "UX-00 Corocoro Mail Order (ClockMirage Metal Coat: Black Fate Rewinder Ver.) (TT)", "image": getPartImage("S-ClockMirage-Faterewinder", "bits/s/faterewinder.webp", "bit") }
-
+        { "name": "UX-00 Corocoro Mail Order (ClockMirage Metal Coat: Black Fate Rewinder Ver.) (TT)", "image": getPartImage("S-ClockMirage-Faterewinder", "bits/s/faterewinder.webp", "bit") },
+        { "name": "BBLD (RhinoHorn Metal Coat: Grey) (TT)", "image": getPartImage("S-BBLD-GREY", "bits/s/bbld_rhinohorn.webp", "bit", false), "inProgress": true }, //NEED IMAGE
       ]
     },
     {
@@ -19048,6 +19144,8 @@ export const allParts: Part[] = [
         { "name": "Mosasaurus 9-60U (Dual Pack) (HB)", "image": getPartImage("U-BXG-40-Mosasaurus", "bits/u/mosasaurus.webp", "bit"), "identicalVariants": ["BXG-40 (Mosasaurus)"], "displayedName": "Mosasaurus 9-60U (T. Rex and Mosasaurus Multipack) (HB)" },
         { "name": "Fang Leon T 4-60U (Starter) (HB)", "image": getPartImage("U-leonfang", "bits/u/fangleon.webp", "bit") },
         { "name": "TT Mall Campaign (Transparent Shaft) (TT)", "image": getPartImage("U-TT-Mall", "bits/u/ttmall.webp", "bit") },
+        { "name": "BBLD (WeissTiger Metal Coat: Blue) (TT)", "image": getPartImage("U-BBLD-BLUE-WSTG", "bits/u/bbld_weisstiger.webp", "bit", false), "inProgress": true },
+
       ]
     },
     {
@@ -19531,6 +19629,7 @@ export const allParts: Part[] = [
         { "name": "BX-00 B4 Exclusive (DranSword Version 2.0) (TT)", "image": getPartImage("3-60-DranSword 2.0", "ratchets/3-60/dransword_2.webp", "ratchet") },
         { "name": "CX-00 TigaRage (Ultraman Collab) (TT)", "image": getPartImage("3-60-TigaRage", "ratchets/3-60/tigarage.webp", "ratchet") },
         { "name": "Delta Unicorn PO 3-60GU (Starter) (HB)", "image": getPartImage("3-60-Delta-Unicon-Starter", "ratchets/3-60/cx-17-1.webp", "ratchet",) },
+        { "name": "BBLD (WeissTiger Metal Coat: Blue) (TT)", "image": getPartImage("3-60-BBLD-WeissTiger", "ratchets/3-60/bbld_weisstiger.webp", "ratchet", false), "inProgress": true }      
       ]
     },
     {
@@ -19619,6 +19718,8 @@ export const allParts: Part[] = [
         { "name": "General Grievous 3-80HN (Dual Pack) (HB)", "image": getPartImage("3-80-General-Grievous", "ratchets/3-80/generalgrievous3-80hn.webp", "ratchet"), "displayedName": "General Grievous 3-80HN (Obi-Wan Kenobi and General Grievous Multipack) (HB)" },
         { "name": "BX-00 Double Starter (General Grievous 3-80HN) (TT)", "image": getPartImage("3-80-General-Grievous", "ratchets/3-80/generalgrievous3-80hn.webp", "ratchet") },
         { "name": "BX-53 (TT)", "image": getPartImage("3-80-BX-53", "ratchets/3-80/bx-53.webp", "ratchet") },
+        { "name": "BBLD (RhinoHorn Metal Coat: Grey) (TT)", "image": getPartImage("3-80-BBLD-Grey-RhinoHorn", "ratchets/3-80/bbld_grey.webp", "ratchet", false), "inProgress": true }, //Need Image
+      
       ]
     },
     {
@@ -19779,6 +19880,7 @@ export const allParts: Part[] = [
         { "name": "CX-00 Rare Bey Get (DrakeBrave) (TT)", "image": getPartImage("4-70-DrakeBrave", "ratchets/4-70/drakebrave.webp", "ratchet") },
         { "name": "CX-00 Corocoro Mail Order (KidHunt K4-70TK Metal Coat: White Detective Conan Collab) (TT)", "image": getPartImage("4-70-Kidhunt", "ratchets/4-70/kidhunt.webp", "ratchet") },
         { "name": "CX-00 Rare Bey Get (ValkyrieVolt Gunmetal Ver.) (TT)", "image": getPartImage("4-70-CX-00-Rare-Bey-Get-ValkyrieVolt-Gunmetal", "ratchets/4-70/valkyrievolt_gunmetal.webp", "ratchet") },
+        { "name": "BBLD (TyrannoBeat Metal Coat: Beige) (TT)", "image": getPartImage("4-70-BBLD-BEIGE-TyrannoBeat", "ratchets/4-70/bbld_tyrannobeat.webp", "ratchet", false), "inProgress": true }, //NEED IMAGE      
       ]
     },
     {
