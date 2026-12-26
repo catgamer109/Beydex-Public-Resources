@@ -75,6 +75,8 @@ Round:
 
 - Part-Images\assist_blades\normal\r\nfc.webp
 
+- Part-Images\assist_blades\normal\r\bx-55-4.webp
+
 
 Slash:
 
@@ -165,6 +167,8 @@ Round:
 
 - Part-Images\assist_blades\stacked\r\nfc.webp
 
+- Part-Images\assist_blades\stacked\r\bx-55-4.webp
+
 
 Slash:
 
@@ -217,6 +221,8 @@ Accel:
 
 - Part-Images\bits\a\violet2.webp
 
+- Part-Images/bits/a/bx-55-4.webp
+
 
 Ball:
 
@@ -235,6 +241,12 @@ Ball:
 - Part-Images\bits\b\ux-16-2.webp
 
 - Part-Images\bits\b\ux-16-3.webp
+
+
+Bound Spike:
+
+- Part-Images/bits/bs/bx-55-2.webp
+
 
 
 Cyclone:
@@ -269,6 +281,8 @@ Disk Ball:
 Disk Spike:
 
 - Part-Images\bits\ds\bx-50-4.webp
+
+- Part-Images/bits/ds/bx-55-5.webp
 
 
 Elevate:
@@ -401,6 +415,8 @@ High Taper:
 
 - Part-Images\bits\ht\greengoblin.webp
 
+- Part-Images/bits/ht/bx-55-3.webp
+
 
 Kick:
 
@@ -448,6 +464,11 @@ Low Rush:
 Metal Needle:
 
 - Part-Images\bits\mn\cx-08-4.webp
+
+
+Metal Orb:
+
+- Part-Images/bits/mo/bx-55-6.webp
 
 
 Needle:
@@ -773,6 +794,8 @@ Fox:
 
 - Part-Images\lock_chips\normal\fox\cx-06-3.webp
 
+- Part-Images/lock_chips/normal/fox/bx-55-4.webp
+
 
 Hells:
 
@@ -796,6 +819,8 @@ Leon:
 - Part-Images\lock_chips\normal\leon\fangleon.webp
 
 - Part-Images\lock_chips\normal\leon\bx-55-3.webp
+
+- Part-Images/lock_chips/normal/leon/bx-55-3.webp
 
 
 NFC (All)
@@ -855,6 +880,11 @@ Arc:
 - Part-Images\main_blades\normal\arc\nfc.webp
 
 
+Blast:
+
+- Part-Images/main_blades/normal/blast/bx-55-4.webp
+
+
 Brave:
 
 - Part-Images\main_blades\normal\brave\afc.webp
@@ -889,6 +919,8 @@ Fang:
 - Part-Images\main_blades\normal\fang\bx-55-3.webp
 
 - Part-Images\main_blades\normal\fang\fangleont4-60u.webp
+
+- Part-Images/main_blades/normal/fang/bx-55-3.webp
 
 
 Flame:
@@ -1051,6 +1083,8 @@ Takara Tomy:
 
 - Part-Images\ratchets\1-60\ux-04.webp
 
+- Part-Images/ratchets/1-60/bx-55-2.webp
+
 
 1-80:
 
@@ -1177,6 +1211,8 @@ Takara Tomy:
 
 - Part-Images\ratchets\3-85\wrigglekraken.webp
 
+- Part-Images/ratchets/3-85/bx-55-1.webp
+
 
 4-55:
 
@@ -1185,6 +1221,8 @@ Takara Tomy:
 - Part-Images\ratchets\4-55\faterewinder.webp
 
 - Part-Images\ratchets\4-55\ragnarage_g3.webp
+
+- Part-Images/ratchets/4-55/bx-55-6.webp
 
 
 4-60:
@@ -1206,6 +1244,8 @@ Takara Tomy:
 - Part-Images\ratchets\4-60\stingunicorn4-60p.webp
 
 - Part-Images\ratchets\4-60\ux-18-2.webp
+
+- Part-Images/ratchets/4-60/bx-55-5.webp
 
 
 4-70:
@@ -1305,6 +1345,11 @@ Takara Tomy:
 - Part-Images\ratchets\6-60\ttmall_black.webp
 
 
+6-70:
+
+- Part-Images/ratchets/6-70/bx-55-4.webp
+
+
 6-80:
 
 - Part-Images\ratchets\6-80\cx-04.webp
@@ -1360,6 +1405,8 @@ Takara Tomy:
 - Part-Images\ratchets\9-65\ux-16-3.webp
 
 - Part-Images\ratchets\9-65\xep.webp
+
+- Part-Images/ratchets/9-65/bx-55-3.webp
 
 
 9-70:

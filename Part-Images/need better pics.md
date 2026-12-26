@@ -16,8 +16,11 @@ need better pics:
 - DO NOT USE A FULLY WHITE BACKGROUND this makes it extremely hard to remove the background from parts, especially the middle of ratchets 
 
 
-
 Need better BBLD Launcher pics for each one
+
+Need better pics for all of BX-55 Random Booster excluding the BX and UX blades and Orange MO
+
+Need box and all parts for Tread Hedgehog (Hasbro)
 
 
 # Boxes:
@@ -26,10 +29,20 @@ Need better BBLD Launcher pics for each one
 
 - BBLD TyrannoBeat, RhinoHorn, and WeissTiger
 
+- MeteorDragoon Metal Coat: Orange (Rare Bey Get Battle)
+
+- CyclopsEye Metal Coat: Green (Rare Bey Get Battle)
+
+- Storm Pegasus 3-70RA Starter Pack (Hasbro)
+
+- Vanish Lucius WW Starter Pack (Hasbro)
+
+- Shatter Horus 3-85MO Starter Pack (Hasbro)
+
 
 # Launchers:
 
-- BBLD Beige
+- BBLD Brown
 
 - BBLD Grey
 
@@ -125,6 +138,11 @@ Need better BBLD Launcher pics for each one
 - Dransword Gold/Silver/Bronze
 
 
+**Free Ball:**
+
+- CyclopsEye 7-55FB Metal Coat: Green (Rare Bey Get Battle)
+
+
 **Free Flat:**
 
 - Gold/Silver/Bronze DranStrike
@@ -133,6 +151,11 @@ Need better BBLD Launcher pics for each one
 **Ignition**
 
 - BahamutBlitz Metal Coat: Yellow, Corocoro Lottery
+
+
+**Jolt:**
+
+- MeteorDragoon 3-70J Metal Coat: Orange (Rare Bey Get Battle)
 
 
 **Needle:**
@@ -201,6 +224,11 @@ Need better BBLD Launcher pics for each one
 - BBLD WeissTiger
 
 
+**3-70:**
+
+- MeteorDragoon 3-70J Metal Coat: Orange (Rare Bey Get Battle)
+
+
 
 **3-80:**
 
@@ -264,6 +292,11 @@ Need better BBLD Launcher pics for each one
 **6-80:**
 
 - G3 (Gold PerseusDark)
+
+
+**7-55:**
+
+- CyclopsEye 7-55FB Metal Coat: Green (Rare Bey Get Battle)
 
 
 **9-80:**
