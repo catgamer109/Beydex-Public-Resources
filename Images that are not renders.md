@@ -317,6 +317,8 @@ Free Ball:
 
 - Part-Images\bits\fb\bx-50-3.webp
 
+- Part-Images/bits/fb/cyclopseye_green.webp
+
 
 Glide:
 
@@ -1362,6 +1364,8 @@ Takara Tomy:
 - Part-Images\ratchets\7-55\bx-50-3.webp
 
 - Part-Images\ratchets\7-55\ux-18-5.webp
+
+- Part-Images/ratchets/7-55/cyclopseye_green.webp
 
 
 7-60:
