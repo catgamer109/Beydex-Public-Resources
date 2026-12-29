@@ -56,10 +56,6 @@ Need box and all parts for Tread Hedgehog (Hasbro)
 
 - Gold/Silver/Bronze DranStrike
 
-- Corocoro Metal Coat Blue Dransword
-
-- ClockMirage Metal Coat Black Fate Rewinder Ver.
-
 - BBLD TyrannoBeat
 
 - BBLD RhinoHorn
@@ -71,8 +67,6 @@ Need box and all parts for Tread Hedgehog (Hasbro)
  # Lock Chips:
 
 - Dran (G1 Gold/Silver/Bronze)
-
-- Perseus (G3 Gold PerseusDark)
 
 - Bahamut (Corocoro Lottery, Metal Coat: Yellow)
 
@@ -170,8 +164,6 @@ Need box and all parts for Tread Hedgehog (Hasbro)
 
 **Spike:**
 
-- ClockMirage Metal Coat Black Fate Rewinder Ver.
-
 - BBLD RhinoHorn
 
 
@@ -249,8 +241,6 @@ Need box and all parts for Tread Hedgehog (Hasbro)
 **4-55**
 
 - G3 (Gold RagnaRage)
-
-- ClockMirage Metal Coat Black Fate Rewinder Ver.
 
 
 **4-70:**

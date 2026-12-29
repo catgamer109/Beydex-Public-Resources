@@ -66,7 +66,7 @@ export type Part = {
     ratchetType?: string[];
   },
   attributes?: string[];
-  resistance?: 'High' | 'Low';
+  resistance?: number;
   xDashGear?: '10-tooth (Rush)' | '12-tooth (Normal)' | '14-tooth' | '16-tooth (Accel)' | '18-tooth (Merge)';
   bannedInRanked?: boolean;
   rubber?: boolean;
@@ -5316,7 +5316,7 @@ export const allParts: Part[] = [
     "id": "FullBlade_CX-00_WizardArc_MetalCoat_Black",
     "name": "WizardArc R",
     "category": "Full Blade",
-    "series": ["CX"],
+    "series": ["CX", "Rare Bey Get"],
     "company": "Takara Tomy",
     "image": getPartImage("FullBlade_CX-00_WizardArc_MetalCoat_Black_Image", "products/takara_tomy/cx-00_wizardarc_black/fullblade_cx-00_wizardarc_black.webp", "blade"),
     "contents": [
@@ -5666,7 +5666,7 @@ export const allParts: Part[] = [
     "id": "FullBlade_DranArc",
     "name": "DranArc S",
     "category": "Full Blade",
-    "series": ["CX"],
+    "series": ["CX", "Corocoro"],
     "company": "Takara Tomy",
     "image": getPartImage("FullBlade_DranArc_Image", "products/takara_tomy/cx-00_dranarc/fullblade_dranarc.webp", "blade"),
     "contents": [
@@ -6349,7 +6349,7 @@ export const allParts: Part[] = [
     "id": "FullBlade_Corocoro_BahamutBlitz_Yellow",
     "name": "BahamutBlitz BK",
     "category": "Full Blade",
-    "series": ["CX", "CXE"],
+    "series": ["CX", "CXE", "Corocoro"],
     "company": "Takara Tomy",
     "image": getPartImage("FullBlade_Corocoro_BahamutBlitz_Yellow_Image", "products/takara_tomy/corocoro_bahamutblitz_yellow/fullblade.webp", "blade"),
     "contents": [
@@ -6773,6 +6773,7 @@ export const allParts: Part[] = [
   {
     "id": "FullBlade_RagnaRage_g3",
     "name": "RagnaRage FE (G3 1st Prize)",
+    "displayedName": "RagnaRage FE",
     "category": "Full Blade",
     "series": ["CX", "CXE"],
     "company": "Takara Tomy",
@@ -7844,7 +7845,7 @@ export const allParts: Part[] = [
     "id": "FullBlade_CX-00_KidHunt",
     "name": "KidHunt K",
     "category": "Full Blade",
-    "series": ["CX"],
+    "series": ["CX", "Corocoro"],
     "company": "Takara Tomy",
     "image": getPartImage("FullBlade_CX-00_KidHunt_Image", "products/takara_tomy/cx-00_kidhunt/fullblade.webp", "blade"),
     "contents": [
@@ -7917,10 +7918,6 @@ export const allParts: Part[] = [
     ]
   },
 
-
-  // Coming Soon November 5th
-
-
   {
     "id": "Product_CX-00_ValkyrieVolt_Gunmetal",
     "name": "CX-00 ValkyrieVolt S4-70V (Gunmetal Ver.)",
@@ -7959,10 +7956,6 @@ export const allParts: Part[] = [
       { "partId": "S-Slash", "variantName": "CX-00 (ValkyrieVolt Gunmetal Ver. (Rare Bey Get)) (TT)" }
     ]
   },
-
-
-
-  // Coming Soon November 21
 
   {
     "id": "Product_BX-54",
@@ -8041,9 +8034,6 @@ export const allParts: Part[] = [
       { "partId": "H-Heavy-Assist", "variantName": "CX-20 (TT)" }
     ]
   },
-
-
-  // Coming Soon December 12
   {
     "id": "Product_CX-00_BahamutBlitz_Metal_Coat_Black",
     "name": "CX-00 Starter BahamutBlitz BX1-50I Metal Coat: Black",
@@ -8095,7 +8085,6 @@ export const allParts: Part[] = [
     "category": "Product",
     "series": ["UX", "UXE"],
     "company": "Takara Tomy",
-    "comingSoon": true,
     "image": getPartImage("Product_UX-22_Image", "products/takara_tomy/ux-22/product.webp", "product box"),
     "contents": [
       { "partId": "Beyblade_UX-22", "variantName": "VanishLucifer WW" },
@@ -8109,7 +8098,6 @@ export const allParts: Part[] = [
     "type": "Defense",
     "series": ["UX", "UXE"],
     "company": "Takara Tomy",
-    "comingSoon": true,
     "image": getPartImage("Beyblade_UX-22_Image", "products/takara_tomy/ux-22/beyblade.webp", "beyblade"),
     "contents": [
       { "partId": "VanishLucifer", "variantName": "UX-22 (TT) (Default)" },
@@ -8125,7 +8113,6 @@ export const allParts: Part[] = [
     "category": "Product",
     "series": ["BX", "BXE"],
     "company": "Takara Tomy",
-    "comingSoon": true,
     "image": getPartImage("Product_BX-55-1_Image", "products/takara_tomy/bx-55-1/product.webp", "product box"),
     "contents": [
       { "partId": "Beyblade_BX-55-1", "variantName": "HorusShatter 3-85MO" },
@@ -8138,11 +8125,10 @@ export const allParts: Part[] = [
     "type": "Stamina",
     "series": ["BX", "BXE"],
     "company": "Takara Tomy",
-    "comingSoon": true,
     "image": getPartImage("Beyblade_BX-55-1_Image", "products/takara_tomy/bx-55-1/beyblade.webp", "beyblade"),
     "contents": [
       { "partId": "HorusShatter", "variantName": "BX-55-1 (TT) (Default)" },
-      { "partId": "3-85", "variantName": "BX-55-1 (TT)" }, //NEED IMAGE
+      { "partId": "3-85", "variantName": "BX-55-1 (TT)" },
       { "partId": "MO", "variantName": "BX-55-1 (TT)" }
     ]
   },
@@ -8153,7 +8139,6 @@ export const allParts: Part[] = [
     "category": "Product",
     "series": ["BX", "BXE"],
     "company": "Takara Tomy",
-    "comingSoon": true,
     "image": getPartImage("Product_BX-55-2_Image", "products/takara_tomy/bx-55-2/product.webp", "product box"),
     "contents": [
       { "partId": "Beyblade_BX-55-2", "variantName": "HorusShatter 1-60BS" },
@@ -8166,12 +8151,11 @@ export const allParts: Part[] = [
     "type": "Defense",
     "series": ["BX", "BXE"],
     "company": "Takara Tomy",
-    "comingSoon": true,
     "image": getPartImage("Beyblade_BX-55-2_Image", "products/takara_tomy/bx-55-2/beyblade.webp", "beyblade"),
     "contents": [
       { "partId": "HorusShatter", "variantName": "BX-55-2 (TT)" },
-      { "partId": "1-60", "variantName": "BX-55-2 (TT)" }, //NEED IMAGE
-      { "partId": "BS", "variantName": "BX-55-2 (TT)" }  //NEED IMAGE
+      { "partId": "1-60", "variantName": "BX-55-2 (TT)" },
+      { "partId": "BS", "variantName": "BX-55-2 (TT)" }
     ]
   },
 
@@ -8181,7 +8165,6 @@ export const allParts: Part[] = [
     "category": "Product",
     "series": ["BX", "BXE"],
     "company": "Takara Tomy",
-    "comingSoon": true,
     "image": getPartImage("Product_BX-55-3_Image", "products/takara_tomy/bx-55-3/product.webp", "product box"),
     "contents": [
       { "partId": "Beyblade_BX-55-3", "variantName": "LeonFang T9-65HT" },
@@ -8194,12 +8177,11 @@ export const allParts: Part[] = [
     "type": "Balance",
     "series": ["CX"],
     "company": "Takara Tomy",
-    "comingSoon": true,
     "image": getPartImage("Beyblade_BX-55-3_Image", "products/takara_tomy/bx-55-3/beyblade.webp", "beyblade"),
     "contents": [
       { "partId": "Fullblade_BX-55-3", "variantName": "LeonFang T" },
-      { "partId": "9-65", "variantName": "BX-55-3 (TT)" }, //NEED IMAGE
-      { "partId": "HT", "variantName": "BX-55-3 (TT)" } //NEED IMAGE
+      { "partId": "9-65", "variantName": "BX-55-3 (TT)" },
+      { "partId": "HT", "variantName": "BX-55-3 (TT)" }
     ]
   },
   {
@@ -8208,7 +8190,6 @@ export const allParts: Part[] = [
     "category": "Full Blade",
     "series": ["CX"],
     "company": "Takara Tomy",
-    "comingSoon": true,
     "image": getPartImage("Fullblade_BX-55-3_Image", "products/takara_tomy/bx-55-3/fullblade.webp", "full blade"),
     "contents": [
       { "partId": "Leon-TT", "variantName": "BX-55-3 (TT)" },
@@ -8223,7 +8204,6 @@ export const allParts: Part[] = [
     "category": "Product",
     "series": ["BX", "BXE"],
     "company": "Takara Tomy",
-    "comingSoon": true,
     "image": getPartImage("Product_BX-55-4_Image", "products/takara_tomy/bx-55-4/product.webp", "product box"),
     "contents": [
       { "partId": "Beyblade_BX-55-4", "variantName": "FoxBlast R6-70A" },
@@ -8236,12 +8216,11 @@ export const allParts: Part[] = [
     "type": "Attack",
     "series": ["CX"],
     "company": "Takara Tomy",
-    "comingSoon": true,
     "image": getPartImage("Beyblade_BX-55-4_Image", "products/takara_tomy/bx-55-4/beyblade.webp", "beyblade"),
     "contents": [
       { "partId": "Fullblade_BX-55-4", "variantName": "FoxBlast R" },
-      { "partId": "6-70", "variantName": "BX-55-4 (TT)" }, //NEED IMAGE
-      { "partId": "A", "variantName": "BX-55-4 (TT)" }  //NEED IMAGE
+      { "partId": "6-70", "variantName": "BX-55-4 (TT)" },
+      { "partId": "A", "variantName": "BX-55-4 (TT)" }
     ]
   },
   {
@@ -8250,12 +8229,11 @@ export const allParts: Part[] = [
     "category": "Full Blade",
     "series": ["CX"],
     "company": "Takara Tomy",
-    "comingSoon": true,
     "image": getPartImage("Fullblade_BX-55-4_Image", "products/takara_tomy/bx-55-4/fullblade.webp", "full blade"),
     "contents": [
-      { "partId": "Fox-LockChip", "variantName": "BX-55-4 (TT)" }, //NEED IMAGE
-      { "partId": "Blast-TT", "variantName": "BX-55-4 (TT)" }, //NEED IMAGE
-      { "partId": "R-Round", "variantName": "BX-55-4 (TT)" } //NEED IMAGE
+      { "partId": "Fox-LockChip", "variantName": "BX-55-4 (TT)" },
+      { "partId": "Blast-TT", "variantName": "BX-55-4 (TT)" },
+      { "partId": "R-Round", "variantName": "BX-55-4 (TT)" }
     ]
   },
   {
@@ -8264,7 +8242,6 @@ export const allParts: Part[] = [
     "category": "Product",
     "series": ["BX", "BXE"],
     "company": "Takara Tomy",
-    "comingSoon": true,
     "image": getPartImage("Product_BX-55-5_Image", "products/takara_tomy/bx-55-5/product.webp", "product box"),
     "contents": [
       { "partId": "Beyblade_BX-55-5", "variantName": "TriceraPress 4-60DS" },
@@ -8277,12 +8254,11 @@ export const allParts: Part[] = [
     "type": "Defense",
     "series": ["BX"],
     "company": "Takara Tomy",
-    "comingSoon": true,
     "image": getPartImage("Beyblade_BX-55-5_Image", "products/takara_tomy/bx-55-5/beyblade.webp", "beyblade"),
     "contents": [
       { "partId": "TriceraPress", "variantName": "BX-55-5 (TT)" },
-      { "partId": "4-60", "variantName": "BX-55-5 (TT)" }, //NEED IMAGE
-      { "partId": "DS", "variantName": "BX-55-5 (TT)" } //NEED IMAGE
+      { "partId": "4-60", "variantName": "BX-55-5 (TT)" },
+      { "partId": "DS", "variantName": "BX-55-5 (TT)" }
     ]
   },
 
@@ -8292,7 +8268,6 @@ export const allParts: Part[] = [
     "category": "Product",
     "series": ["BX", "BXE"],
     "company": "Takara Tomy",
-    "comingSoon": true,
     "image": getPartImage("Product_BX-55-5_Image", "products/takara_tomy/bx-55-6/product.webp", "product box"),
     "contents": [
       { "partId": "Beyblade_BX-55-6", "variantName": "ClockMirage 4-55MO" },
@@ -8305,12 +8280,11 @@ export const allParts: Part[] = [
     "type": "Stamina",
     "series": ["UX"],
     "company": "Takara Tomy",
-    "comingSoon": true,
     "image": getPartImage("Beyblade_BX-55-6_Image", "products/takara_tomy/bx-55-6/beyblade.webp", "beyblade"),
     "contents": [
       { "partId": "ClockMirage", "variantName": "BX-55-6 (TT)" },
-      { "partId": "4-55", "variantName": "BX-55-6 (TT)" }, //NEED IMAGE
-      { "partId": "MO", "variantName": "BX-55-6 (TT)" } //NEED IMAGE
+      { "partId": "4-55", "variantName": "BX-55-6 (TT)" },
+      { "partId": "MO", "variantName": "BX-55-6 (TT)" }
     ]
   },
 
@@ -8319,6 +8293,7 @@ export const allParts: Part[] = [
   {
     "id": "Product_BBLD_TyrannoBeat_Beige",
     "name": "BX-00 BBLD Booster TNBT4-70Q (BEIGE-BBLD)",
+    "displayedName": "BX-00 BBLD Booster TNBT4-70Q (BROWN-BBLD)",
     "category": "Product",
     "series": ["BX"],
     "company": "Takara Tomy",
@@ -8332,6 +8307,7 @@ export const allParts: Part[] = [
   {
     "id": "Beyblade_TyrannoBeat_Beige-BBLD",
     "name": "TyrannoBeat 4-70Q (BEIGE-BBLD)",
+    "displayedName": "TyrannoBeat 4-70Q (BROWN-BBLD)",
     "category": "Beyblades",
     "type": "Attack",
     "series": ["BX"],
@@ -8401,6 +8377,124 @@ export const allParts: Part[] = [
     ]
   },
 
+
+  // Coming Soon December 23rd
+
+  {
+    "id": "Product_UX-00_MeteorDragoon_Orange",
+    "name": "UX-00 Booster MeteorDragoon 3-70J (Metal Coat: Orange)",
+    "category": "Product",
+    "series": ["UX", "Rare Bey Get"],
+    "company": "Takara Tomy",
+    "inProgress": true,
+    "image": getPartImage("Product_UX-00_MeteorDragoon_Orange_Image", "products/takara_tomy/ux-00_meteordragoon_orange/product.webp", "product box", false), // NEED IMAGE
+    "contents": [
+      { "partId": "Beyblade_UX-00_MeteorDragoon_Orange", "variantName": "MeteorDragoon 3-70J" },
+    ]
+
+
+  },
+  {
+    "id": "Beyblade_UX-00_MeteorDragoon_Orange",
+    "name": "MeteorDragoon 3-70J",
+    "category": "Beyblades",
+    "type": "Attack",
+    "series": ["UX", "Rare Bey Get"],
+    "company": "Takara Tomy",
+    "image": getPartImage("Beyblade_UX-00_MeteorDragoon_Orange_Image", "products/takara_tomy/ux-00_meteordragoon_orange/beyblade.webp", "beyblade"),
+    "contents": [
+      { "partId": "MeteorDragoon", "variantName": "UX-00 Metal Coat: Orange (TT)" },
+      { "partId": "3-70", "variantName": "UX-00 (MeteorDragoon Metal Coat: Orange) (TT)" },
+      { "partId": "J", "variantName": "UX-00 (MeteorDragoon Metal Coat: Orange) (TT)" }
+    ]
+  },
+
+  {
+    "id": "Product_BX-00_CyclopsEye_Green",
+    "name": "BX-00 Booster CyclopsEye 7-55FB (Metal Coat: Green)",
+    "category": "Product",
+    "inProgress": true,
+    "series": ["BX", "BXE", "Rare Bey Get"],
+    "company": "Takara Tomy",
+    "image": getPartImage("BX-00_CyclopsEye_Green_Image", "products/takara_tomy/bx-00_cyclopseye_green/product.webp", "product box", false), //NEED IMAGE
+    "contents": [
+      { "partId": "Beyblade_BX-00_CyclopsEye_Green", "variantName": "CyclopsEye 7-55FB" },
+    ]
+  },
+  {
+    "id": "Beyblade_BX-00_CyclopsEye_Green",
+    "name": "CyclopsEye 7-55FB",
+    "category": "Beyblades",
+    "type": "Stamina",
+    "series": ["BX", "BXE", "Rare Bey Get"],
+    "company": "Takara Tomy",
+    "image": getPartImage("Beyblade_BX-00_CyclopsEye_Green", "products/takara_tomy/bx-00_cyclopseye_green/beyblade.webp", "beyblade"),
+    "contents": [
+      { "partId": "CyclopsEye", "variantName": "BX-00 Metal Coat: Green (TT) (Default)" },
+      { "partId": "7-55", "variantName": "BX-00 (CyclopsEye Metal Coat: Green) (TT)" },
+      { "partId": "FB", "variantName": "BX-00 (CyclopsEye Metal Coat: Green) (TT)" },
+    ]
+  },
+
+  {
+    "id": "Product_BX-00_StringLauncher_WhitexGold",
+    "name": "BX-00 String Launcher White x Gold",
+    "category": "Product",
+    "series": ["BX", "Rare Bey Get"],
+    "company": "Takara Tomy",
+    "image": getPartImage("BX-00_StringLauncher_WhitexGold_Image", "products/takara_tomy/bx-00_stringlauncher_whitexgold/product.webp", "product box"), //NEED IMAGE
+    "contents": [
+      { "partId": "TT_StringLauncher", "variantName": "Rare Bey Get (White x Gold)" },
+    ]
+  },
+
+  // Coming Soon January 15th
+
+  {
+    "id": "Product_HawkHurricane_Corocoro",
+    "name": "CX-00 HawkHurricane IJ7-70GP (Corocoro Mail Order)",
+    "category": "Product",
+    "series": ["CX", "CXE", "Corocoro"],
+    "company": "Takara Tomy",
+    "inProgress": true,
+    "comingSoon": true,
+    "image": getPartImage("Product_HawkHurricane_Corocoro_Image", "products/takara_tomy/cx-00_hawkhurricane_corocoro/product.webp", "product box", false), //NEED IMAGE
+    "contents": [
+      { "partId": "Beyblade_HawkHurricane_Corocoro", "variantName": "HawkHurricane IJ7-70GP" },
+    ]
+  },
+  {
+    "id": "Beyblade_HawkHurricane_Corocoro",
+    "name": "HawkHurricane IJ7-70GP",
+    "category": "Beyblades",
+    "type": "Balance",
+    "series": ["CX", "CXE", "Corocoro"],
+    "company": "Takara Tomy",
+    "inProgress": true,
+    "comingSoon": true,
+    "image": getPartImage("Beyblade_HawkHurricane_Corocoro_Image", "products/takara_tomy/cx-00_hawkhurricane_corocoro/beyblade.webp", "beyblade", false), //NEED IMAGE
+    "contents": [
+      { "partId": "FullBlade_HawkHurricane", "variantName": "HawkHurricane IJ" },
+      { "partId": "7-70", "variantName": "CX-00 Corocoro Mail Order (HawkHurricane IJ7-70GP) (TT)" },
+      { "partId": "GP", "variantName": "CX-00 Corocoro Mail Order (HawkHurricane IJ7-70GP) (TT)" }
+    ]
+  },
+  {
+    "id": "FullBlade_HawkHurricane",
+    "name": "HawkHurricane IJ",
+    "category": "Full Blade",
+    "series": ["CX", "CXE", "Corocoro"],
+    "company": "Hasbro",
+    "comingSoon": true,
+    "inProgress": true,
+    "image": getPartImage("FullBlade_HawkHurricane_Corocoro_Image", "products/takara_tomy/cx-00_hawkhurricane_corocoro/fullblade.webp", "blade", false), //NEED IMAGE
+    "contents": [
+      { "partId": "Hawk", "variantName": "CX-00 Corocoro Mail Order (HawkHurricane IJ7-70GP) (TT) (Default)" },
+      { "partId": "Hurricane", "variantName": "CX-00 Corocoro Mail Order (HawkHurricane IJ7-70GP) (TT)" },
+      { "partId": "I-Overblade", "variantName": "CX-00 Corocoro Mail Order (HawkHurricane IJ7-70GP) (TT)" },
+      { "partId": "J-Jaggy", "variantName": "CX-00 Corocoro Mail Order (HawkHurricane IJ7-70GP) (TT)" }
+    ]
+  },
 
 
 
@@ -12880,6 +12974,41 @@ export const allParts: Part[] = [
     ]
   },
 
+  {
+    "id": "Product_Storm_Pegasus_Hasbro_Starter",
+    "name": "Storm Pegasus Starter Pack",
+    "category": "Product",
+    "series": ["BX", "XOver"],
+    "company": "Hasbro",
+    "image": getPartImage("Product_Storm_Pegasus_Hasbro_Starter_Image", "products/hasbro/storm_pegasus_starter/product.webp", "product box"),
+    "contents": [
+      { "partId": "Beyblade_Storm_Pegasus_Hasbro_Starter", "variantName": "Storm Pegasus 3-70RA" },
+      { "partId": "HB_EntryLauncher", "variantName": "Starter" }
+    ]
+  },
+  {
+    "id": "Beyblade_Storm_Pegasus_Hasbro_Starter",
+    "name": "Storm Pegasus 3-70RA",
+    "category": "Beyblades",
+    "type": "Attack",
+    "series": ["BX", "XOver"],
+    "company": "Hasbro",
+    "image": getPartImage("Beyblade_Storm_Pegasus_Hasbro_Starter_Image", "products/takara_tomy/bx-00_25_anniversary/stormpegasis.webp", "beyblade"),
+    "contents": [
+      { "partId": "StormPegasus", "variantName": "Storm Pegasus 3-70RA (Starter) (HB) (Default)" },
+      { "partId": "3-70", "variantName": "Storm Pegasus 3-70RA (Starter) (HB)" },
+      { "partId": "RA", "variantName": "Storm Pegasus 3-70RA (Starter) (HB)" }
+    ]
+  },
+
+
+
+
+
+
+
+
+
 
 
 
@@ -12943,7 +13072,7 @@ export const allParts: Part[] = [
       { "name": "UX-10 (TT)", "image": getPartImage("TyrannoBeat-UX-10", "blades/tyrannobeat/ux-10.webp", "blade") },
       { "name": "BXG-41 (Jurassic World Ver.) (TT)", "image": getPartImage("T.Rex-BXG-41", "blades/tyrannobeat/jurassic.webp", "blade"), "displayedName": "T. Rex and Mosasaurus Double Starter (TT)" },
       { "name": "CX-17-5 (TT)", "image": getPartImage("TyrannoBeat-CX-17-5", "blades/tyrannobeat/cx-17-5.webp", "blade") },
-      { "name": "BBLD (Metal Coat: Beige) (TT)", "image": getPartImage("TyrannoBeat-BBLD", "blades/tyrannobeat/bbld.webp", "blade", false), "inProgress": true } //NEED IMAGE
+      { "name": "BBLD (Metal Coat: Beige) (TT)", "image": getPartImage("TyrannoBeat-BBLD", "blades/tyrannobeat/bbld.webp", "blade", false), "inProgress": true, "displayedName": "BBLD (Metal Coat: Brown) (TT)" } //NEED IMAGE
     ]
   },
   {
@@ -13312,7 +13441,7 @@ export const allParts: Part[] = [
     "image": getPartImage("TriceraPress-BX-44", "blades/tricerapress/bx-44.webp", "blade"),
     "variants": [
       { "name": "BX-44 (TT) (Default)", "image": getPartImage("TriceraPress-BX-44", "blades/tricerapress/bx-44.webp", "blade"), "displayedName": "BX-44 (TT)" },
-      { "name": "BX-55-5 (TT)", "image": getPartImage("TriceraPress-BX-55-5", "blades/tricerapress/bx-55-5.webp", "blade"), "comingSoon": true }
+      { "name": "BX-55-5 (TT)", "image": getPartImage("TriceraPress-BX-55-5", "blades/tricerapress/bx-55-5.webp", "blade") }
     ]
   },
   {
@@ -13691,7 +13820,7 @@ export const allParts: Part[] = [
       { "name": "UX-16-2 (TT)", "image": getPartImage("ClockMirage-UX-16-2", "blades/clockmirage/ux-16-2.webp", "blade") },
       { "name": "UX-16-3 (TT)", "image": getPartImage("ClockMirage-UX-16-3", "blades/clockmirage/ux-16-3.webp", "blade") },
       { "name": "UX-00 Metal Coat: Black (Corocoro Mail Order Fate Rewinder Ver.) (TT)", "image": getPartImage("ClockMirage-Fate-Rewinder", "blades/clockmirage/faterewinder.webp", "blade") },
-      { "name": "BX-55-6 (TT)", "image": getPartImage("ClockMirage-BX-55-6", "blades/clockmirage/bx-55-6.webp", "blade"), "comingSoon": true },
+      { "name": "BX-55-6 (TT)", "image": getPartImage("ClockMirage-BX-55-6", "blades/clockmirage/bx-55-6.webp", "blade") },
     ]
   },
   {
@@ -14167,7 +14296,7 @@ export const allParts: Part[] = [
     "series": ["BX"],
     "company": "Hasbro",
     "spinDirection": "Right",
-    "weight": 31.98,
+    "weight": 31.97,
     "image": getPartImage("Bumblebee-Bumblebee 3-60GP (Dual Pack) (HB) (Default)", "blades/bumblebee/bumblebee.webp", "blade"),
     "echoOf": ["KnightShield", "HelmKnight"],
     "variants": [
@@ -14344,7 +14473,7 @@ export const allParts: Part[] = [
     "series": ["BX"],
     "company": "Hasbro",
     "spinDirection": "Right",
-    "weight": 30.24,
+    "weight": 30.31,
     "image": getPartImage("TheMandalorian-The Mandalorian 3-60F (Dual Pack)", "blades/themandalorian/default.webp", "blade"),
     "echoOf": ["LeonClaw", "ClawLeon"],
     "alsoShowUnder": ["Takara Tomy"],
@@ -14361,7 +14490,7 @@ export const allParts: Part[] = [
     "series": ["BX"],
     "company": "Hasbro",
     "spinDirection": "Right",
-    "weight": 30.34,
+    "weight": 30.43,
     "image": getPartImage("MoffGideon-Moff Gideon 3-80N (Dual Pack)", "blades/moffgideon/default.webp", "blade"),
     "echoOf": ["HellsScythe", "ScytheIncendio"],
     "alsoShowUnder": ["Takara Tomy"],
@@ -14429,7 +14558,7 @@ export const allParts: Part[] = [
     "series": ["BX"],
     "company": "Hasbro",
     "spinDirection": "Right",
-    "weight": 33.48,
+    "weight": 33.46,
     "image": getPartImage("Stormtrooper_Stormtrooper 5-70B (Dual Pack) (HB) (Default)", "blades/stormtrooper/default.webp", "blade"),
     "echoOf": ["RhinoHorn", "HornRhino"],
     "identicalId": ["Snowtrooper"],
@@ -14481,7 +14610,7 @@ export const allParts: Part[] = [
     "series": ["BX"],
     "company": "Hasbro",
     "spinDirection": "Right",
-    "weight": 32.17,
+    "weight": 32.11,
     "image": getPartImage("Grogu_Grogu 3-85E (Dual Pack) (HB) (Default)", "blades/grogu/default.webp", "blade"),
     "echoOf": ["RhinoHorn", "HornRhino"],
     "variants": [
@@ -14497,7 +14626,7 @@ export const allParts: Part[] = [
     "series": ["BX"],
     "company": "Hasbro",
     "spinDirection": "Right",
-    "weight": 33.48,
+    "weight": 33.46,
     "image": getPartImage("Snowtrooper_Snowtrooper 7-60O (Dual Pack) (HB) (Default)", "blades/snowtrooper/default.webp", "blade"),
     "echoOf": ["RhinoHorn", "HornRhino"],
     "identicalId": ["Stormtrooper"],
@@ -14672,11 +14801,28 @@ export const allParts: Part[] = [
     "company": "Takara Tomy",
     "spinDirection": "Right",
     "weight": 30.99,
+    "identicalId": ["StormPegasus"],
     "image": getPartImage("StormPegasis-BX-00 25th Anniversary Set", "blades/stormpegasis/default.webp", "blade"),
     "variants": [
       { "name": "BX-00 25th Anniversary Set (TT) (Default)", "image": getPartImage("StormPegasis-BX-00 25th Anniversary Set", "blades/stormpegasis/default.webp", "blade"), "displayedName": "BX-00 25th Anniversary Set, Starter (TT)" }
     ]
   },
+  {
+    "id": "StormPegasus",
+    "name": "Storm Pegasus",
+    "category": "Blade",
+    "type": "Attack",
+    "series": ["XOver", "BX"],
+    "company": "Hasbro",
+    "spinDirection": "Right",
+    "weight": 30.99,
+    "identicalId": ["StormPegasis"],
+    "image": getPartImage("Storm_Pegasus_Hasbro_Starter", "blades/stormpegasis/default.webp", "blade"),
+    "variants": [
+      { "name": "Storm Pegasus 3-70RA (Starter) (HB) (Default)", "image": getPartImage("Storm_Pegasus_Hasbro_Starter", "blades/stormpegasis/default.webp", "blade"), "displayedName": "Storm Pegasus 3-70RA (Starter) (HB)" }
+    ]
+  },
+
   {
     "id": "DracielShield",
     "name": "DracielShield",
@@ -14686,6 +14832,7 @@ export const allParts: Part[] = [
     "company": "Takara Tomy",
     "spinDirection": "Right",
     "weight": 28.24,
+    "identicalId": ["DracielShield-Hasbro"],
     "image": getPartImage("DracielShield-BX-00", "blades/dracielshield/default.webp", "blade"),
     "variants": [
       { "name": "BX-00 (TT) (Default)", "image": getPartImage("DracielShield-BX-00", "blades/dracielshield/default.webp", "blade"), "displayedName": "BX-00 (TT)" }
@@ -14699,6 +14846,7 @@ export const allParts: Part[] = [
     "series": ["XOver", "BX"],
     "company": "Hasbro",
     "spinDirection": "Right",
+    "identicalId": ["DracielShield"],
     "weight": 28.24,
     "image": getPartImage("DracielShield-StarterPack", "blades/dracielshield/default.webp", "blade"),
     "variants": [
@@ -14903,12 +15051,12 @@ export const allParts: Part[] = [
     "series": ["UX"],
     "company": "Takara Tomy",
     "spinDirection": "Right",
-    "weight": 37.42,
+    "weight": 37.41,
     "identicalId": ["ScaleShark"],
     "image": getPartImage("SharkScale-UX-15", "blades/sharkscale/ux-15.webp", "blade"),
     "variants": [
       { "name": "UX-15 (TT) (Default)", "image": getPartImage("SharkScale-UX-15", "blades/sharkscale/ux-15.webp", "blade"), "displayedName": "UX-15 (TT)" },
-      { "name": "CX-20 (TT)", "image": getPartImage("SharkScale-CX-20", "blades/sharkscale/cx-20.webp", "blade") }
+      { "name": "CX-20 (TT)", "image": getPartImage("SharkScale-CX-20", "blades/scaleshark/default.webp", "blade") }
     ]
   },
   {
@@ -14919,7 +15067,7 @@ export const allParts: Part[] = [
     "series": ["UX"],
     "company": "Hasbro",
     "spinDirection": "Right",
-    "weight": 37.42,
+    "weight": 37.41,
     "identicalId": ["SharkScale"],
     "image": getPartImage("SharkScale-UX-15", "blades/sharkscale/ux-15.webp", "blade"),
     "variants": [
@@ -15396,14 +15544,15 @@ export const allParts: Part[] = [
     "name": "MeteorDragoon",
     "category": "Blade",
     "type": "Attack",
-    "series": ["UX"],
+    "series": ["UX", "Rare Bey Get"],
     "company": "Takara Tomy",
     "spinDirection": "Left",
     "identicalId": ["MeteoroidDragoon"],
     "weight": 39.06,
     "image": getPartImage("UX-17", "blades/meteordragoon/ux-17.webp", "blade"),
     "variants": [
-      { "name": "UX-17 (TT) (Default)", "image": getPartImage("UX-17", "blades/meteordragoon/ux-17.webp", "blade"), "displayedName": "UX-17 (TT)" }
+      { "name": "UX-17 (TT) (Default)", "image": getPartImage("UX-17", "blades/meteordragoon/ux-17.webp", "blade"), "displayedName": "UX-17 (TT)" },
+      { "name": "UX-00 Metal Coat: Orange (TT)", "image": getPartImage("UX-00_metal_coat_orange", "blades/meteordragoon/rbg_orange.webp", "blade") }
     ]
   },
   {
@@ -15505,7 +15654,7 @@ export const allParts: Part[] = [
     "company": "Takara Tomy",
     "spinDirection": "Right",
     "identicalId": ["RocketGriffon"],
-    "weight": 60.89,
+    "weight": 60.88,
     "height": "70",
     "image": getPartImage("UX-19 (Default)", "blades/bulletgriffon/ux-19.webp", "blade"),
     "variants": [
@@ -15521,7 +15670,7 @@ export const allParts: Part[] = [
     "company": "Hasbro",
     "spinDirection": "Right",
     "identicalId": ["BulletGriffon"],
-    "weight": 60.89,
+    "weight": 60.88,
     "height": "70",
     "image": getPartImage("Rocket Griffon H (Starter)", "blades/rocketgriffon/default.webp", "blade"),
     "variants": [
@@ -15604,7 +15753,7 @@ export const allParts: Part[] = [
     "series": ["UX", "UXE"],
     "company": "Hasbro",
     "spinDirection": "Right",
-    "weight": 43.45,
+    "weight": 43.46,
     "height": "55",
     "identicalId": ["GloryValkyrie"],
     "image": getPartImage("Glory Valkerion LF (Starter) (HB)", "blades/gloryvalkerion/default.webp", "blade"),
@@ -15653,7 +15802,7 @@ export const allParts: Part[] = [
     "series": ["UX", "UXE"],
     "company": "Hasbro",
     "spinDirection": "Right",
-    "weight": 40.88,
+    "weight": 40.91,
     "height": "70",
     "identicalId": ["BisonValor"],
     "image": getPartImage("Valor Bison FB (Starter) (HB)", "blades/valorbison/default.webp", "blade"),
@@ -15671,7 +15820,7 @@ export const allParts: Part[] = [
     "spinDirection": "Right",
     "echoOf": ["WyvernGale", "GaleWyvern"],
     "identicalId": ["CrabClamp"],
-    "weight": 27.69,
+    "weight": 27.71,
     "image": getPartImage("Clamp Crab 9-65S (Dual Pack)", "blades/clampcrab/default.webp", "blade"),
     "variants": [
       { "name": "Clamp Crab 9-65S (Dual Pack) (HB) (Default)", "image": getPartImage("Clamp Crab 9-65S (Dual Pack)", "blades/clampcrab/default.webp", "blade"), "displayedName": "Clamp Crab 9-65S (Dual Pack) (HB)" }
@@ -15685,7 +15834,7 @@ export const allParts: Part[] = [
     "series": ["UX", "UXE"],
     "company": "Takara Tomy",
     "spinDirection": "Right",
-    "weight": 43.45,
+    "weight": 43.46,
     "height": "55",
     "identicalId": ["GloryValkerion"],
     "image": getPartImage("UX-20", "blades/gloryvalkyrie/ux-20.webp", "blade"),
@@ -15779,6 +15928,23 @@ export const allParts: Part[] = [
   },
 
   {
+    "id": "CyclopsEye",
+    "name": "CyclopsEye",
+    "category": "Blade",
+    "type": "Stamina",
+    "series": ["BX", "BXE", "Rare Bey Get"],
+    "company": "Takara Tomy",
+    "spinDirection": "Right",
+    "weight": 34.33,
+    "identicalId": ["GlareCyclops"],
+    "image": getPartImage("BX-00_CyclopsEye_Green_Image", "blades/cyclopseye/rbg_green.webp", "blade"),
+    "variants": [
+      { "name": "BX-00 Metal Coat: Green (TT) (Default)", "image": getPartImage("BX-00_CyclopsEye_Green_Image", "blades/cyclopseye/rbg_green.webp", "blade"), "displayedName": "BX-00 Metal Coat: Green (TT)" }
+    ]
+  },
+
+
+  {
     "id": "SuppressSuperion",
     "name": "Suppress Superion",
     "category": "Blade",
@@ -15865,7 +16031,7 @@ export const allParts: Part[] = [
     "series": ["UX", "UXE"],
     "company": "Takara Tomy",
     "spinDirection": "Right",
-    "weight": 40.88,
+    "weight": 40.91,
     "height": "70",
     "identicalId": ["ValorBison"],
     "image": getPartImage("DMM_V2_UX-00_BisonValor_DB_Image", "blades/bisonvalor/default.webp", "blade"),
@@ -15882,7 +16048,7 @@ export const allParts: Part[] = [
     "series": ["BX"],
     "company": "Takara Tomy",
     "spinDirection": "Right",
-    "weight": 35.37,
+    "weight": 35.70,
     "identicalId": ["HellsScythe", "ScytheIncendio"],
     "image": getPartImage("HellsScythe_2.0-CX-20_Image", "blades/hellsscythe_2.0/cx-20.webp", "blade"),
     "variants": [
@@ -15897,12 +16063,11 @@ export const allParts: Part[] = [
     "series": ["UX", "UXE"],
     "company": "Takara Tomy",
     "spinDirection": "Right",
-    "comingSoon": true,
-    //"weight": 39.99,
-    //"identicalId": ["""],
+    "weight": 45.18,
+    "identicalId": ["VanishLucius"],
     "image": getPartImage("VanishLucifer_Image", "blades/vanishlucifer/ux-22.webp", "blade"), //ADD IMAGE
     "variants": [
-      { "name": "UX-22 (TT) (Default)", "image": getPartImage("VanishLucifer_Image", "blades/vanishlucifer/ux-22.webp", "blade"), "displayedName": "UX-22 (TT)", "comingSoon": true }
+      { "name": "UX-22 (TT) (Default)", "image": getPartImage("VanishLucifer_Image", "blades/vanishlucifer/ux-22.webp", "blade"), "displayedName": "UX-22 (TT)" }
     ]
   },
   {
@@ -15914,12 +16079,11 @@ export const allParts: Part[] = [
     "company": "Takara Tomy",
     "spinDirection": "Right",
     "identicalId": ["ShatterHorus"],
-    "comingSoon": true,
     "weight": 32.81,
-    "image": getPartImage("BX-55-1_HorusShatter", "blades/horusshatter/bx-55-1.webp", "blade"), //ADD IMAGES
+    "image": getPartImage("BX-55-1_HorusShatter", "blades/horusshatter/bx-55-1.webp", "blade"),
     "variants": [
-      { "name": "BX-55-1 (TT) (Default)", "image": getPartImage("BX-55-1_HorusShatter", "blades/horusshatter/bx-55-1.webp", "blade"), "displayedName": "BX-55-1 (TT)", "comingSoon": true },
-      { "name": "BX-55-2 (TT)", "image": getPartImage("BX-55-2_HorusShatter", "blades/horusshatter/bx-55-2.webp", "blade"), "comingSoon": true },
+      { "name": "BX-55-1 (TT) (Default)", "image": getPartImage("BX-55-1_HorusShatter", "blades/horusshatter/bx-55-1.webp", "blade"), "displayedName": "BX-55-1 (TT)" },
+      { "name": "BX-55-2 (TT)", "image": getPartImage("BX-55-2_HorusShatter", "blades/horusshatter/bx-55-2.webp", "blade") },
     ]
   },
 
@@ -16036,7 +16200,7 @@ export const allParts: Part[] = [
       { "name": "Brush Fox J 9-70GR (Starter) (HB)", "image": getPartImage("Fox-TT-CX-06-1", "lock_chips/normal/fox/brushfox.webp", "lock chip"), "stackedImage": getPartImage("Fox-TT-CX-06-1", "lock_chips/stacked/fox/brushfox.webp", "lock chip") },
       { "name": "CX-06-2 (TT)", "image": getPartImage("Fox-TT-CX-06-2", "lock_chips/normal/fox/cx-06-2.webp", "lock chip"), "stackedImage": getPartImage("Fox-TT-CX-06-2", "lock_chips/stacked/fox/cx-06-2.webp", "lock chip") },
       { "name": "CX-06-3 (TT)", "image": getPartImage("Fox-TT-CX-06-3", "lock_chips/normal/fox/cx-06-3.webp", "lock chip"), "stackedImage": getPartImage("Fox-TT-CX-06-3", "lock_chips/stacked/fox/cx-06-3.webp", "lock chip") },
-      { "name": "BX-55-4 (TT)", "image": getPartImage("Fox-TT-BX-55-4", "lock_chips/normal/fox/bx-55-4.webp", "lock chip", false), "stackedImage": getPartImage("Fox-TT-Bx-55-4", "lock_chips/stacked/fox/bx-55-5.webp", "lock chip", false), "comingSoon": true, "inProgress": true }
+      { "name": "BX-55-4 (TT)", "image": getPartImage("Fox-TT-BX-55-4", "lock_chips/normal/fox/bx-55-4.webp", "lock chip"), "stackedImage": getPartImage("Fox-TT-Bx-55-4", "lock_chips/stacked/fox/bx-55-4.webp", "lock chip") }
     ]
   },
   {
@@ -16214,7 +16378,7 @@ export const allParts: Part[] = [
     "variants": [
       { "name": "Beyblade X Evobattle (LeonFang) (TT) (Default)", "image": getPartImage("Leon-TT-Evobattle", "lock_chips/normal/leon/evobattle.webp", "lock chip"), "stackedImage": getPartImage("Leon-TT-Evobattle", "lock_chips/stacked/leon/evobattle.webp", "lock chip"), "displayedName": "Beyblade X Evobattle (LeonFang Red Ver.) (TT)" },
       { "name": "Fang Leon T 4-60U (Starter) (HB)", "image": getPartImage("Leon-TT-leonfang", "lock_chips/normal/leon/fangleon.webp", "lock chip"), "stackedImage": getPartImage("Leon-TT-leonfang", "lock_chips/stacked/leon/fangleon.webp", "lock chip") },
-      { "name": "BX-55-3 (TT)", "image": getPartImage("Leon-TT-BX-55-3", "lock_chips/normal/leon/bx-55-3.webp", "lock chip"), "stackedImage": getPartImage("Leon-TT-BX-55-3", "lock_chips/stacked/leon/bx-55-3.webp", "lock chip"), "comingSoon": true }
+      { "name": "BX-55-3 (TT)", "image": getPartImage("Leon-TT-BX-55-3", "lock_chips/normal/leon/bx-55-3.webp", "lock chip"), "stackedImage": getPartImage("Leon-TT-BX-55-3", "lock_chips/stacked/leon/bx-55-3.webp", "lock chip") }
     ]
   },
   {
@@ -16424,7 +16588,7 @@ export const allParts: Part[] = [
     "id": "Kid",
     "name": "Kid",
     "category": "Lock Chip",
-    "series": ["CX"],
+    "series": ["CX", "Corocoro"],
     "company": "Takara Tomy",
     "spinDirection": "Right",
     "weight": 1.72,
@@ -16434,6 +16598,23 @@ export const allParts: Part[] = [
       { "name": "CX-00 Corocoro Mail Order (KidHunt K4-70TK Metal Coat: White Detective Conan Collab) (TT)", "image": getPartImage("Kid", "lock_chips/normal/kid/kidhunt.webp", "lock chip"), "stackedImage": getPartImage("Kid", "lock_chips/stacked/kid/kidhunt.webp", "lock chip") },
     ]
   },
+  {
+    "id": "Hawk",
+    "name": "Hawk",
+    "category": "Lock Chip",
+    "series": ["CX", "Corocoro"],
+    "company": "Takara Tomy",
+    "spinDirection": "Right",
+    "weight": 1.72,
+    "partStack60": true,
+    "comingSoon": true,
+    "inProgress": true,
+    "image": getPartImage("Hawk", "lock_chips/normal/hawk/hawkhurricane.webp", "lock chip", false),
+    "variants": [
+      { "name": "CX-00 Corocoro Mail Order (HawkHurricane IJ7-70GP) (TT) (Default)", "image": getPartImage("Hawk", "lock_chips/normal/hawk/hawkhurricane.webp", "lock chip", false), "stackedImage": getPartImage("Hawk", "lock_chips/stacked/hawk/hawkhurricane.webp", "lock chip", false), "displayedName": "CX-00 Corocoro Mail Order (HawkHurricane IJ7-70GP) (TT)", "inProgress": true, "comingSoon": true }, //NEED IMAGE
+    ]
+  },
+
 
   // Over Blades
   {
@@ -16498,7 +16679,7 @@ export const allParts: Part[] = [
     "series": ["CXE", "CX"],
     "company": "Takara Tomy",
     "spinDirection": "Right",
-    "weight": 3.42,
+    "weight": 3.48,
     "image": getPartImage("P-Peak-cx-17-1", "over_blades/normal/p/cx-17-1.webp", "Over Blade"),
     "variants": [
       { "name": "CX-17-1 (TT) (Default)", "image": getPartImage("P-Peak-cx-17-1", "over_blades/normal/p/cx-17-1.webp", "Over Blade"), "stackedImage": getPartImage("P-Peak-cx-17-1", "over_blades/stacked/p/cx-17-1.webp", "Over Blade"), "displayedName": "CX-17-1 (TT)" },
@@ -16531,11 +16712,13 @@ export const allParts: Part[] = [
     "type": "Balance", //Pending
     "series": ["CXE", "CX"],
     "company": "Hasbro",
+    "alsoShowUnder": ["Takara Tomy"],
     "spinDirection": "Right",
     "weight": 3.51,
     "image": getPartImage("I-Default", "over_blades/normal/i/default.webp", "Over Blade"),
     "variants": [
       { "name": "Hurricane Enlil IS (Starter) (HB) (Default)", "image": getPartImage("I-Default", "over_blades/normal/i/default.webp", "Over Blade"), "stackedImage": getPartImage("I-Default", "over_blades/stacked/i/default.webp", "Over Blade"), "displayedName": "Hurricane Enlil IS (Starter) (HB)" },
+      { "name": "CX-00 Corocoro Mail Order (HawkHurricane IJ7-70GP) (TT)", "image": getPartImage("I-hawkhurricane", "over_blades/normal/i/hawkhurricane.webp", "Over Blade", false), "stackedImage": getPartImage("I-hawkhurricane", "over_blades/stacked/i/hawkhurricane.webp", "Over Blade", false), "inProgress": true, "comingSoon": true } //NEED IMAGE    
     ]
   },
   {
@@ -16669,11 +16852,13 @@ export const allParts: Part[] = [
     "type": "Balance", //pending
     "series": ["CXE", "CX"],
     "company": "Hasbro",
+    "alsoShowUnder": ["Takara Tomy"],
     "spinDirection": "Right",
     "weight": 24.60,
     "image": getPartImage("Hurricane-Default", "metal_blades/normal/hurricane/default.webp", "Metal Blade"),
     "variants": [
       { "name": "Hurricane Enlil IS (Starter) (HB) (Default)", "image": getPartImage("Hurricane-Default", "metal_blades/normal/hurricane/default.webp", "Metal Blade"), "stackedImage": getPartImage("Hurricane-Default", "metal_blades/stacked/hurricane/default.webp", "Metal Blade"), "displayedName": "Hurricane Enlil IS (Starter) (HB)" },
+      { "name": "CX-00 Corocoro Mail Order (HawkHurricane IJ7-70GP) (TT)", "image": getPartImage("Hurricane-hawkhurricane", "metal_blades/normal/hurricane/hawkhurricane.webp", "Metal Blade", false), "stackedImage": getPartImage("Hurricane-hawkhurricane", "metal_blades/stacked/hurricane/hawkhurricane.webp", "Metal Blade", false), "inProgress": true, "comingSoon": true },
     ]
   },
   {
@@ -16773,7 +16958,7 @@ export const allParts: Part[] = [
       { "name": "CX-07 (TT) (Default)", "image": getPartImage("Blast-TT-CX-07", "main_blades/normal/blast/cx-07.webp", "blade"), "stackedImage": getPartImage("Blast-TT-CX-07", "main_blades/stacked/blast/cx-07.webp", "blade"), "displayedName": "CX-07 (TT)" },
       { "name": "Tokyo Toy Show (TT)", "image": getPartImage("Blast-TT-Tokyo-Toy-Show", "main_blades/normal/blast/tokyotoy.webp", "blade"), "stackedImage": getPartImage("Blast-TT-Tokyo-Toy-Show", "main_blades/stacked/blast/tokyotoy.webp", "blade"), "displayedName": "Tokyo Toy Show (PegasusBlast Metal Coat: Red) (TT)" },
       { "name": "Blast Pegasus A Tr (Clip & Rip Launcher Set) (HB)", "image": getPartImage("Blast-TT-clip&rip", "main_blades/normal/blast/cx-07.webp", "blade"), "stackedImage": getPartImage("Blast-TT-clip&rip", "main_blades/stacked/blast/cx-07.webp", "blade") },
-      { "name": "BX-55-4 (TT)", "image": getPartImage("Blast-TT-BX-55-4", "main_blades/normal/blast/bx-55-4.webp", "blade", false), "stackedImage": getPartImage("Blast-TT-BX-55-4", "main_blades/stacked/blast/bx-55-4.webp", "blade", false), "comingSoon": true, "inProgress": true },
+      { "name": "BX-55-4 (TT)", "image": getPartImage("Blast-TT-BX-55-4", "main_blades/normal/blast/bx-55-4.webp", "blade"), "stackedImage": getPartImage("Blast-TT-BX-55-4", "main_blades/stacked/blast/bx-55-4.webp", "blade") },
     ]
   },
   {
@@ -16988,8 +17173,8 @@ export const allParts: Part[] = [
     "image": getPartImage("Fang-TT", "main_blades/normal/fang/evobattle.webp", "blade"),
     "variants": [
       { "name": "Beyblade X Evobattle (LeonFang) (TT) (Default)", "image": getPartImage("Fang-TT", "main_blades/normal/fang/evobattle.webp", "blade"), "stackedImage": getPartImage("Fang-TT", "main_blades/stacked/fang/evobattle.webp", "blade"), "displayedName": "Beyblade X Evobattle (LeonFang Red Ver.) (TT)" },
-      { "name": "Fang Leon T 4-60U (Starter) (HB)", "image": getPartImage("Fang-TT-leonfang", "main_blades/stacked/fang/fangleont4-60u.webp", "blade"), "stackedImage": getPartImage("Fang-TT-leonfang", "main_blades/stacked/fang/fangleont4-60u.webp", "blade") },
-      { "name": "BX-55-3 (TT)", "image": getPartImage("Fang-TT-BX-55-3", "main_blades/stacked/fang/bx-55-3.webp", "blade"), "stackedImage": getPartImage("Fang-TT-BX-55-3", "main_blades/stacked/fang/bx-55-3.webp", "blade"), "comingSoon": true }
+      { "name": "Fang Leon T 4-60U (Starter) (HB)", "image": getPartImage("Fang-TT-leonfang", "main_blades/normal/fang/fangleont4-60u.webp", "blade"), "stackedImage": getPartImage("Fang-TT-leonfang", "main_blades/stacked/fang/fangleont4-60u.webp", "blade") },
+      { "name": "BX-55-3 (TT)", "image": getPartImage("Fang-TT-BX-55-3", "main_blades/normal/fang/bx-55-3.webp", "blade"), "stackedImage": getPartImage("Fang-TT-BX-55-3", "main_blades/stacked/fang/bx-55-3.webp", "blade") }
     ]
   },
   {
@@ -17057,7 +17242,7 @@ export const allParts: Part[] = [
       { "name": "CX-00 (WizardArc Metal Coat: Black) (TT)", "image": getPartImage("R-Round-Assist-Blade-CX-00-Metal-Coat-Black", "assist_blades/normal/r/blackarc.webp", "assist blade"), "stackedImage": getPartImage("R-Round-Assist-Blade-CX-00-Metal-Coat-Black", "assist_blades/stacked/r/blackarc.webp", "assist blade"), "displayedName": "CX-00 Rare Bey Get (WizardArc Metal Coat: Black) (TT)" },
       { "name": "CX-00 Rare Bey Get (HornetFort) (TT)", "image": getPartImage("R-Round-Assist-Blade-CX-00-HornetFort", "assist_blades/normal/r/hornetfort.webp", "assist blade"), "stackedImage": getPartImage("R-Round-Assist-Blade-CX-00-HornetFort", "assist_blades/stacked/r/hornetfort.webp", "assist blade") },
       { "name": "NFC (NFL AFC and NFC Multipack) (HB)", "image": getPartImage("R-Round-nfc", "assist_blades/normal/r/nfc.webp", "assist blade"), "stackedImage": getPartImage("R-Round-nfc", "assist_blades/stacked/r/nfc.webp", "assist blade") },
-      { "name": "BX-55-4 (TT)", "image": getPartImage("R-Round-Assist-Blade-BX-55-4", "assist_blades/normal/r/bx-55-4.webp", "assist blade", false), "stackedImage": getPartImage("R-Round-Assist-Blade-BX-55-4", "assist_blades/stacked/r/bx-55-4.webp", "assist blade", false), "comingSoon": true, "inProgress": true },
+      { "name": "BX-55-4 (TT)", "image": getPartImage("R-Round-Assist-Blade-BX-55-4", "assist_blades/normal/r/bx-55-4.webp", "assist blade"), "stackedImage": getPartImage("R-Round-Assist-Blade-BX-55-4", "assist_blades/stacked/r/bx-55-4.webp", "assist blade") },
     ]
   },
   {
@@ -17164,11 +17349,10 @@ export const allParts: Part[] = [
       },
       {
         "name": "BX-55-3 (TT)",
-        "comingSoon": true,
         "image": getPartImage("T-Turn-TT-BX-55-3-CA-Mode", "assist_blades/normal/t/fangleon/ca.webp", "assist blade"),
         "modes": [
-          { "name": "BX-55-3 (Continuous Attack Mode) (TT)", "image": getPartImage("T-Turn-TT-BX-55-3-barrage-Mode", "assist_blades/normal/t/bx-55-3/ca.webp", "assist blade"), "stackedImage": getPartImage("T-Turn-TT-BX-55-3-barrage-Mode", "assist_blades/stacked/t/bx-55-3/ca.webp", "assist blade"), "comingSoon": true },
-          { "name": "BX-55-3 (Parry Mode) (TT)", "image": getPartImage("T-Turn-TT-BX-55-3-parry-Mode", "assist_blades/normal/t/bx-55-3/parry.webp", "assist blade"), "stackedImage": getPartImage("T-Turn-TT-BX-55-3-parry-Mode", "assist_blades/stacked/t/bx-55-3/parry.webp", "assist blade"), "comingSoon": true }
+          { "name": "BX-55-3 (Continuous Attack Mode) (TT)", "image": getPartImage("T-Turn-TT-BX-55-3-barrage-Mode", "assist_blades/normal/t/bx-55-3/ca.webp", "assist blade"), "stackedImage": getPartImage("T-Turn-TT-BX-55-3-barrage-Mode", "assist_blades/stacked/t/bx-55-3/ca.webp", "assist blade") },
+          { "name": "BX-55-3 (Parry Mode) (TT)", "image": getPartImage("T-Turn-TT-BX-55-3-parry-Mode", "assist_blades/normal/t/bx-55-3/parry.webp", "assist blade"), "stackedImage": getPartImage("T-Turn-TT-BX-55-3-parry-Mode", "assist_blades/stacked/t/bx-55-3/parry.webp", "assist blade") }
         ]
       },
 
@@ -17192,7 +17376,9 @@ export const allParts: Part[] = [
       { "name": "CX-06-2 (TT)", "image": getPartImage("J-Jaggy-TT-CX-06-2", "assist_blades/normal/j/cx-06-2.webp", "assist blade"), "stackedImage": getPartImage("J-Jaggy-TT-CX-06-2", "assist_blades/stacked/j/cx-06-2.webp", "assist blade") },
       { "name": "CX-06-3 (TT)", "image": getPartImage("J-Jaggy-TT-CX-06-3", "assist_blades/normal/j/cx-06-3.webp", "assist blade"), "stackedImage": getPartImage("J-Jaggy-TT-CX-06-3", "assist_blades/stacked/j/cx-06-3.webp", "assist blade") },
       { "name": "UX-15 (TT)", "image": getPartImage("J-Jaggy-TT-UX-15", "assist_blades/normal/j/ux-15.webp", "assist blade"), "stackedImage": getPartImage("J-Jaggy-TT-UX-15", "assist_blades/stacked/j/ux-15.webp", "assist blade") },
-      { "name": "Corocoro (TT)", "image": getPartImage("J-Jaggy-TT-Corocoro", "assist_blades/normal/j/corocoro.webp", "assist blade"), "stackedImage": getPartImage("J-Jaggy-TT-Corocoro", "assist_blades/stacked/j/corocoro.webp", "assist blade"), "displayedName": "Corocoro Comic August 2025 (TT)" }
+      { "name": "Corocoro (TT)", "image": getPartImage("J-Jaggy-TT-Corocoro", "assist_blades/normal/j/corocoro.webp", "assist blade"), "stackedImage": getPartImage("J-Jaggy-TT-Corocoro", "assist_blades/stacked/j/corocoro.webp", "assist blade"), "displayedName": "Corocoro Comic August 2025 (TT)" },
+      { "name": "CX-00 Corocoro Mail Order (HawkHurricane IJ7-70GP) (TT)", "image": getPartImage("J-Jaggy-TT-hawkhurricane", "assist_blades/normal/j/hawkhurricane.webp", "assist blade", false), "stackedImage": getPartImage("J-Jaggy-TT-hawkhurricane", "assist_blades/stacked/j/hawkhurricane.webp", "assist blade", false), "inProgress": true, "comingSoon": true } //NEED IMAGE
+
     ]
   },
   {
@@ -17325,7 +17511,7 @@ export const allParts: Part[] = [
     "alsoShowUnder": ["Hasbro"],
     "spinDirection": "Right",
     "height": "50",
-    "weight": 7.88,
+    "weight": 7.89,
     "type": "Balance",
     "image": getPartImage("H-Heavy-Assist-TT-CX-11", "assist_blades/normal/h/cx-11.webp", "assist blade"),
     "variants": [
@@ -17503,7 +17689,7 @@ export const allParts: Part[] = [
       { "name": "CX-00 TigaRage (Ultraman Collab)", "image": getPartImage("Winder-Launcher-Tigarage", "launchers/tt_winder_launcher/tigarage.webp", "winder launcher") },
       { "name": "BX-53", "image": getPartImage("Winder-Launcher-BX-53", "launchers/tt_winder_launcher/bx-53.webp", "winder launcher") },
       { "name": "CX-00 BahamutBlitz BK1-50I Metal Coat: Black (B4 Exclusive)", "image": getPartImage("Winder-Launcher-BahamutBlitz-black", "launchers/tt_winder_launcher/bahamutblitz_black.webp", "winder launcher") },
-      { "name": "BBLD (Beige)", "image": getPartImage("Winder-Launcher-BBLD-Beige", "launchers/tt_winder_launcher/bbld_beige.webp", "winder launcher", false), "inProgress": true }, //NEED IMAGE
+      { "name": "BBLD (Beige)", "image": getPartImage("Winder-Launcher-BBLD-Beige", "launchers/tt_winder_launcher/bbld_beige.webp", "winder launcher", false), "inProgress": true, "displayedName": "BBLD (Brown)" }, //NEED IMAGE
       { "name": "BBLD (Grey)", "image": getPartImage("Winder-Launcher-BBLD-GREY", "launchers/tt_winder_launcher/bbld_grey.webp", "winder launcher", false), "inProgress": true }, //NEED IMAGE
       { "name": "BBLD (Dark Blue)", "image": getPartImage("Winder-Launcher-BBLD-BLUE-2", "launchers/tt_winder_launcher/bbld_blue2.webp", "winder launcher", false), "displayedName": "BBLD (Blue)", "inProgress": true }, //NEED IMAGE
     ]
@@ -17601,7 +17787,7 @@ export const allParts: Part[] = [
       { "name": "UX-00 (GloryValkyrie Metal Coat: Blue, Tamashii Fest)", "image": getPartImage("String-UX-00 Tamashii Fest", "launchers/tt_string_launcher/tamashii.webp", "String launcher") },
       { "name": "BX-53", "image": getPartImage("String-BX-53", "launchers/tt_string_launcher/bx-53.webp", "String launcher") },
       { "name": "DMM Lottery Exclusive Vol. 2 (Green Ver.)", "image": getPartImage("String-DMM-Vol2", "launchers/tt_string_launcher/dmm_vol2.webp", "String launcher") },
-
+      { "name": "Rare Bey Get (White x Gold)", "image": getPartImage("String-RBG-WhitexGold", "launchers/tt_string_launcher/rbg_white_gold.webp", "String launcher") },
     ]
 
   },
@@ -18007,8 +18193,8 @@ export const allParts: Part[] = [
       "name": "A (Accel)",
       "category": "Bit",
       "type": "Attack",
-      "attributes": ["Attack", "High", "16-tooth (Accel)"],
-      "resistance": "High",
+      "attributes": ["Attack", "80", "16-tooth (Accel)"],
+      "resistance": 80,
       "xDashGear": "16-tooth (Accel)",
       "weight": 2.58,
       "company": "Takara Tomy",
@@ -18034,8 +18220,8 @@ export const allParts: Part[] = [
         { "name": "Evangelion Deck Set (TT)", "image": getPartImage("A-evangelion", "bits/a/evangelion.webp", "bit") },
         { "name": "Crest Leon 4-55A (Dual Pack) (HB)", "image": getPartImage("A-crestleon/clampcrab", "bits/a/crestleon4-55a.webp", "bit") },
         { "name": "Mister Fantastic 9-65A (Mister Fantastic and Doctor Doom Multipack) (HB)", "image": getPartImage("A-MisterFantastic_DoctorDoom_Multipack", "bits/a/misterfantastic_doctordoom.webp", "bit") },
-        { "name": "BX-53 (TT)", "image": getPartImage("A-BX-53", "bits/a/ux-04.webp", "bit") },
-        { "name": "BX-55-4 (TT)", "image": getPartImage("A-BX-55-4", "bits/a/bx-55-4.webp", "bit", false), "comingSoon": true, "inProgress": true },
+        { "name": "BX-53 (TT)", "image": getPartImage("A-BX-53", "bits/a/bx-53.webp", "bit") },
+        { "name": "BX-55-4 (TT)", "image": getPartImage("A-BX-55-4", "bits/a/bx-55-4.webp", "bit") },
       ]
     },
     {
@@ -18043,8 +18229,8 @@ export const allParts: Part[] = [
       "name": "B (Ball)",
       "category": "Bit",
       "type": "Stamina",
-      "attributes": ["Stamina", "Low", "12-tooth (Normal)"],
-      "resistance": "Low",
+      "attributes": ["Stamina", "30", "12-tooth (Normal)"],
+      "resistance": 30,
       "xDashGear": "12-tooth (Normal)",
       "weight": 2.02,
       "company": "Takara Tomy",
@@ -18088,8 +18274,8 @@ export const allParts: Part[] = [
       "name": "BS (Bound Spike)",
       "category": "Bit",
       "type": "Defense",
-      "attributes": ["Defense", "Low", "12-tooth (Normal)"],
-      "resistance": "Low",
+      "attributes": ["Defense", "30", "12-tooth (Normal)"],
+      "resistance": 30,
       "xDashGear": "12-tooth (Normal)",
       "weight": 2.02,
       "company": "Takara Tomy",
@@ -18101,7 +18287,7 @@ export const allParts: Part[] = [
         { "name": "Rare Bey Get (KnightMail Metal Coat Navy) (TT)", "image": getPartImage("BS-Rare-Bey-Get", "bits/bs/ux-00knightmail.webp", "bit"), "displayedName": "UX-00 Rare Bey Get (KnightMail Metal Coat: Navy) (TT)" },
         { "name": "X-treme Expansion Pack (HB)", "image": getPartImage("BS-UX-10", "bits/bs/xep.webp", "bit") },
         { "name": "Brace Triceratops M-85BS (Dual Pack) (HB)", "image": getPartImage("BS-Brace-Triceratops-M-85BS", "bits/bs/bx-44.webp", "bit") },
-        { "name": "BX-55-2 (TT)", "image": getPartImage("BS-BX-55-2", "bits/bs/bx-55-2.webp", "bit", false), "comingSoon": true, "inProgress": true },
+        { "name": "BX-55-2 (TT)", "image": getPartImage("BS-BX-55-2", "bits/bs/bx-55-2.webp", "bit") },
       ]
     },
     {
@@ -18109,8 +18295,8 @@ export const allParts: Part[] = [
       "name": "C (Cyclone)",
       "category": "Bit",
       "type": "Attack",
-      "attributes": ["Attack", "High", "12-tooth (Normal)"],
-      "resistance": "High",
+      "attributes": ["Attack", "80", "12-tooth (Normal)"],
+      "resistance": 80,
       "xDashGear": "12-tooth (Normal)",
       "weight": 2.12,
       "company": "Takara Tomy",
@@ -18130,8 +18316,8 @@ export const allParts: Part[] = [
       "name": "D (Dot)",
       "category": "Bit",
       "type": "Defense",
-      "attributes": ["Defense", "Low", "12-tooth (Normal)"],
-      "resistance": "Low",
+      "attributes": ["Defense", "30", "12-tooth (Normal)"],
+      "resistance": 30,
       "xDashGear": "12-tooth (Normal)",
       "weight": 1.99,
       "company": "Takara Tomy",
@@ -18158,8 +18344,8 @@ export const allParts: Part[] = [
       "name": "DB (Disk Ball)",
       "category": "Bit",
       "type": "Stamina",
-      "attributes": ["Stamina", "Low", "12-tooth (Normal)"],
-      "resistance": "Low",
+      "attributes": ["Stamina", "30", "12-tooth (Normal)"],
+      "resistance": 30,
       "xDashGear": "12-tooth (Normal)",
       "weight": 3.19,
       "company": "Takara Tomy",
@@ -18177,7 +18363,7 @@ export const allParts: Part[] = [
         { "name": "Buster Dran 5-70DB (Starter) (HB)", "image": getPartImage("DB-UX-04", "bits/db/busterdran5-70db.webp", "bit"), "identicalVariants": ["UX-04 (TT)"], "displayedName": "Buster Dran 5-70DB (Starter, Booster) (HB)" },
         { "name": "UX-00 DMM Lottery Exclusive Vol. 2 (BisonValor) (TT)", "image": getPartImage("DB-DMM-Vol2", "bits/db/dmm_vol2.webp", "bit") },
         { "name": "UX-00 DMM Lottery Exclusive Vol. 2 (BisonValor Metal Coat: White) (TT)", "image": getPartImage("DB-DMM-Vol2", "bits/db/dmm_vol2_white.webp", "bit") },
-        { "name": "TT Mall Campaign (Transparent Shaft) (TT)", "image": getPartImage("DB-TT-Mall", "bits/db/ttmall.webp", "bit"), "comingSoon": true }, //December 26th
+        { "name": "TT Mall Campaign (Transparent Shaft) (TT)", "image": getPartImage("DB-TT-Mall", "bits/db/ttmall.webp", "bit") },
         { "name": "Lightning Hunters Multipack (HB)", "image": getPartImage("DB-LightningHunters", "bits/db/cx-10.webp", "bit") },
       ]
     },
@@ -18187,8 +18373,8 @@ export const allParts: Part[] = [
       "name": "DS (Disk Spike)",
       "category": "Bit",
       "type": "Defense",
-      "attributes": ["Defense", "Ultra Low", "12-tooth (Normal)"],
-      "resistance": "Ultra Low",
+      "attributes": ["Defense", "20", "12-tooth (Normal)"],
+      "resistance": 20,
       "xDashGear": "12-tooth (Normal)",
       "weight": 3.11,
       "company": "Hasbro",
@@ -18198,7 +18384,7 @@ export const allParts: Part[] = [
         { "name": "Ring Aether 0-80DS (Starter) (HB)", "image": getPartImage("DS-RingAether", "bits/ds/ringaether0-80ds.webp", "bit") },
         { "name": "BX-50-1 (TT)", "image": getPartImage("DS-BX-50-1", "bits/ds/bx-50-1.webp", "bit") },
         { "name": "BX-50-4 (TT)", "image": getPartImage("DS-BX-50-4", "bits/ds/bx-50-4.webp", "bit") },
-        { "name": "BX-55-5 (TT)", "image": getPartImage("DS-BX-55-5", "bits/ds/bx-55-5.webp", "bit", false), "comingSoon": true, "inProgress": true }
+        { "name": "BX-55-5 (TT)", "image": getPartImage("DS-BX-55-5", "bits/ds/bx-55-5.webp", "bit") }
       ]
     },
 
@@ -18207,8 +18393,8 @@ export const allParts: Part[] = [
       "name": "E (Elevate)",
       "category": "Bit",
       "type": "Balance",
-      "attributes": ["Balance", "Low", "12-tooth (Normal)"],
-      "resistance": "Low",
+      "attributes": ["Balance", "30", "12-tooth (Normal)"],
+      "resistance": 30,
       "xDashGear": "12-tooth (Normal)",
       "weight": 3.25,
       "company": "Takara Tomy",
@@ -18229,8 +18415,8 @@ export const allParts: Part[] = [
       "name": "F (Flat)",
       "category": "Bit",
       "type": "Attack",
-      "attributes": ["Attack", "High", "12-tooth (Normal)"],
-      "resistance": "High",
+      "attributes": ["Attack", "80", "12-tooth (Normal)"],
+      "resistance": 80,
       "xDashGear": "12-tooth (Normal)",
       "weight": 2.20,
       "company": "Takara Tomy",
@@ -18277,8 +18463,8 @@ export const allParts: Part[] = [
       "name": "FB (Free Ball)",
       "category": "Bit",
       "type": "Stamina",
-      "attributes": ["Stamina", "Low", "12-tooth (Normal)"],
-      "resistance": "Low",
+      "attributes": ["Stamina", "30", "12-tooth (Normal)"],
+      "resistance": 30,
       "xDashGear": "12-tooth (Normal)",
       "weight": 1.92,
       "company": "Takara Tomy",
@@ -18292,6 +18478,7 @@ export const allParts: Part[] = [
         { "name": "Valor Bison FB (Starter) (HB)", "image": getPartImage("FB-valorbison", "bits/fb/valorbisonfb.webp", "bit") },
         { "name": "BX-50-3 (TT)", "image": getPartImage("FB-BX-50-3", "bits/fb/bx-50-3.webp", "bit") },
         { "name": "Glare Cyclops 7-55FB (Starter) (HB)", "image": getPartImage("FB-GlareCyclops", "bits/fb/glarecyclops7-55fb.webp", "bit") },
+        { "name": "BX-00 (CyclopsEye Metal Coat: Green) (TT)", "image": getPartImage("FB-BX-00_cyclopseye_green", "bits/fb/cyclopseye_green.webp", "bit") },
       ]
     },
     {
@@ -18299,8 +18486,8 @@ export const allParts: Part[] = [
       "name": "FF (Free Flat)",
       "category": "Bit",
       "type": "Attack",
-      "attributes": ["Attack", "High", "12-tooth (Normal)"],
-      "resistance": "High",
+      "attributes": ["Attack", "80", "12-tooth (Normal)"],
+      "resistance": 80,
       "xDashGear": "12-tooth (Normal)",
       "weight": 2.20,
       "company": "Takara Tomy",
@@ -18320,8 +18507,8 @@ export const allParts: Part[] = [
       "name": "G (Glide)",
       "category": "Bit",
       "type": "Stamina",
-      "attributes": ["Stamina", "Low", "16-tooth (Accel)"],
-      "resistance": "Low",
+      "attributes": ["Stamina", "30", "16-tooth (Accel)"],
+      "resistance": 30,
       "xDashGear": "16-tooth (Accel)",
       "weight": 2.53,
       "company": "Takara Tomy",
@@ -18338,8 +18525,8 @@ export const allParts: Part[] = [
       "name": "GB (Gear Ball)",
       "category": "Bit",
       "type": "Stamina",
-      "attributes": ["Stamina", "Low", "12-tooth (Normal)"],
-      "resistance": "Low",
+      "attributes": ["Stamina", "30", "12-tooth (Normal)"],
+      "resistance": 30,
       "xDashGear": "12-tooth (Normal)",
       "weight": 2.03,
       "company": "Takara Tomy",
@@ -18372,8 +18559,8 @@ export const allParts: Part[] = [
       "name": "GF (Gear Flat)",
       "category": "Bit",
       "type": "Attack",
-      "attributes": ["Attack", "High", "12-tooth (Normal)"],
-      "resistance": "High",
+      "attributes": ["Attack", "80", "12-tooth (Normal)"],
+      "resistance": 80,
       "xDashGear": "12-tooth (Normal)",
       "weight": 2.26,
       "company": "Takara Tomy",
@@ -18392,7 +18579,7 @@ export const allParts: Part[] = [
         { "name": "Roar Tyranno 9-60GF (Booster) (HB)", "image": getPartImage("GF-Roar-Tyranno", "bits/gf/roartyranno.webp", "bit") },
         { "name": "WhaleWave Tsuri Spirits Wonder Ver. (TT)", "image": getPartImage("GF-WhaleWave-Tsuri-Spirits", "bits/gf/tsurispirits(whalewave).webp", "bit"), "displayedName": "Tsuri Spirits Fan Book Vol. 2 (WhaleWave Metal Coat: Blue (Tsuri Spirits Wonder Ver.)) (TT)" },
         { "name": "Cutter Shinobi GF (Infinity Rail Battle Set) (HB)", "image": getPartImage("GF-Infinity-Rail-Battle-Set", "bits/gf/infinityrail.webp", "bit") },
-        { "name": "TT Mall Campaign (Transparent Shaft) (TT)", "image": getPartImage("GF-TT-Mall", "bits/gf/ttmall.webp", "bit"), "comingSoon": true }, //December 26th
+        { "name": "TT Mall Campaign (Transparent Shaft) (TT)", "image": getPartImage("GF-TT-Mall", "bits/gf/ttmall.webp", "bit") },
       ]
     },
     {
@@ -18400,8 +18587,8 @@ export const allParts: Part[] = [
       "name": "GN (Gear Needle)",
       "category": "Bit",
       "type": "Defense",
-      "attributes": ["Defense", "Low", "12-tooth (Normal)"],
-      "resistance": "Low",
+      "attributes": ["Defense", "30", "12-tooth (Normal)"],
+      "resistance": 30,
       "xDashGear": "12-tooth (Normal)",
       "weight": 2.01,
       "company": "Takara Tomy",
@@ -18429,8 +18616,8 @@ export const allParts: Part[] = [
       "name": "GP (Gear Point)",
       "category": "Bit",
       "type": "Balance",
-      "attributes": ["Balance", "High", "12-tooth (Normal)"],
-      "resistance": "High",
+      "attributes": ["Balance", "80", "12-tooth (Normal)"],
+      "resistance": 80,
       "xDashGear": "12-tooth (Normal)",
       "weight": 2.27,
       "company": "Takara Tomy",
@@ -18447,7 +18634,7 @@ export const allParts: Part[] = [
         { "name": "Tsuri Spirits Promo (SharkEdge Metal Coat Black) (TT)", "image": getPartImage("GP-TsuriSpirits", "bits/gp/tsurishark.webp", "bit"), "displayedName": "BX-00 (SharkEdge Metal Coat: Black (Tsuri Spirits Wonder Ver.)) (TT)" },
         { "name": "BBLD (UnicornSting Metal Coat: Pink) (TT)", "image": getPartImage("GP-BBLD-Pink", "bits/gp/bbld_pink.webp", "bit") },
         { "name": "Gust Bat 3-85GP (Booster) (HB)", "image": getPartImage("GP-gustbat", "bits/gp/gustbat3-85gp.webp", "bit") },
-
+        { "name": "CX-00 Corocoro Mail Order (HawkHurricane IJ7-70GP) (TT)", "image": getPartImage("GP-hawkhurricane", "bits/gp/hawkhurricane.webp", "bit", false), "inProgress": true, "comingSoon": true }, //NEED IMAGE
       ]
     },
     {
@@ -18455,8 +18642,8 @@ export const allParts: Part[] = [
       "name": "GR (Gear Rush)",
       "category": "Bit",
       "type": "Attack",
-      "attributes": ["Attack", "High", "10-tooth (Rush)"],
-      "resistance": "High",
+      "attributes": ["Attack", "80", "10-tooth (Rush)"],
+      "resistance": 80,
       "xDashGear": "10-tooth (Rush)",
       "weight": 2.10,
       "company": "Takara Tomy",
@@ -18473,8 +18660,8 @@ export const allParts: Part[] = [
       "name": "GU (Gear Unite)",
       "category": "Bit",
       "type": "Balance",
-      "attributes": ["Balance", "High", "12-tooth (Normal)"],
-      "resistance": "High",
+      "attributes": ["Balance", "80", "12-tooth (Normal)"],
+      "resistance": 80,
       "xDashGear": "12-tooth (Normal)",
       "weight": 2.28,
       "company": "Takara Tomy",
@@ -18491,8 +18678,8 @@ export const allParts: Part[] = [
       "name": "H (Hexa)",
       "category": "Bit",
       "type": "Balance",
-      "attributes": ["Balance", "High", "16-tooth (Accel)"],
-      "resistance": "High",
+      "attributes": ["Balance", "80", "16-tooth (Accel)"],
+      "resistance": 80,
       "xDashGear": "16-tooth (Accel)",
       "weight": 2.55,
       "company": "Takara Tomy",
@@ -18515,8 +18702,8 @@ export const allParts: Part[] = [
       "name": "HN (High Needle)",
       "category": "Bit",
       "type": "Defense",
-      "attributes": ["Defense", "Low", "12-tooth (Normal)"],
-      "resistance": "Low",
+      "attributes": ["Defense", "30", "12-tooth (Normal)"],
+      "resistance": 30,
       "xDashGear": "12-tooth (Normal)",
       "weight": 2.12,
       "company": "Takara Tomy",
@@ -18545,8 +18732,8 @@ export const allParts: Part[] = [
       "name": "HT (High Taper)",
       "category": "Bit",
       "type": "Balance",
-      "attributes": ["Balance", "High", "12-tooth (Normal)"],
-      "resistance": "High",
+      "attributes": ["Balance", "80", "12-tooth (Normal)"],
+      "resistance": 80,
       "xDashGear": "12-tooth (Normal)",
       "weight": 2.29,
       "company": "Takara Tomy",
@@ -18560,7 +18747,7 @@ export const allParts: Part[] = [
         { "name": "Chain Incendio 5-60HT (Dual Pack) (HB)", "image": getPartImage("HT-BX-21", "bits/ht/chainincendio.webp", "bit"), "identicalVariants": ["BX-21 (TT)"] },
         { "name": "Green Goblin 9-80HT (Dual Pack) (HB)", "image": getPartImage("HT-Green-Goblin", "bits/ht/greengoblin.webp", "bit"), "displayedName": "Green Goblin 9-80HT (Miles Morales and Green Goblin Multipack) (HB)" },
         { "name": "BX-00 Double Starter (Green Goblin 9-80HT) (TT)", "image": getPartImage("HT-Green-Goblin", "bits/ht/greengoblin.webp", "bit") },
-        { "name": "BX-55-3 (TT)", "image": getPartImage("HT-BX-55-3", "bits/ht/bx-55-3.webp", "bit", false), "comingSoon": true, "inProgress": true },
+        { "name": "BX-55-3 (TT)", "image": getPartImage("HT-BX-55-3", "bits/ht/bx-55-3.webp", "bit") },
       ]
     },
     {
@@ -18568,8 +18755,8 @@ export const allParts: Part[] = [
       "name": "I (Ignition)",
       "category": "Bit",
       "type": "Attack",
-      "attributes": ["Attack", "High", "16-tooth (Accel)"],
-      "resistance": "High",
+      "attributes": ["Attack", "80", "16-tooth (Accel)"],
+      "resistance": 80,
       "xDashGear": "16-tooth (Accel)",
       "weight": 2.42,
       "company": "Takara Tomy",
@@ -18589,16 +18776,16 @@ export const allParts: Part[] = [
       "name": "J (Jolt)",
       "category": "Bit",
       "type": "Attack",
-      "attributes": ["Attack", "High", "16-tooth (Accel)"],
-      "resistance": "High",
+      "attributes": ["Attack", "80", "16-tooth (Accel)"],
+      "resistance": 80,
       "xDashGear": "16-tooth (Accel)",
       "weight": 2.56,
       "company": "Takara Tomy",
       "image": getPartImage("J-UX-17", "bits/j/ux-17.webp", "bit"),
       "variants": [
         { "name": "UX-17 (TT)", "image": getPartImage("J-UX-17", "bits/j/ux-17.webp", "bit") },
-        { "name": "Meteoroid Dragoon 3-70J (Deluxe Launcher Set) (HB)", "image": getPartImage("J-UX-17", "bits/j/ux-17.webp", "bit") }
-
+        { "name": "Meteoroid Dragoon 3-70J (Deluxe Launcher Set) (HB)", "image": getPartImage("J-UX-17", "bits/j/ux-17.webp", "bit") },
+        { "name": "UX-00 (MeteorDragoon Metal Coat: Orange) (TT)", "image": getPartImage("J-UX-00_meteordragoon_orange", "bits/j/meteordragoon_orange.webp", "bit") }
       ]
 
     },
@@ -18607,8 +18794,8 @@ export const allParts: Part[] = [
       "name": "K (Kick)",
       "category": "Bit",
       "type": "Balance",
-      "attributes": ["Balance", "High", "12-tooth (Normal)"],
-      "resistance": "High",
+      "attributes": ["Balance", "80", "12-tooth (Normal)"],
+      "resistance": 80,
       "xDashGear": "12-tooth (Normal)",
       "weight": 2.18,
       "company": "Takara Tomy",
@@ -18630,8 +18817,8 @@ export const allParts: Part[] = [
       "name": "L (Level)",
       "category": "Bit",
       "type": "Attack",
-      "attributes": ["Attack", "High", "16-tooth (Accel)"],
-      "resistance": "High",
+      "attributes": ["Attack", "80", "16-tooth (Accel)"],
+      "resistance": 80,
       "xDashGear": "16-tooth (Accel)",
       "weight": 2.65,
       "company": "Takara Tomy",
@@ -18651,8 +18838,8 @@ export const allParts: Part[] = [
       "name": "LC (Low Cyclone)",
       "category": "Bit",
       "type": "Attack",
-      "attributes": ["Attack", "High", "12-tooth (Normal)"],
-      "resistance": "High",
+      "attributes": ["Attack", "80", "12-tooth (Normal)"],
+      "resistance": 80,
       "xDashGear": "12-tooth (Normal)",
       "weight": 2.04,
       "company": "Takara Tomy",
@@ -18667,8 +18854,8 @@ export const allParts: Part[] = [
       "name": "LF (Low Flat)",
       "category": "Bit",
       "type": "Attack",
-      "attributes": ["Attack", "High", "12-tooth (Normal)"],
-      "resistance": "High",
+      "attributes": ["Attack", "80", "12-tooth (Normal)"],
+      "resistance": 80,
       "xDashGear": "12-tooth (Normal)",
       "weight": 2.13,
       "company": "Takara Tomy",
@@ -18702,8 +18889,8 @@ export const allParts: Part[] = [
       "name": "LO (Low Orb)",
       "category": "Bit",
       "type": "Stamina",
-      "attributes": ["Stamina", "Low", "12-tooth (Normal)"],
-      "resistance": "Low",
+      "attributes": ["Stamina", "30", "12-tooth (Normal)"],
+      "resistance": 30,
       "weight": 1.88,
       "xDashGear": "12-tooth (Normal)",
       "company": "Takara Tomy",
@@ -18725,8 +18912,8 @@ export const allParts: Part[] = [
       "name": "LP (Low Point)",
       "category": "Bit",
       "type": "Balance",
-      "attributes": ["Balance", "Low", "12-tooth (Normal)"],
-      "resistance": "Low",
+      "attributes": ["Balance", "30", "12-tooth (Normal)"],
+      "resistance": 30,
       "weight": 2.12,
       "xDashGear": "12-tooth (Normal)",
       "company": "Hasbro",
@@ -18742,8 +18929,8 @@ export const allParts: Part[] = [
       "name": "LR (Low Rush)",
       "category": "Bit",
       "type": "Attack",
-      "attributes": ["Attack", "High", "10-tooth (Rush)"],
-      "resistance": "High",
+      "attributes": ["Attack", "80", "10-tooth (Rush)"],
+      "resistance": 80,
       "xDashGear": "10-tooth (Rush)",
       "weight": 1.94,
       "company": "Takara Tomy",
@@ -18762,9 +18949,9 @@ export const allParts: Part[] = [
       "name": "M (Merge)",
       "category": "Bit",
       "type": "Balance",
-      "attributes": ["Balance", "High", "18-tooth (Merge)"],
+      "attributes": ["Balance", "80", "18-tooth (Merge)"],
       "rubber": true,
-      "resistance": "High",
+      "resistance": 80,
       "xDashGear": "18-tooth (Merge)",
       "weight": 3.36,
       "company": "Takara Tomy",
@@ -18781,8 +18968,8 @@ export const allParts: Part[] = [
       "name": "MN (Metal Needle)",
       "category": "Bit",
       "type": "Defense",
-      "attributes": ["Defense", "Low", "12-tooth (Normal)"],
-      "resistance": "Low",
+      "attributes": ["Defense", "30", "12-tooth (Normal)"],
+      "resistance": 30,
       "xDashGear": "12-tooth (Normal)",
       "weight": 2.80,
       "bannedInRanked": true,
@@ -18802,17 +18989,16 @@ export const allParts: Part[] = [
       "name": "MO (Metal Orb)",
       "category": "Bit",
       "type": "Stamina",
-      "attributes": ["Stamina", "Low", "12-tooth (Normal)"],
-      "resistance": "Low",
+      "attributes": ["Stamina", "30", "12-tooth (Normal)"],
+      "resistance": 30,
       "xDashGear": "12-tooth (Normal)",
       //"weight": 2.79,
       "company": "Takara Tomy",
       //"alsoShowUnder": ["Hasbro"],
-      "comingSoon": true,
       "image": getPartImage("MO-BX-55-1", "bits/mo/bx-55-1.webp", "bit"),
       "variants": [
-        { "name": "BX-55-1 (TT)", "image": getPartImage("MO-BX-55-1", "bits/mo/bx-55-1.webp", "bit"), "comingSoon": true },
-        { "name": "BX-55-6 (TT)", "image": getPartImage("MO-BX-55-6", "bits/mo/bx-55-1.webp", "bit", false), "comingSoon": true, "inProgress": true },
+        { "name": "BX-55-1 (TT)", "image": getPartImage("MO-BX-55-1", "bits/mo/bx-55-1.webp", "bit") },
+        { "name": "BX-55-6 (TT)", "image": getPartImage("MO-BX-55-6", "bits/mo/bx-55-6.webp", "bit") },
       ]
     },
 
@@ -18821,8 +19007,8 @@ export const allParts: Part[] = [
       "name": "MT (Metal Taper)",
       "category": "Bit",
       "type": "Balance",
-      "attributes": ["Balance", "High", "12-tooth (Normal)"],
-      "resistance": "High",
+      "attributes": ["Balance", "80", "12-tooth (Normal)"],
+      "resistance": 80,
       "xDashGear": "12-tooth (Normal)",
       "weight": 3.40,
       "company": "Takara Tomy",
@@ -18836,8 +19022,8 @@ export const allParts: Part[] = [
       "name": "N (Needle)",
       "category": "Bit",
       "type": "Defense",
-      "attributes": ["Defense", "Low", "12-tooth (Normal)"],
-      "resistance": "Low",
+      "attributes": ["Defense", "30", "12-tooth (Normal)"],
+      "resistance": 30,
       "xDashGear": "12-tooth (Normal)",
       "weight": 2.00,
       "company": "Takara Tomy",
@@ -18875,8 +19061,8 @@ export const allParts: Part[] = [
       "name": "Nr (Narrow)",
       "category": "Bit",
       "type": "Stamina",
-      "attributes": ["Stamina", "Low", "10-tooth (Rush)"],
-      "resistance": "Low",
+      "attributes": ["Stamina", "30", "10-tooth (Rush)"],
+      "resistance": 30,
       "xDashGear": "10-tooth (Rush)",
       "weight": 1.87,
       "company": "Takara Tomy",
@@ -18893,8 +19079,8 @@ export const allParts: Part[] = [
       "name": "O (Orb)",
       "category": "Bit",
       "type": "Stamina",
-      "attributes": ["Stamina", "Low", "12-tooth (Normal)"],
-      "resistance": "Low",
+      "attributes": ["Stamina", "30", "12-tooth (Normal)"],
+      "resistance": 30,
       "xDashGear": "12-tooth (Normal)",
       "weight": 1.97,
       "company": "Takara Tomy",
@@ -18923,8 +19109,8 @@ export const allParts: Part[] = [
       "name": "P (Point)",
       "category": "Bit",
       "type": "Balance",
-      "attributes": ["Balance", "High", "12-tooth (Normal)"],
-      "resistance": "High",
+      "attributes": ["Balance", "80", "12-tooth (Normal)"],
+      "resistance": 80,
       "xDashGear": "12-tooth (Normal)",
       "weight": 2.20,
       "company": "Takara Tomy",
@@ -18956,8 +19142,8 @@ export const allParts: Part[] = [
       "name": "Q (Quake)",
       "category": "Bit",
       "type": "Attack",
-      "attributes": ["Attack", "High", "12-tooth (Normal)"],
-      "resistance": "High",
+      "attributes": ["Attack", "80", "12-tooth (Normal)"],
+      "resistance": 80,
       "xDashGear": "12-tooth (Normal)",
       "weight": 2.19,
       "company": "Takara Tomy",
@@ -18973,7 +19159,7 @@ export const allParts: Part[] = [
         { "name": "Dagger Dran 4-70Q (Booster) (HB)", "image": getPartImage("Q-Dagger-Dran", "bits/q/daggerdran4-70q.webp", "bit") },
         { "name": "BX-48-5 (TT)", "image": getPartImage("Q-BX-48-5", "bits/q/bx-48-5.webp", "bit") },
         { "name": "Bite Croc 2-60Q (Deluxe String Launcher & Custom Grip Set) (HB)", "image": getPartImage("Q-Corocoro", "bits/q/bitecroc2-60q.webp", "bit") },
-        { "name": "BBLD (TyrannoBeat Metal Coat: Beige) (TT)", "image": getPartImage("Q-BBLD-Beige", "bits/q/bbld_tyrannobeat.webp", "bit", false), "inProgress": true }, //NEED IMAGE
+        { "name": "BBLD (TyrannoBeat Metal Coat: Beige) (TT)", "image": getPartImage("Q-BBLD-Beige", "bits/q/bbld_tyrannobeat.webp", "bit", false), "inProgress": true, "displayedName": "BBLD (TyrannoBeat Metal Coat: Brown) (TT)" }, //NEED IMAGE
 
       ]
     },
@@ -18982,8 +19168,8 @@ export const allParts: Part[] = [
       "name": "R (Rush)",
       "category": "Bit",
       "type": "Attack",
-      "attributes": ["Attack", "High", "10-tooth (Rush)"],
-      "resistance": "High",
+      "attributes": ["Attack", "80", "10-tooth (Rush)"],
+      "resistance": 80,
       "xDashGear": "10-tooth (Rush)",
       "weight": 2.01,
       "company": "Takara Tomy",
@@ -19009,9 +19195,9 @@ export const allParts: Part[] = [
       "name": "RA (Rubber Accel)",
       "category": "Bit",
       "type": "Attack",
-      "attributes": ["Attack", "High", "16 tooth Gear", "Rubber"],
+      "attributes": ["Attack", "80", "16 tooth Gear", "Rubber"],
       "rubber": true,
-      "resistance": "High",
+      "resistance": 80,
       "xDashGear": "16-tooth (Accel)",
       "weight": 3.11,
       "company": "Takara Tomy",
@@ -19022,7 +19208,8 @@ export const allParts: Part[] = [
         { "name": "25th Anniversary Set (DragoonStorm) (TT)", "image": getPartImage("RA-25th-Anniversary-DragoonStorm", "bits/ra/dragoonstorm.webp", "bit"), "displayedName": "25th Anniversary Set, Booster (DragoonStorm) (TT)" },
         { "name": "25th Anniversary Set (StormPegasis) (TT)", "image": getPartImage("RA-25th-Anniversary-StormPegasis", "bits/ra/stormpegasis.webp", "bit"), "displayedName": "25th Anniversary Set, Starter (StormPegasis) (TT)" },
         { "name": "25th Anniversary Set (VictoryValkyrie) (TT)", "image": getPartImage("RA-25th-Anniversary-VictoryValkyrie", "bits/ra/valkyrie.webp", "bit") },
-        { "name": "X-treme Expansion Pack (HB)", "image": getPartImage("RA-UX-10", "bits/ra/xep.webp", "bit") }
+        { "name": "X-treme Expansion Pack (HB)", "image": getPartImage("RA-UX-10", "bits/ra/xep.webp", "bit") },
+        { "name": "Storm Pegasus 3-70RA (Starter) (HB)", "image": getPartImage("RA-Storm_Pegasus_Starter_Hasbro", "bits/ra/stormpegasis.webp", "bit") },
       ]
     },
     {
@@ -19030,8 +19217,8 @@ export const allParts: Part[] = [
       "name": "S (Spike)",
       "category": "Bit",
       "type": "Defense",
-      "attributes": ["Defense", "Low", "12-tooth (Normal)"],
-      "resistance": "Low",
+      "attributes": ["Defense", "30", "12-tooth (Normal)"],
+      "resistance": 30,
       "xDashGear": "12-tooth (Normal)",
       "weight": 1.95,
       "company": "Takara Tomy",
@@ -19055,8 +19242,8 @@ export const allParts: Part[] = [
       "name": "T (Taper)",
       "category": "Bit",
       "type": "Balance",
-      "attributes": ["Balance", "High", "12-tooth (Normal)"],
-      "resistance": "High",
+      "attributes": ["Balance", "80", "12-tooth (Normal)"],
+      "resistance": 80,
       "xDashGear": "12-tooth (Normal)",
       "weight": 2.20,
       "company": "Takara Tomy",
@@ -19086,7 +19273,7 @@ export const allParts: Part[] = [
         { "name": "Hurricane Enlil IS 7-55T (Starter) (HB)", "image": getPartImage("T-Hurricane-Enlil", "bits/t/hurricaneenlil7-55t.webp", "bit") },
         { "name": "CX-00 Rare Bey Get (HornetFort) (TT)", "image": getPartImage("T-HornetFort", "bits/t/hornetfort.webp", "bit") },
         { "name": "CX-00 TigaRage (Ultraman Collab) (TT)", "image": getPartImage("T-TigaRage", "bits/t/tigarage.webp", "bit") },
-        { "name": "TT Mall Campaign (Transparent Shaft) (TT)", "image": getPartImage("T-TT-Mall", "bits/t/ttmall.webp", "bit"), "comingSoon": true }, //December 26th
+        { "name": "TT Mall Campaign (Transparent Shaft) (TT)", "image": getPartImage("T-TT-Mall", "bits/t/ttmall.webp", "bit") },
       ]
     },
     {
@@ -19094,8 +19281,8 @@ export const allParts: Part[] = [
       "name": "TK (Trans Kick)",
       "category": "Bit",
       "type": "Balance",
-      "attributes": ["Balance", "High", "12-tooth (Normal)"],
-      "resistance": "High",
+      "attributes": ["Balance", "80", "12-tooth (Normal)"],
+      "resistance": 80,
       "xDashGear": "12-tooth (Normal)",
       "weight": 2.23,
       "company": "Takara Tomy",
@@ -19110,8 +19297,8 @@ export const allParts: Part[] = [
       "name": "TP (Trans Point)",
       "category": "Bit",
       "type": "Balance",
-      "attributes": ["Balance", "High", "12-tooth (Normal)"],
-      "resistance": "High",
+      "attributes": ["Balance", "80", "12-tooth (Normal)"],
+      "resistance": 80,
       "xDashGear": "12-tooth (Normal)",
       "weight": 2.20,
       "company": "Takara Tomy",
@@ -19129,8 +19316,8 @@ export const allParts: Part[] = [
       "name": "U (Unite)",
       "category": "Bit",
       "type": "Balance",
-      "attributes": ["Balance", "High", "12-tooth (Normal)"],
-      "resistance": "High",
+      "attributes": ["Balance", "80", "12-tooth (Normal)"],
+      "resistance": 80,
       "xDashGear": "12-tooth (Normal)",
       "weight": 2.14,
       "company": "Takara Tomy",
@@ -19153,8 +19340,8 @@ export const allParts: Part[] = [
       "name": "UF (Under Flat)",
       "category": "Bit",
       "type": "Attack",
-      "attributes": ["Attack", "High", "12-tooth (Normal)"],
-      "resistance": "High",
+      "attributes": ["Attack", "80", "12-tooth (Normal)"],
+      "resistance": 80,
       "xDashGear": "12-tooth (Normal)",
       "weight": 2.05,
       "company": "Takara Tomy",
@@ -19171,8 +19358,8 @@ export const allParts: Part[] = [
       "name": "UN (Under Needle)",
       "category": "Bit",
       "type": "Defense",
-      "attributes": ["Defense", "Low", "12-tooth (Normal)"],
-      "resistance": "Low",
+      "attributes": ["Defense", "30", "12-tooth (Normal)"],
+      "resistance": 30,
       "xDashGear": "12-tooth (Normal)",
       "weight": 1.88,
       "company": "Takara Tomy",
@@ -19190,8 +19377,8 @@ export const allParts: Part[] = [
       "name": "V (Vortex)",
       "category": "Bit",
       "type": "Attack",
-      "attributes": ["Attack", "High", "12-tooth (Normal)"],
-      "resistance": "High",
+      "attributes": ["Attack", "80", "12-tooth (Normal)"],
+      "resistance": 80,
       "xDashGear": "12-tooth (Normal)",
       "weight": 2.15,
       "company": "Takara Tomy",
@@ -19217,8 +19404,8 @@ export const allParts: Part[] = [
       "name": "W (Wedge)",
       "category": "Bit",
       "type": "Defense",
-      "attributes": ["Defense", "Low", "10-tooth (Rush)"],
-      "resistance": "Low",
+      "attributes": ["Defense", "30", "10-tooth (Rush)"],
+      "resistance": 30,
       "xDashGear": "10-tooth (Rush)",
       "weight": 1.83,
       "company": "Takara Tomy",
@@ -19241,8 +19428,8 @@ export const allParts: Part[] = [
       "name": "WB (Wall Ball)",
       "category": "Bit",
       "type": "Stamina",
-      "attributes": ["Stamina", "Low", "16-tooth (Accel)"],
-      "resistance": "Low",
+      "attributes": ["Stamina", "30", "16-tooth (Accel)"],
+      "resistance": 30,
       "xDashGear": "16-tooth (Accel)",
       "weight": 2.42,
       "company": "Takara Tomy",
@@ -19262,15 +19449,15 @@ export const allParts: Part[] = [
       "name": "WW (Wall Wedge)",
       "category": "Bit",
       "type": "Defense",
-      "attributes": ["Defense", "Low", "16-tooth (Accel)"],
-      "resistance": "Low",
+      "attributes": ["Defense", "30", "16-tooth (Accel)"],
+      "resistance": 30,
       "xDashGear": "16-tooth (Accel)",
-      "weight": 2.42,
+      "weight": 2.43,
       "company": "Takara Tomy",
       "image": getPartImage("WW-CX-12", "bits/ww/cx-12.webp", "bit"),
       "variants": [
         { "name": "CX-12 (TT)", "image": getPartImage("WW-CX-12", "bits/ww/cx-12.webp", "bit") },
-        { "name": "UX-22 (TT)", "image": getPartImage("WW-UX-22", "bits/ww/ux-22.webp", "bit"), "comingSoon": true },
+        { "name": "UX-22 (TT)", "image": getPartImage("WW-UX-22", "bits/ww/ux-22.webp", "bit") },
 
       ]
     },
@@ -19279,8 +19466,8 @@ export const allParts: Part[] = [
       "name": "Y (Yielding)",
       "category": "Bit",
       "type": "Stamina",
-      "attributes": ["Stamina", "Low", "20-tooth (Yielding)"],
-      "resistance": "Low",
+      "attributes": ["Stamina", "30", "20-tooth (Yielding)"],
+      "resistance": 30,
       "xDashGear": "20-tooth (Yielding)",
       "weight": 4.24,
       "company": "Takara Tomy",
@@ -19297,8 +19484,8 @@ export const allParts: Part[] = [
       "name": "Z (Zap)",
       "category": "Bit",
       "type": "Balance",
-      "attributes": ["Balance", "High", "16-tooth (Accel)"],
-      "resistance": "High",
+      "attributes": ["Balance", "80", "16-tooth (Accel)"],
+      "resistance": 80,
       "xDashGear": "16-tooth (Accel)",
       "weight": 2.51,
       "company": "Takara Tomy",
@@ -19472,7 +19659,7 @@ export const allParts: Part[] = [
         { "name": "BX-00 (DranSword Metal Coat: Black J.League Ver.) (TT)", "image": getPartImage("BX-00 (DranSword Metal Coat: Black J.League Ver.) (TT)", "ratchets/1-60/jleague.webp", "ratchet"), "displayedName": "BX-00 (DranSword Metal Coat: Black (J.League Ver.)) (TT)" },
         { "name": "BX-00 Double Starter (Miles Morales 1-60GN) (TT)", "image": getPartImage("1-60-Miles-Morales", "ratchets/1-60/milesmorales.webp", "ratchet") },
         { "name": "Bumblebee 1-60W (Optimus Prime and Bumblebee Multipack) (HB)", "image": getPartImage("1-60-Optimus-Prime-Bumblebee-Multipack", "ratchets/1-60/optimusprimebumblebee.webp", "ratchet") },
-        { "name": "BX-55-2 (TT)", "image": getPartImage("1-60-BX-55-2", "ratchets/1-60/bx-55-2.webp", "ratchet", false), "comingSoon": true, "inProgress": true }, //NEED IMAGE    
+        { "name": "BX-55-2 (TT)", "image": getPartImage("1-60-BX-55-2", "ratchets/1-60/bx-55-2.webp", "ratchet") },
       ]
     },
     {
@@ -19481,7 +19668,7 @@ export const allParts: Part[] = [
       "category": "Ratchet",
       "type": "Normal",
       "attributes": ["1", "x-70"],
-      "weight": 6.14,
+      "weight": 6.15,
       "company": "Takara Tomy",
       "alsoShowUnder": ["Hasbro"],
       "image": getPartImage("1-70-UX-15", "ratchets/1-70/ux-15.webp", "ratchet"),
@@ -19629,7 +19816,7 @@ export const allParts: Part[] = [
         { "name": "BX-00 B4 Exclusive (DranSword Version 2.0) (TT)", "image": getPartImage("3-60-DranSword 2.0", "ratchets/3-60/dransword_2.webp", "ratchet") },
         { "name": "CX-00 TigaRage (Ultraman Collab) (TT)", "image": getPartImage("3-60-TigaRage", "ratchets/3-60/tigarage.webp", "ratchet") },
         { "name": "Delta Unicorn PO 3-60GU (Starter) (HB)", "image": getPartImage("3-60-Delta-Unicon-Starter", "ratchets/3-60/cx-17-1.webp", "ratchet",) },
-        { "name": "BBLD (WeissTiger Metal Coat: Blue) (TT)", "image": getPartImage("3-60-BBLD-WeissTiger", "ratchets/3-60/bbld_weisstiger.webp", "ratchet", false), "inProgress": true }      
+        { "name": "BBLD (WeissTiger Metal Coat: Blue) (TT)", "image": getPartImage("3-60-BBLD-WeissTiger", "ratchets/3-60/bbld_weisstiger.webp", "ratchet", false), "inProgress": true }
       ]
     },
     {
@@ -19670,6 +19857,8 @@ export const allParts: Part[] = [
         { "name": "Meteoroid Dragoon 3-70J (Deluxe Launcher Set) (HB)", "image": getPartImage("3-70-UX-17", "ratchets/3-70/ux-17.webp", "ratchet") },
         { "name": "CX-00 Rare Bey Get (KrakenWriggle) (TT)", "image": getPartImage("3-70-KrakenWriggle", "ratchets/3-70/krakenwriggle.webp", "ratchet") },
         { "name": "BX-53 (TT)", "image": getPartImage("3-70-BX-53", "ratchets/3-70/bx-53.webp", "ratchet") },
+        { "name": "Storm Pegasus 3-70RA (Starter) (HB)", "image": getPartImage("3-70-Storm_Pegasus_Hasbro_Starter", "ratchets/3-70/stormpegasis.webp", "ratchet") },
+        { "name": "UX-00 (MeteorDragoon Metal Coat: Orange) (TT)", "image": getPartImage("3-70-MeteorDragoon-Orange", "ratchets/3-70/meteordragoon_orange.webp", "ratchet") },
       ]
     },
     {
@@ -19719,7 +19908,7 @@ export const allParts: Part[] = [
         { "name": "BX-00 Double Starter (General Grievous 3-80HN) (TT)", "image": getPartImage("3-80-General-Grievous", "ratchets/3-80/generalgrievous3-80hn.webp", "ratchet") },
         { "name": "BX-53 (TT)", "image": getPartImage("3-80-BX-53", "ratchets/3-80/bx-53.webp", "ratchet") },
         { "name": "BBLD (RhinoHorn Metal Coat: Grey) (TT)", "image": getPartImage("3-80-BBLD-Grey-RhinoHorn", "ratchets/3-80/bbld_grey.webp", "ratchet", false), "inProgress": true }, //Need Image
-      
+
       ]
     },
     {
@@ -19751,7 +19940,7 @@ export const allParts: Part[] = [
         { "name": "Tail Viper 3-85LO (Dual Pack) (HB)", "image": getPartImage("3-85-tailviper3-85lo", "ratchets/3-85/tailviper3-85lo.webp", "ratchet") },
         { "name": "Hulk 3-85N (Dual Pack) (HB)", "image": getPartImage("3-85-spider-man-hulk-pack", "ratchets/3-85/hulk3-85n.webp", "ratchet"), "displayedName": "Hulk 3-85N (Spider-Man and Hulk Multipack) (HB)" },
         { "name": "Pearl Tiger 3-85WB (Dual Pack) (HB)", "image": getPartImage("3-85-Pearl-Tiger-3-85WB", "ratchets/3-85/pearltigercoilorochi.webp", "ratchet") },
-        { "name": "BX-55-1 (TT)", "image": getPartImage("3-85-BX-55-1", "ratchets/3-85/bx-55-1.webp", "ratcher", false), "comingSoon": true, "inProgress": true }, //NEED IMAGE      
+        { "name": "BX-55-1 (TT)", "image": getPartImage("3-85-BX-55-1", "ratchets/3-85/bx-55-1.webp", "ratchet") },
       ]
     },
     {
@@ -19800,7 +19989,7 @@ export const allParts: Part[] = [
         { "name": "Rage Ragna FE 4-55Y (Starter) (HB)", "image": getPartImage("4-55-CX-15", "ratchets/4-55/cx-15.webp", "ratchet") },
         { "name": "Crest Leon 4-55A (Dual Pack) (HB)", "image": getPartImage("4-55-crestleon/clampcrab", "ratchets/4-55/crestleon4-55a.webp", "ratchet") },
         { "name": "UX-00 Corocoro Mail Order (ClockMirage Metal Coat: Black Fate Rewinder Ver.) (TT)", "image": getPartImage("4-55-clockmirage-fate-rewinder", "ratchets/4-55/faterewinder.webp", "ratchet") },
-        { "name": "BX-55-6 (TT)", "image": getPartImage("4-55-BX-55-6", "ratchets/4-55/bx-55-6.webp", "ratchet", false), "comingSoon": true, "inProgress": true }, //NEED IMAGE
+        { "name": "BX-55-6 (TT)", "image": getPartImage("4-55-BX-55-6", "ratchets/4-55/bx-55-6.webp", "ratchet") },
       ]
     },
     {
@@ -19847,7 +20036,7 @@ export const allParts: Part[] = [
         { "name": "BBLD (Drandagger Metal Coat: Blue) (TT)", "image": getPartImage("4-60-BBLD-Blue", "ratchets/4-60/bbld_blue.webp", "ratchet") },
         { "name": "BX-00 Double Starter (Obi-Wan Kenobi 4-60P) (TT)", "image": getPartImage("4-60-Obi-Wan-Kenobi", "ratchets/4-60/obiwan.webp", "ratchet") },
         { "name": "Cobalt Drake 4-60F (Booster) (HB)", "image": getPartImage("4-60-Cobalt-Drake-Hasbro-Booster", "ratchets/4-60/cobaltdrakeclear.webp", "ratchet") },
-        { "name": "BX-55-5 (TT)", "image": getPartImage("4-60-BX-55-5", "ratchets/4-60/bx-55-5.webp", "ratchet", false), "comingSoon": true, "inProgress": true },//NEED IMAGE      
+        { "name": "BX-55-5 (TT)", "image": getPartImage("4-60-BX-55-5", "ratchets/4-60/bx-55-5.webp", "ratchet") },
       ]
     },
     {
@@ -19880,7 +20069,7 @@ export const allParts: Part[] = [
         { "name": "CX-00 Rare Bey Get (DrakeBrave) (TT)", "image": getPartImage("4-70-DrakeBrave", "ratchets/4-70/drakebrave.webp", "ratchet") },
         { "name": "CX-00 Corocoro Mail Order (KidHunt K4-70TK Metal Coat: White Detective Conan Collab) (TT)", "image": getPartImage("4-70-Kidhunt", "ratchets/4-70/kidhunt.webp", "ratchet") },
         { "name": "CX-00 Rare Bey Get (ValkyrieVolt Gunmetal Ver.) (TT)", "image": getPartImage("4-70-CX-00-Rare-Bey-Get-ValkyrieVolt-Gunmetal", "ratchets/4-70/valkyrievolt_gunmetal.webp", "ratchet") },
-        { "name": "BBLD (TyrannoBeat Metal Coat: Beige) (TT)", "image": getPartImage("4-70-BBLD-BEIGE-TyrannoBeat", "ratchets/4-70/bbld_tyrannobeat.webp", "ratchet", false), "inProgress": true }, //NEED IMAGE      
+        { "name": "BBLD (TyrannoBeat Metal Coat: Beige) (TT)", "image": getPartImage("4-70-BBLD-BEIGE-TyrannoBeat", "ratchets/4-70/bbld_tyrannobeat.webp", "ratchet", false), "inProgress": true, "displayedName": "BBLD (TyrannoBeat Metal Coat: Brown) (TT)" }, //NEED IMAGE      
       ]
     },
     {
@@ -20089,7 +20278,7 @@ export const allParts: Part[] = [
         { "name": "BX-45 (TT)", "image": getPartImage("6-70-BX-45", "ratchets/6-70/bx-45.webp", "ratchet") },
         { "name": "Calibur Samurai 6-70M (Dual Pack) (HB)", "image": getPartImage("6-70-BX-45", "ratchets/6-70/calibursamurai6-70m.webp", "ratchet") },
         { "name": "AFC (NFL AFC and NFC Multipack) (HB)", "image": getPartImage("6-70-afc", "ratchets/6-70/afc.webp", "ratchet") },
-        { "name": "BX-55-4 (TT)", "image": getPartImage("6-70-BX-55-4", "ratchets/6-70/bx-55-4.webp", "ratchet", false), "comingSoon": true, "inProgress": true }, //NEED IMAGE      
+        { "name": "BX-55-4 (TT)", "image": getPartImage("6-70-BX-55-4", "ratchets/6-70/bx-55-4.webp", "ratchet") },
       ]
     },
     {
@@ -20127,6 +20316,7 @@ export const allParts: Part[] = [
         { "name": "BX-50-3 (TT)", "image": getPartImage("7-55-BX-50-3", "ratchets/7-55/bx-50-3.webp", "ratchet") },
         { "name": "Glare Cyclops 7-55FB (Starter) (HB)", "image": getPartImage("7-55-glarecyclops", "ratchets/7-55/glarecyclops7-55fb.webp", "ratchet") },
         { "name": "Dagger Dran 7-55K (Dual Pack) (HB)", "image": getPartImage("7-55-Dagger Dran 7-55K", "ratchets/7-55/bracetriceratopsdaggerdran.webp", "ratchet") },
+        { "name": "BX-00 (CyclopsEye Metal Coat: Green) (TT)", "image": getPartImage("7-55-BX-00_cyclopseye_green", "ratchets/7-55/cyclopseye_green.webp", "ratchet") },
       ]
 
     },
@@ -20167,7 +20357,8 @@ export const allParts: Part[] = [
         { "name": "CX-08-5 (TT)", "image": getPartImage("7-70-CX-08-5", "ratchets/7-70/cx-08-5.webp", "ratchet") },
         { "name": "BX-46 (TT)", "image": getPartImage("7-70-BX-46", "ratchets/7-70/bx-46.webp", "ratchet") },
         { "name": "X-treme Expansion Pack (HB)", "image": getPartImage("7-70-XEP-Hasbro", "ratchets/7-70/xep.webp", "ratchet"), "displayedName": "X-Treme Expansion Pack (HB)" },
-        { "name": "Optimus Prime 7-70L (Optimus Prime and Bumblebee Multipack) (HB)", "image": getPartImage("7-70-Optimus-Prime-Bumblebee-Multipack", "ratchets/7-70/optimusprimebumblebee.webp", "ratchet"), }
+        { "name": "Optimus Prime 7-70L (Optimus Prime and Bumblebee Multipack) (HB)", "image": getPartImage("7-70-Optimus-Prime-Bumblebee-Multipack", "ratchets/7-70/optimusprimebumblebee.webp", "ratchet"), },
+        { "name": "CX-00 Corocoro Mail Order (HawkHurricane IJ7-70GP) (TT)", "image": getPartImage("7-70-hawkhurricane", "ratchets/7-70/hawkhurricane.webp", "ratchet", false), "inProgress": true, "comingSoon": true },  //NEED IMAGE      
       ]
     },
     {
@@ -20208,7 +20399,7 @@ export const allParts: Part[] = [
       "category": "Ratchet",
       "type": "Normal",
       "attributes": ["8", "x-80"],
-      "weight": 8.19,
+      "weight": 8.20,
       "company": "Takara Tomy",
       "image": getPartImage("8-80-UX-21", "ratchets/8-80/ux-21.webp", "ratchet"),
       "variants": [
@@ -20264,7 +20455,7 @@ export const allParts: Part[] = [
         { "name": "BX-50-5 (TT)", "image": getPartImage("9-65-BX-50-5", "ratchets/9-65/bx-50-5.webp", "ratchet") },
         { "name": "Mirage Clock 9-65B (Booster) (HB)", "image": getPartImage("9-65-Mirage-Clock-Booster-Pack", "ratchets/9-65/ux-16-1.webp", "ratchet") },
         { "name": "Mister Fantastic 9-65A (Mister Fantastic and Doctor Doom Multipack) (HB)", "image": getPartImage("9-65-MisterFantastic_DoctorDoom_Multipack", "ratchets/9-65/misterfantastic_doctordoom.webp", "ratchet") },
-        { "name": "BX-55-3 (TT)", "image": getPartImage("9-65-BX-55-3", "ratchets/9-65/bx-55-3.webp", "ratchet", false), "comingSoon": true, "inProgress": true }, //NEED IMAGE      
+        { "name": "BX-55-3 (TT)", "image": getPartImage("9-65-BX-55-3", "ratchets/9-65/bx-55-3.webp", "ratchet") },
       ]
     },
     {
@@ -20349,7 +20540,7 @@ export const filterOptions = {
   },
   bits: {
     type: ['Attack', 'Defense', 'Stamina', 'Balance'],
-    resistance: ['High', 'Low', 'Ultra Low'],
+    resistance: ['80', '30', '20'],
     xDashGear: ['10-tooth (Rush)', '12-tooth (Normal)', '14-tooth', '16-tooth (Accel)', '18-tooth (Merge)', '20-tooth (Yielding)'],
     rubber: ['Yes', 'No']
   },

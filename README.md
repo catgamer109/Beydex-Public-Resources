@@ -24,13 +24,14 @@ If you have any of the images that are currently needed that are listed in "need
 - SunBro: Most parts that are not renders
 - bobqwt: CX-06-2 Black Fox Brush and CX-06-3 Gold Fox Brush blade parts, cyan accel from the Dran choice booster
 - AWildPickle: Hasbro red and green Dranzer ratchets and bits
-- @shutterbeys on Instagram: ratchets and bits for Corocoro SamuraiSteel and BX-17 red Dransword
+- @shutterbeys on Instagram: ratchets and bits for Corocoro SamuraiSteel, BX-17 red DranSword, Corocoro metal coat blue DranSword, Gold Perseus lock chip
 - SapphireBlaze: Most of the BBLD parts
 - Luv_v: Black BBLD DranDagger ratchet and bit
 - BeyGorr (TikTok and Instagram): BBLD boxes
 - stealthiccus: CX-18-2 Gold BrachioWhip parts
 - Xenon24: ratchets and bits for Chewbacca and Stormtrooper, PhoenixFeather Corocoro original, Hurricane Enlil blade parts
 - Aria Rhapsody: Dransword Metal Coat: Red (Winning Xtra Guide 2026)
+- Ozdawg: ClockMirage Fate Rewinder Ver. (all parts)
 
 
 # About the Beydex project:

@@ -650,6 +650,8 @@ DranSword:
 
 - Part-Images\blades\dransword\xtraguide2026.webp
 
+- Part-Images\blades\dransword\corocoro.webp
+
 
 Hammer Incendio: 
 
