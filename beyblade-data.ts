@@ -15056,7 +15056,7 @@ export const allParts: Part[] = [
     "image": getPartImage("SharkScale-UX-15", "blades/sharkscale/ux-15.webp", "blade"),
     "variants": [
       { "name": "UX-15 (TT) (Default)", "image": getPartImage("SharkScale-UX-15", "blades/sharkscale/ux-15.webp", "blade"), "displayedName": "UX-15 (TT)" },
-      { "name": "CX-20 (TT)", "image": getPartImage("SharkScale-CX-20", "blades/scaleshark/default.webp", "blade") }
+      { "name": "CX-20 (TT)", "image": getPartImage("SharkScale-CX-20", "blades/sharkscale/cx-20.webp", "blade") }
     ]
   },
   {
@@ -15071,7 +15071,7 @@ export const allParts: Part[] = [
     "identicalId": ["SharkScale"],
     "image": getPartImage("SharkScale-UX-15", "blades/sharkscale/ux-15.webp", "blade"),
     "variants": [
-      { "name": "Scale Shark 4-50UF (Booster) (HB) (Default)", "image": getPartImage("SharkScale-UX-15", "blades/sharkscale/ux-15.webp", "blade"), "displayedName": "Scale Shark 4-50UF (Booster) (HB)" }
+      { "name": "Scale Shark 4-50UF (Booster) (HB) (Default)", "image": getPartImage("SharkScale-UX-15", "blades/scaleshark/default.webp", "blade"), "displayedName": "Scale Shark 4-50UF (Booster) (HB)" }
     ]
   },
   {
